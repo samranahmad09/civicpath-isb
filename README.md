@@ -98,7 +98,7 @@ Run every command from the top folder of the repository, with GraphDB running.
 | Application | `python -m streamlit run LLM_Application/app.py` | http://localhost:8501 |
 | LLM-only vs KG-grounded | `python -m Evaluation.run_comparison` | `Evaluation/results/answers.json` |
 | Evaluation summary | `python -m Evaluation.summarize` | `Evaluation/results/summary.csv` |
-| Report (needs `pip install python-docx` and Microsoft Word for the PDF) | `python Report/build_report.py`, then `powershell -File Report/topdf.ps1` | `Report/AI3001_Final_CivicPath-ISB_Report.pdf` |
+| Report (needs `pip install python-docx` and Microsoft Word for the PDF) | `python Report/build_report.py`, then `powershell -ExecutionPolicy Bypass -File Report/topdf.ps1` | `Report/AI3001_Final_CivicPath-ISB_Report.pdf` |
 
 Reasoner tasks: `prerequisites <service>`, `dependents <service>`, `plan <citizen> <service>`,
 `connect <entity> <entity>` and `authority <authority>`, using local names such as `IDP`, `C01`, `LearnerPermit`,
