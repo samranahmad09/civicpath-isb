@@ -1,0 +1,13 @@
+.env
+__pycache__/
+*.pyc
+.venv/
+venv/
+.claude/
+.streamlit/secrets.toml
+*.zip
+~$*
+Report/*.docx
+REVIEW_DEMO_GUIDE.md
+make_zip.py
+sync_teammates.ps1
