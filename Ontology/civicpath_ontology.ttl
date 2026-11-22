@@ -228,8 +228,8 @@ cp:accessedOn a owl:DatatypeProperty ; rdfs:label "accessed on" ; rdfs:domain cp
 cp:sourceKind a owl:DatatypeProperty ; rdfs:label "source kind" ; rdfs:domain cp:SourcePage ; rdfs:range xsd:string .
 cp:localCopy a owl:DatatypeProperty ; rdfs:label "local copy" ; rdfs:comment "File name of the saved copy in Dataset/source_pages." ; rdfs:domain cp:SourcePage ; rdfs:range xsd:string .
 
-cp:OnlineService skos:altLabel "online service", "apply online", "online application" .
-cp:FreeService skos:altLabel "free service", "free of charge", "no fee" .
+cp:OnlineService skos:altLabel "online", "online service", "online application" .
+cp:FreeService skos:altLabel "free", "free of charge", "no fee" .
 cp:RoundTheClockServicePoint skos:altLabel "24/7", "24 hours", "round the clock", "open all night" .
 cp:PoliceKhidmatMarkaz skos:altLabel "PKM", "police service centre", "police service center" .
 cp:CitizenFacilitationCentre skos:altLabel "CFC", "facilitation centre", "facilitation center" .

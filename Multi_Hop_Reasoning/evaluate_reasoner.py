@@ -26,7 +26,11 @@ def one_hop_authority(reasoner, authority):
 
 def gold_authority(authority):
     query = f"""SELECT DISTINCT ?s WHERE {{
-      ?s a cp:Service ; cp:dependsOn* ?t . ?t cp:providedBy ?a . ?a cp:partOf* <{authority}> . }}"""
+      ?s a cp:Service .
+      {{ ?s cp:dependsOn* ?t . }}
+      UNION
+      {{ ?s cp:requiresDocument ?group . ?group a cp:DocumentGroup . ?member cp:countsAs ?group ; cp:issuedBy ?t . }}
+      ?t cp:providedBy ?a . ?a cp:partOf* <{authority}> . }}"""
     return {row["s"] for row in select(query)}
 
 
