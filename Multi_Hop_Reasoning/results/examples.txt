@@ -1,0 +1,111 @@
+$ python -m Multi_Hop_Reasoning.reasoner prerequisites IDP
+Services to complete before International Driving Permit (IDP): 5
+1. Birth registration certificate
+   path (4 explicit facts): International Driving Permit (IDP) --requires document--> CNIC (the applicant's own national identity card) --issued by--> New CNIC (first national identity card) --requires document--> Computerised birth registration certificate --issued by--> Birth registration certificate
+   inferred: svc:IDP cp:dependsOn svc:BirthRegistration
+2. New CNIC (first national identity card)
+   path (2 explicit facts): International Driving Permit (IDP) --requires document--> CNIC (the applicant's own national identity card) --issued by--> New CNIC (first national identity card)
+   inferred: svc:IDP cp:dependsOn svc:CNIC_New
+3. Learner permit (motorcycle / car)
+   path (4 explicit facts): International Driving Permit (IDP) --requires document--> Computerised driving licence --issued by--> Driving licence (motorcycle + car, non-professional) --requires document--> Learner permit --issued by--> Learner permit (motorcycle / car)
+   inferred: svc:IDP cp:dependsOn svc:LearnerPermit
+4. Ordinary e-passport (adult)
+   path (2 explicit facts): International Driving Permit (IDP) --requires document--> Pakistani passport --issued by--> Ordinary e-passport (adult)
+   inferred: svc:IDP cp:dependsOn svc:Passport_Adult
+5. Driving licence (motorcycle + car, non-professional)
+   path (2 explicit facts): International Driving Permit (IDP) --requires document--> Computerised driving licence --issued by--> Driving licence (motorcycle + car, non-professional)
+   inferred: svc:IDP cp:dependsOn svc:DrivingLicence
+
+$ python -m Multi_Hop_Reasoning.reasoner dependents CNIC_New
+Services that need New CNIC (first national identity card) first, directly or through other services: 17
+- CNIC renewal (1 service hop(s) away)
+   path: CNIC renewal --requires document--> CNIC (the applicant's own national identity card) --issued by--> New CNIC (first national identity card)
+- Divorce registration certificate (1 service hop(s) away)
+   path: Divorce registration certificate --requires document--> CNIC (the applicant's own national identity card) --issued by--> New CNIC (first national identity card)
+- Domicile certificate (ICT) (1 service hop(s) away)
+   path: Domicile certificate (ICT) --requires document--> CNIC (the applicant's own national identity card) --issued by--> New CNIC (first national identity card)
+- Driving licence (motorcycle + car, non-professional) (1 service hop(s) away)
+   path: Driving licence (motorcycle + car, non-professional) --requires document--> CNIC (the applicant's own national identity card) --issued by--> New CNIC (first national identity card)
+- Driving licence renewal (1 service hop(s) away)
+   path: Driving licence renewal --requires document--> CNIC (the applicant's own national identity card) --issued by--> New CNIC (first national identity card)
+- Duplicate driving licence (lost licence) (1 service hop(s) away)
+   path: Duplicate driving licence (lost licence) --requires document--> CNIC (the applicant's own national identity card) --issued by--> New CNIC (first national identity card)
+- International Driving Permit (IDP) (1 service hop(s) away)
+   path: International Driving Permit (IDP) --requires document--> CNIC (the applicant's own national identity card) --issued by--> New CNIC (first national identity card)
+- Learner permit (motorcycle / car) (1 service hop(s) away)
+   path: Learner permit (motorcycle / car) --requires document--> CNIC (the applicant's own national identity card) --issued by--> New CNIC (first national identity card)
+- Lost report (lost documents or items) (1 service hop(s) away)
+   path: Lost report (lost documents or items) --requires document--> CNIC (the applicant's own national identity card) --issued by--> New CNIC (first national identity card)
+- Marriage registration certificate (1 service hop(s) away)
+   path: Marriage registration certificate --requires document--> CNIC (the applicant's own national identity card) --issued by--> New CNIC (first national identity card)
+- New vehicle registration (1 service hop(s) away)
+   path: New vehicle registration --requires document--> CNIC (the applicant's own national identity card) --issued by--> New CNIC (first national identity card)
+- Ordinary e-passport (adult) (1 service hop(s) away)
+   path: Ordinary e-passport (adult) --requires document--> CNIC (the applicant's own national identity card) --issued by--> New CNIC (first national identity card)
+- Passport re-issue after loss (1 service hop(s) away)
+   path: Passport re-issue after loss --requires document--> CNIC (the applicant's own national identity card) --issued by--> New CNIC (first national identity card)
+- Servant (domestic staff) registration (1 service hop(s) away)
+   path: Servant (domestic staff) registration --requires document--> CNIC (the applicant's own national identity card) --issued by--> New CNIC (first national identity card)
+- Tenant registration (1 service hop(s) away)
+   path: Tenant registration --requires document--> CNIC (the applicant's own national identity card) --issued by--> New CNIC (first national identity card)
+- Vehicle ownership transfer (1 service hop(s) away)
+   path: Vehicle ownership transfer --requires document--> CNIC (the applicant's own national identity card) --issued by--> New CNIC (first national identity card)
+- Police character certificate (2 service hop(s) away)
+   path: Police character certificate --requires document--> Pakistani passport --issued by--> Ordinary e-passport (adult) --requires document--> CNIC (the applicant's own national identity card) --issued by--> New CNIC (first national identity card)
+
+$ python -m Multi_Hop_Reasoning.reasoner plan C01 LearnerPermit
+Plan for Ayesha (synthetic) to get Learner permit (motorcycle / car)
+Step 1: New CNIC (first national identity card)
+   why: Learner permit (motorcycle / car) --requires document--> CNIC (the applicant's own national identity card) --issued by--> New CNIC (first national identity card)
+   has: Computerised birth registration certificate  [Ayesha (synthetic) --holds document--> Computerised birth registration certificate]
+   has: CNIC of a parent or blood relative  [Ayesha (synthetic) --holds document--> CNIC of a parent or blood relative]
+   only if applicable: Citizenship / naturalisation certificate
+   problem: New CNIC (first national identity card) needs age 18 or more, but the citizen is 17
+Step 2: Learner permit (motorcycle / car) (goal)
+   gets in an earlier step: CNIC (the applicant's own national identity card) (from New CNIC (first national identity card))
+   missing: Medical certificate (ITP Medical Form-B); no service in the graph issues it
+   problem: Learner permit (motorcycle / car) needs a CNIC that shows an Islamabad address, and the citizen's record does not show one
+Result: not possible yet; see the missing documents and problems above.
+
+$ python -m Multi_Hop_Reasoning.reasoner plan C02 Domicile
+Plan for Bilal (synthetic) to get Domicile certificate (ICT)
+Step 1: Domicile certificate (ICT) (goal)
+   has: CNIC (the applicant's own national identity card)  [Bilal (synthetic) --holds document--> CNIC (the applicant's own national identity card)]
+   has: Proof of Islamabad residence accepted for domicile (allotment letter, fard / registry, UC certificate, church certificate or lease agreement)  [Bilal (synthetic) --holds document--> Rent / lease agreement --counts as--> Proof of Islamabad residence accepted for domicile (allotment letter, fard / registry, UC certificate, church certificate or lease agreement)]
+   has: Utility bill accepted for domicile (electricity or gas)  [Bilal (synthetic) --holds document--> Electricity bill --counts as--> Utility bill accepted for domicile (electricity or gas)]
+   missing: Affidavit; no service in the graph issues it
+   only if applicable: NOC from the other district (two addresses on the CNIC)
+Result: not possible yet; see the missing documents and problems above.
+
+$ python -m Multi_Hop_Reasoning.reasoner connect svc:CharacterCertificate auth:NADRA
+Shortest connections between Police character certificate and National Database and Registration Authority (NADRA): 4
+- (4 hops) Police character certificate --requires document--> CNIC or B-Form <--counts as-- Child Registration Certificate (CRC / B-Form) --issued by--> Child Registration Certificate (CRC / B-Form) --provided by--> National Database and Registration Authority (NADRA)
+- (4 hops) Police character certificate --requires document--> CNIC or B-Form <--counts as-- CNIC (the applicant's own national identity card) <--requires document-- CNIC renewal --provided by--> National Database and Registration Authority (NADRA)
+- (4 hops) Police character certificate --requires document--> CNIC or B-Form <--counts as-- CNIC (the applicant's own national identity card) <--renews-- CNIC renewal --provided by--> National Database and Registration Authority (NADRA)
+- (4 hops) Police character certificate --requires document--> CNIC or B-Form <--counts as-- CNIC (the applicant's own national identity card) --issued by--> New CNIC (first national identity card) --provided by--> National Database and Registration Authority (NADRA)
+
+$ python -m Multi_Hop_Reasoning.reasoner authority NADRA
+National Database and Registration Authority (NADRA) provides 5 service(s):
+- CNIC renewal  [CNIC renewal --provided by--> National Database and Registration Authority (NADRA)]
+- Child Registration Certificate (CRC / B-Form)  [Child Registration Certificate (CRC / B-Form) --provided by--> National Database and Registration Authority (NADRA)]
+- Family Registration Certificate (FRC)  [Family Registration Certificate (FRC) --provided by--> National Database and Registration Authority (NADRA)]
+- Juvenile Card  [Juvenile Card --provided by--> National Database and Registration Authority (NADRA)]
+- New CNIC (first national identity card)  [New CNIC (first national identity card) --provided by--> National Database and Registration Authority (NADRA)]
+16 more service(s) need a document from one of these, directly or indirectly:
+- Divorce registration certificate  [Divorce registration certificate --requires document--> CNIC (the applicant's own national identity card) --issued by--> New CNIC (first national identity card) --provided by--> National Database and Registration Authority (NADRA)]
+- Domicile certificate (ICT)  [Domicile certificate (ICT) --requires document--> CNIC (the applicant's own national identity card) --issued by--> New CNIC (first national identity card) --provided by--> National Database and Registration Authority (NADRA)]
+- Driving licence (motorcycle + car, non-professional)  [Driving licence (motorcycle + car, non-professional) --requires document--> CNIC (the applicant's own national identity card) --issued by--> New CNIC (first national identity card) --provided by--> National Database and Registration Authority (NADRA)]
+- Driving licence renewal  [Driving licence renewal --requires document--> CNIC (the applicant's own national identity card) --issued by--> New CNIC (first national identity card) --provided by--> National Database and Registration Authority (NADRA)]
+- Duplicate driving licence (lost licence)  [Duplicate driving licence (lost licence) --requires document--> CNIC (the applicant's own national identity card) --issued by--> New CNIC (first national identity card) --provided by--> National Database and Registration Authority (NADRA)]
+- International Driving Permit (IDP)  [International Driving Permit (IDP) --requires document--> CNIC (the applicant's own national identity card) --issued by--> New CNIC (first national identity card) --provided by--> National Database and Registration Authority (NADRA)]
+- Learner permit (motorcycle / car)  [Learner permit (motorcycle / car) --requires document--> CNIC (the applicant's own national identity card) --issued by--> New CNIC (first national identity card) --provided by--> National Database and Registration Authority (NADRA)]
+- Lost report (lost documents or items)  [Lost report (lost documents or items) --requires document--> CNIC (the applicant's own national identity card) --issued by--> New CNIC (first national identity card) --provided by--> National Database and Registration Authority (NADRA)]
+- Marriage registration certificate  [Marriage registration certificate --requires document--> CNIC (the applicant's own national identity card) --issued by--> New CNIC (first national identity card) --provided by--> National Database and Registration Authority (NADRA)]
+- New vehicle registration  [New vehicle registration --requires document--> CNIC (the applicant's own national identity card) --issued by--> New CNIC (first national identity card) --provided by--> National Database and Registration Authority (NADRA)]
+- Ordinary e-passport (adult)  [Ordinary e-passport (adult) --requires document--> CNIC (the applicant's own national identity card) --issued by--> New CNIC (first national identity card) --provided by--> National Database and Registration Authority (NADRA)]
+- Passport re-issue after loss  [Passport re-issue after loss --requires document--> CNIC (the applicant's own national identity card) --issued by--> New CNIC (first national identity card) --provided by--> National Database and Registration Authority (NADRA)]
+- Servant (domestic staff) registration  [Servant (domestic staff) registration --requires document--> CNIC (the applicant's own national identity card) --issued by--> New CNIC (first national identity card) --provided by--> National Database and Registration Authority (NADRA)]
+- Tenant registration  [Tenant registration --requires document--> CNIC (the applicant's own national identity card) --issued by--> New CNIC (first national identity card) --provided by--> National Database and Registration Authority (NADRA)]
+- Vehicle ownership transfer  [Vehicle ownership transfer --requires document--> CNIC (the applicant's own national identity card) --issued by--> New CNIC (first national identity card) --provided by--> National Database and Registration Authority (NADRA)]
+- Police character certificate  [Police character certificate --requires document--> Pakistani passport --issued by--> Ordinary e-passport (adult) --requires document--> CNIC (the applicant's own national identity card) --issued by--> New CNIC (first national identity card) --provided by--> National Database and Registration Authority (NADRA)]
+

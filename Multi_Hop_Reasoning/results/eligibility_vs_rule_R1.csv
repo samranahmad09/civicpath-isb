@@ -1,0 +1,12 @@
+citizen,goal,reasoner_can_apply_now,rule_R1_eligible_now,agree,steps_in_plan,reasoner_missing_or_to_obtain,rule_R1_missing
+Ali (synthetic),Tenant registration,yes,yes,True,1,,
+Ayesha (synthetic),International Driving Permit (IDP),no,no,True,5,CNIC (the applicant's own national identity card); Computerised driving licence; Pakistani passport; Valid foreign visa,"CNIC (the applicant's own national identity card), Computerised driving licence, Valid foreign visa, Pakistani passport"
+Bilal (synthetic),Domicile certificate (ICT),no,no,True,1,Affidavit,Affidavit
+Bilal (synthetic),Learner permit (motorcycle / car),yes,yes,True,1,,
+Fatima (synthetic),Ordinary e-passport (minor aged 10 to 17),yes,yes,True,1,,
+Hamza (synthetic),Learner permit (motorcycle / car),no,no,True,1,,
+Kamran (synthetic),New vehicle registration,yes,yes,True,1,,
+Mariam (synthetic),"Driving licence (motorcycle + car, non-professional)",yes,yes,True,1,,
+Sana (synthetic),International Driving Permit (IDP),yes,yes,True,1,,
+Usman (synthetic),Passport re-issue after loss,yes,yes,True,1,,
+Zainab (synthetic),Ordinary e-passport (minor under 10),no,no,True,1,Child ID under 10 (CRC or FRC),Child ID under 10 (CRC or FRC)
