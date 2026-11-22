@@ -1,4 +1,4 @@
-param([string]$Docx = "$PSScriptRoot\AI3001_Iteration1_CivicPath-ISB_Report.docx")
+param([string]$Docx = "$PSScriptRoot\AI3001_Final_CivicPath-ISB_Report.docx")
 $pdf = [System.IO.Path]::ChangeExtension($Docx, ".pdf")
 $word = New-Object -ComObject Word.Application
 $word.Visible = $false
