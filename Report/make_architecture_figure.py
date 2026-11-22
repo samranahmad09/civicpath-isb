@@ -39,7 +39,7 @@ box(ax, 4.95, top, 2.1, 1.35, "SPARQL retrieval", "facts of each linked entity\n
 box(ax, 7.2, top, 2.0, 1.35, "Grounded context", "numbered facts [F1..]\nreasoning results [P1..]\nwording + source URLs", None)
 box(ax, 9.3, top, 1.8, 1.35, "Gemini", "temperature 0\ncite IDs, no outside facts,\nsay what is missing", AQUA)
 box(ax, 10.75, low + 1.05, 1.3, 1.6, "Answer", "generated text\n+ cited evidence\n(explicit / inferred)\n+ official sources", None)
-box(ax, 4.95, low, 2.1, 1.35, "GraphDB", "repository civicpath-isb\nOWL2-RL ruleset\n2,156 explicit + 3,536 inferred", BLUE)
+box(ax, 4.95, low, 2.1, 1.35, "GraphDB", "repository civicpath-isb\nOWL2-RL ruleset\n2,162 explicit + 3,536 inferred", BLUE)
 box(ax, 7.2, low, 2.0, 1.35, "Multi-hop reasoner", "Option C path search:\nchains, citizen plans,\ndependents, authorities", ORANGE)
 box(ax, 2.75, low, 2.15, 1.35, "Insufficient evidence", "nothing linked or retrieved:\nfixed reply, no LLM call", None)
 arrow(ax, (1.6, top), (1.8, top))

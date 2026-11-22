@@ -21,7 +21,7 @@ official pages -> cleaned CSV -> RDF/OWL knowledge graph -> GraphDB (OWL2-RL rea
 ```
 
 - **Knowledge graph**: 26 services, 67 document types, 21 service points, 8 authorities, 18 places, 26 source pages and
-  10 synthetic citizens; 2,156 explicit triples (461 T-Box, 1,695 A-Box), to which GraphDB's OWL2-RL ruleset adds about 3,500 inferred ones.
+  10 synthetic citizens; 2,162 explicit triples (461 T-Box, 1,701 A-Box), to which GraphDB's OWL2-RL ruleset adds about 3,500 inferred ones.
 - **Symbolic reasoning**: property chain `requiresDocument o issuedBy -> dependsOn`, transitive `dependsOn`, `countsAs`,
   `locatedIn` and `partOf`, five defined classes, disjointness and cardinality constraints; a closed-world eligibility rule in SPARQL.
 - **Modern KG reasoning (Option C, multi-hop)**: `Multi_Hop_Reasoning/reasoner.py` follows stored facts across several
@@ -83,7 +83,7 @@ Open `.env` and put your key after `GEMINI_API_KEY=`. The file is ignored by git
    ```
 
    In the GraphDB Workbench the same is Setup > Repositories > Create new repository (ID `civicpath-isb`,
-   ruleset OWL2-RL), then Import > Upload RDF files. After the import the repository should report 2,156 explicit statements.
+   ruleset OWL2-RL), then Import > Upload RDF files. After the import the repository should report 2,162 explicit statements.
 
 ## Running
 
