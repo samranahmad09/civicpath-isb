@@ -4,265 +4,16 @@
    xmlns:owl="http://www.w3.org/2002/07/owl#"
    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
 >
+  <rdf:Description rdf:nodeID="n27a6f818cfbf46e2ba4c6633caec76b4b31">
+    <rdf:first rdf:resource="http://example.org/civicpath/ontology#requiresDocument"/>
+    <rdf:rest rdf:nodeID="n27a6f818cfbf46e2ba4c6633caec76b4b32"/>
+  </rdf:Description>
   <rdf:Description rdf:about="http://example.org/civicpath/ontology#ServicePoint">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
     <rdfs:label>Service point</rdfs:label>
     <rdfs:comment>Somewhere a citizen can apply: a physical office or an online portal.</rdfs:comment>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://example.org/civicpath/ontology#IdentityService">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <rdfs:subClassOf rdf:resource="http://example.org/civicpath/ontology#Service"/>
-    <rdfs:label>Identity service</rdfs:label>
-    <rdfs:comment>Registration and identity cards (NADRA).</rdfs:comment>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://example.org/civicpath/ontology#DrivingService">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <rdfs:subClassOf rdf:resource="http://example.org/civicpath/ontology#Service"/>
-    <rdfs:label>Driving service</rdfs:label>
-    <rdfs:comment>Learner permit, driving licence and International Driving Permit.</rdfs:comment>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://example.org/civicpath/ontology#maxFeePKR">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
-    <rdfs:label>maximum fee (PKR)</rdfs:label>
-    <rdfs:comment>Upper end of a fee range.</rdfs:comment>
-    <rdfs:domain rdf:resource="http://example.org/civicpath/ontology#Service"/>
-    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://example.org/civicpath/ontology#livesIn">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
-    <rdfs:subPropertyOf rdf:resource="http://example.org/civicpath/ontology#locatedIn"/>
-    <rdfs:label>lives in</rdfs:label>
-    <rdfs:domain rdf:resource="http://example.org/civicpath/ontology#Citizen"/>
-    <rdfs:range rdf:resource="http://example.org/civicpath/ontology#Area"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://example.org/civicpath/ontology#requiresIfApplicable">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
-    <rdfs:subPropertyOf rdf:resource="http://example.org/civicpath/ontology#listsDocument"/>
-    <rdfs:label>requires if applicable</rdfs:label>
-    <rdfs:comment>Only some applicants need this document (for example an NOC for government employees).</rdfs:comment>
-    <rdfs:domain rdf:resource="http://example.org/civicpath/ontology#Service"/>
-    <rdfs:range rdf:resource="http://example.org/civicpath/ontology#Document"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://example.org/civicpath/ontology#IdentityDocument">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <rdfs:subClassOf rdf:resource="http://example.org/civicpath/ontology#Document"/>
-    <rdfs:label>Identity document</rdfs:label>
-    <rdfs:comment>A document that proves identity, such as a CNIC, CRC or passport.</rdfs:comment>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="n31d1ec985cb045a993530d840fe09c08b1">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-    <owl:onProperty rdf:resource="http://example.org/civicpath/ontology#providedBy"/>
-    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
-    <owl:onClass rdf:resource="http://example.org/civicpath/ontology#Authority"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="n31d1ec985cb045a993530d840fe09c08b15">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <owl:intersectionOf rdf:nodeID="n31d1ec985cb045a993530d840fe09c08b17"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://example.org/civicpath/ontology#phone">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
-    <rdfs:label>phone</rdfs:label>
-    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://example.org/civicpath/ontology#Office">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <rdfs:subClassOf rdf:resource="http://example.org/civicpath/ontology#ServicePoint"/>
-    <rdfs:label>Office</rdfs:label>
-    <rdfs:comment>A physical place where citizens apply.</rdfs:comment>
-    <owl:disjointWith rdf:resource="http://example.org/civicpath/ontology#OnlinePortal"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://example.org/civicpath/ontology#VehicleService">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <rdfs:subClassOf rdf:resource="http://example.org/civicpath/ontology#Service"/>
-    <rdfs:label>Vehicle service</rdfs:label>
-    <rdfs:comment>Vehicle registration and transfer (Excise and Taxation).</rdfs:comment>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="n31d1ec985cb045a993530d840fe09c08b20">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-    <owl:onProperty rdf:resource="http://example.org/civicpath/ontology#availableAt"/>
-    <owl:someValuesFrom rdf:resource="http://example.org/civicpath/ontology#OnlinePortal"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://example.org/civicpath/ontology#listsDocument">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
-    <rdfs:label>lists document</rdfs:label>
-    <rdfs:comment>The document is named on the service's official page, as a mandatory or a conditional requirement.</rdfs:comment>
-    <rdfs:domain rdf:resource="http://example.org/civicpath/ontology#Service"/>
-    <rdfs:range rdf:resource="http://example.org/civicpath/ontology#Document"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://example.org/civicpath/ontology#TravelDocumentService">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <rdfs:subClassOf rdf:resource="http://example.org/civicpath/ontology#Service"/>
-    <rdfs:label>Travel document service</rdfs:label>
-    <rdfs:comment>Passports (DGI&amp;P).</rdfs:comment>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://example.org/civicpath/ontology#sourceKind">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
-    <rdfs:label>source kind</rdfs:label>
-    <rdfs:domain rdf:resource="http://example.org/civicpath/ontology#SourcePage"/>
-    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://example.org/civicpath/ontology#requiresDocument">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
-    <rdfs:subPropertyOf rdf:resource="http://example.org/civicpath/ontology#listsDocument"/>
-    <rdfs:label>requires document</rdfs:label>
-    <rdfs:comment>Every applicant must provide this document.</rdfs:comment>
-    <rdfs:domain rdf:resource="http://example.org/civicpath/ontology#Service"/>
-    <rdfs:range rdf:resource="http://example.org/civicpath/ontology#Document"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://example.org/civicpath/ontology#localCopy">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
-    <rdfs:label>local copy</rdfs:label>
-    <rdfs:comment>File name of the saved copy in Dataset/source_pages.</rdfs:comment>
-    <rdfs:domain rdf:resource="http://example.org/civicpath/ontology#SourcePage"/>
-    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://example.org/civicpath/ontology#Service">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <rdfs:label>Service</rdfs:label>
-    <rdfs:comment>A government service that a citizen can apply for.</rdfs:comment>
-    <rdfs:subClassOf rdf:nodeID="n31d1ec985cb045a993530d840fe09c08b1"/>
-    <rdfs:subClassOf rdf:nodeID="n31d1ec985cb045a993530d840fe09c08b2"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://example.org/civicpath/ontology#SupportingDocument">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <rdfs:subClassOf rdf:resource="http://example.org/civicpath/ontology#Document"/>
-    <rdfs:label>Supporting document</rdfs:label>
-    <rdfs:comment>A form, affidavit, NOC or certificate that supports an application.</rdfs:comment>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="n31d1ec985cb045a993530d840fe09c08b3">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
-    <owl:members rdf:nodeID="n31d1ec985cb045a993530d840fe09c08b4"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="n31d1ec985cb045a993530d840fe09c08b27">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <owl:intersectionOf rdf:nodeID="n31d1ec985cb045a993530d840fe09c08b29"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://example.org/civicpath/ontology#ResidencyService">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <rdfs:subClassOf rdf:resource="http://example.org/civicpath/ontology#Service"/>
-    <rdfs:label>Residency service</rdfs:label>
-    <rdfs:comment>Domicile certificate.</rdfs:comment>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://example.org/civicpath/ontology#PoliceService">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <rdfs:subClassOf rdf:resource="http://example.org/civicpath/ontology#Service"/>
-    <rdfs:label>Police service</rdfs:label>
-    <rdfs:comment>Character certificate, verification, registrations and lost reports.</rdfs:comment>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://example.org/civicpath/ontology#Document">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <rdfs:label>Document</rdfs:label>
-    <rdfs:comment>A type of document that a service requires or issues (for example a CNIC).</rdfs:comment>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://example.org/civicpath/ontology#minimumAge">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
-    <rdfs:label>minimum age</rdfs:label>
-    <rdfs:domain rdf:resource="http://example.org/civicpath/ontology#Service"/>
-    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="n31d1ec985cb045a993530d840fe09c08b12">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-    <owl:onProperty rdf:resource="http://example.org/civicpath/ontology#dependsOn"/>
-    <owl:hasValue rdf:resource="http://example.org/civicpath/resource/service/CNIC_New"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://example.org/civicpath/ontology#providedBy">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
-    <rdfs:label>provided by</rdfs:label>
-    <rdfs:domain rdf:resource="http://example.org/civicpath/ontology#Service"/>
-    <rdfs:range rdf:resource="http://example.org/civicpath/ontology#Authority"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://example.org/civicpath/ontology#openingHours">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
-    <rdfs:label>opening hours</rdfs:label>
-    <rdfs:domain rdf:resource="http://example.org/civicpath/ontology#ServicePoint"/>
-    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://example.org/civicpath/ontology#age">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
-    <rdfs:label>age</rdfs:label>
-    <rdfs:domain rdf:resource="http://example.org/civicpath/ontology#Citizen"/>
-    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://example.org/civicpath/ontology#PoliceRecord">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <rdfs:subClassOf rdf:resource="http://example.org/civicpath/ontology#Document"/>
-    <rdfs:label>Police record</rdfs:label>
-    <rdfs:comment>A record or certificate issued by the police.</rdfs:comment>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://example.org/civicpath/ontology#requiresIslamabadAddress">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
-    <rdfs:label>requires Islamabad address</rdfs:label>
-    <rdfs:comment>True when the applicant's CNIC must show an Islamabad address.</rdfs:comment>
-    <rdfs:domain rdf:resource="http://example.org/civicpath/ontology#Service"/>
-    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://example.org/civicpath/ontology#DocumentIssuingService">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <rdfs:label>Document-issuing service</rdfs:label>
-    <rdfs:comment>A service that issues at least one document. Membership is inferred.</rdfs:comment>
-    <owl:equivalentClass rdf:nodeID="n31d1ec985cb045a993530d840fe09c08b15"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://example.org/civicpath/ontology#countsAs">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#TransitiveProperty"/>
-    <rdfs:label>counts as</rdfs:label>
-    <rdfs:comment>The first document is accepted wherever the second is asked for (an electricity bill counts as a utility bill).</rdfs:comment>
-    <rdfs:domain rdf:resource="http://example.org/civicpath/ontology#Document"/>
-    <rdfs:range rdf:resource="http://example.org/civicpath/ontology#Document"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://example.org/civicpath/ontology#FreeService">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <rdfs:label>Free service</rdfs:label>
-    <rdfs:comment>A service whose normal fee is zero. Membership is inferred.</rdfs:comment>
-    <owl:equivalentClass rdf:nodeID="n31d1ec985cb045a993530d840fe09c08b23"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://example.org/civicpath/ontology#partOf">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#TransitiveProperty"/>
-    <rdfs:label>part of</rdfs:label>
-    <rdfs:comment>A department is part of a larger authority.</rdfs:comment>
-    <rdfs:domain rdf:resource="http://example.org/civicpath/ontology#Authority"/>
-    <rdfs:range rdf:resource="http://example.org/civicpath/ontology#Authority"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://example.org/civicpath/ontology#wantsService">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
-    <rdfs:label>wants service</rdfs:label>
-    <rdfs:domain rdf:resource="http://example.org/civicpath/ontology#Citizen"/>
-    <rdfs:range rdf:resource="http://example.org/civicpath/ontology#Service"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://example.org/civicpath/ontology#dependsOn">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#TransitiveProperty"/>
-    <rdfs:label>depends on</rdfs:label>
-    <rdfs:comment>The second service must be completed before the first can be applied for. Derived from document requirements by the property chain, and transitive.</rdfs:comment>
-    <owl:propertyChainAxiom rdf:nodeID="n31d1ec985cb045a993530d840fe09c08b31"/>
-    <rdfs:domain rdf:resource="http://example.org/civicpath/ontology#Service"/>
-    <rdfs:range rdf:resource="http://example.org/civicpath/ontology#Service"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://example.org/civicpath/ontology#validityMonths">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
-    <rdfs:label>validity (months)</rdfs:label>
-    <rdfs:domain rdf:resource="http://example.org/civicpath/ontology#Service"/>
-    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="n31d1ec985cb045a993530d840fe09c08b23">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <owl:intersectionOf rdf:nodeID="n31d1ec985cb045a993530d840fe09c08b25"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://example.org/civicpath/ontology#Citizen">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <rdfs:subClassOf rdf:resource="http://example.org/civicpath/ontology#Person"/>
-    <rdfs:label>Citizen</rdfs:label>
-    <rdfs:comment>An applicant. All citizens in this graph are synthetic test profiles.</rdfs:comment>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://example.org/civicpath/ontology#Licence">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <rdfs:subClassOf rdf:resource="http://example.org/civicpath/ontology#Document"/>
-    <rdfs:label>Licence</rdfs:label>
-    <rdfs:comment>A permit to drive: learner permit, driving licence or International Driving Permit.</rdfs:comment>
   </rdf:Description>
   <rdf:Description rdf:about="http://example.org/civicpath/ontology#waitingPeriodDays">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
@@ -271,86 +22,16 @@
     <rdfs:domain rdf:resource="http://example.org/civicpath/ontology#Service"/>
     <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="n31d1ec985cb045a993530d840fe09c08b18">
-    <rdf:first rdf:nodeID="n31d1ec985cb045a993530d840fe09c08b16"/>
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://example.org/civicpath/ontology#Authority">
+  <rdf:Description rdf:about="http://example.org/civicpath/ontology#ResidencyService">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <rdfs:label>Authority</rdfs:label>
-    <rdfs:comment>A government body that provides services.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="http://example.org/civicpath/ontology#Service"/>
+    <rdfs:label>Residency service</rdfs:label>
+    <rdfs:comment>Domicile certificate.</rdfs:comment>
   </rdf:Description>
-  <rdf:Description rdf:about="http://example.org/civicpath/ontology#OnlinePortal">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <rdfs:subClassOf rdf:resource="http://example.org/civicpath/ontology#ServicePoint"/>
-    <rdfs:label>Online portal</rdfs:label>
-    <rdfs:comment>A website or mobile app where citizens apply.</rdfs:comment>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://example.org/civicpath/ontology#Place">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <rdfs:label>Place</rdfs:label>
-    <rdfs:comment>A geographical place.</rdfs:comment>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://example.org/civicpath/ontology#url">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
-    <rdfs:label>URL</rdfs:label>
-    <rdfs:domain rdf:resource="http://example.org/civicpath/ontology#SourcePage"/>
-    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#anyURI"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://example.org/civicpath/ontology#DocumentGroup">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <rdfs:subClassOf rdf:resource="http://example.org/civicpath/ontology#Document"/>
-    <rdfs:label>Document group</rdfs:label>
-    <rdfs:comment>A requirement that any one of several documents can meet (for example 'proof of residence'). The accepted documents are linked to the group with countsAs.</rdfs:comment>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://example.org/civicpath/ontology#executiveFeePKR">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
-    <rdfs:label>executive fee (PKR)</rdfs:label>
-    <rdfs:domain rdf:resource="http://example.org/civicpath/ontology#Service"/>
-    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://example.org/civicpath/ontology#issuedBy">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
-    <rdfs:label>issued by</rdfs:label>
-    <rdfs:comment>The service that issues this document.</rdfs:comment>
-    <rdfs:domain rdf:resource="http://example.org/civicpath/ontology#Document"/>
-    <rdfs:range rdf:resource="http://example.org/civicpath/ontology#Service"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://example.org/civicpath/ontology#GovernmentOffice">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <rdfs:subClassOf rdf:resource="http://example.org/civicpath/ontology#Office"/>
-    <rdfs:label>Government office</rdfs:label>
-    <rdfs:comment>Any other government office, such as the Excise and Taxation office.</rdfs:comment>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://example.org/civicpath/ontology#address">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
-    <rdfs:label>address</rdfs:label>
-    <rdfs:domain rdf:resource="http://example.org/civicpath/ontology#ServicePoint"/>
-    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://example.org/civicpath/ontology#OnlineService">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <rdfs:label>Online service</rdfs:label>
-    <rdfs:comment>A service offered through at least one online portal. Membership is inferred.</rdfs:comment>
-    <owl:equivalentClass rdf:nodeID="n31d1ec985cb045a993530d840fe09c08b19"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://example.org/civicpath/ontology#documentedIn">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
-    <rdfs:label>documented in</rdfs:label>
-    <rdfs:comment>Provenance: the official page the facts about this resource come from.</rdfs:comment>
-    <rdfs:range rdf:resource="http://example.org/civicpath/ontology#SourcePage"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://example.org/civicpath/ontology#issues">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
-    <owl:inverseOf rdf:resource="http://example.org/civicpath/ontology#issuedBy"/>
-    <rdfs:label>issues</rdfs:label>
-    <rdfs:domain rdf:resource="http://example.org/civicpath/ontology#Service"/>
-    <rdfs:range rdf:resource="http://example.org/civicpath/ontology#Document"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://example.org/civicpath/ontology#provides">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
-    <owl:inverseOf rdf:resource="http://example.org/civicpath/ontology#providedBy"/>
-    <rdfs:label>provides</rdfs:label>
+  <rdf:Description rdf:about="http://www.w3.org/2004/02/skos/core#altLabel">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+    <rdfs:label>alternative label</rdfs:label>
+    <rdfs:comment>Another name people use for a resource (for example 'B-Form' for a CRC). Used to link the words of a question to graph nodes.</rdfs:comment>
   </rdf:Description>
   <rdf:Description rdf:about="http://example.org/civicpath/ontology#CivilRecord">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
@@ -358,23 +39,33 @@
     <rdfs:label>Civil record</rdfs:label>
     <rdfs:comment>A record of a life event: birth, death, marriage or divorce.</rdfs:comment>
   </rdf:Description>
-  <rdf:Description rdf:about="http://example.org/civicpath/ontology#CitizenFacilitationCentre">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <rdfs:subClassOf rdf:resource="http://example.org/civicpath/ontology#Office"/>
-    <rdfs:label>Citizen Facilitation Centre</rdfs:label>
-    <rdfs:comment>An ICT Administration centre that handles several services.</rdfs:comment>
+  <rdf:Description rdf:about="http://example.org/civicpath/ontology#address">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:label>address</rdfs:label>
+    <rdfs:domain rdf:resource="http://example.org/civicpath/ontology#ServicePoint"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
   </rdf:Description>
-  <rdf:Description rdf:about="http://example.org/civicpath/ontology#VehicleDocument">
+  <rdf:Description rdf:about="http://example.org/civicpath/ontology#PoliceRecord">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
     <rdfs:subClassOf rdf:resource="http://example.org/civicpath/ontology#Document"/>
-    <rdfs:label>Vehicle document</rdfs:label>
-    <rdfs:comment>A document about a vehicle, its purchase or its transfer.</rdfs:comment>
+    <rdfs:label>Police record</rdfs:label>
+    <rdfs:comment>A record or certificate issued by the police.</rdfs:comment>
   </rdf:Description>
-  <rdf:Description rdf:about="http://example.org/civicpath/ontology#cnicShowsIslamabadAddress">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
-    <rdfs:label>CNIC shows Islamabad address</rdfs:label>
-    <rdfs:domain rdf:resource="http://example.org/civicpath/ontology#Citizen"/>
-    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+  <rdf:Description rdf:nodeID="n27a6f818cfbf46e2ba4c6633caec76b4b12">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://example.org/civicpath/ontology#dependsOn"/>
+    <owl:hasValue rdf:resource="http://example.org/civicpath/resource/service/CNIC_New"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/civicpath/ontology#City">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://example.org/civicpath/ontology#Place"/>
+    <rdfs:label>City</rdfs:label>
+    <rdfs:comment>A city (Islamabad).</rdfs:comment>
+    <owl:disjointWith rdf:resource="http://example.org/civicpath/ontology#Area"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n27a6f818cfbf46e2ba4c6633caec76b4b21">
+    <rdf:first rdf:resource="http://example.org/civicpath/ontology#Service"/>
+    <rdf:rest rdf:nodeID="n27a6f818cfbf46e2ba4c6633caec76b4b22"/>
   </rdf:Description>
   <rdf:Description rdf:about="http://example.org/civicpath/ontology#open24x7">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
@@ -382,62 +73,13 @@
     <rdfs:domain rdf:resource="http://example.org/civicpath/ontology#ServicePoint"/>
     <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
   </rdf:Description>
-  <rdf:Description rdf:about="http://purl.org/dc/terms/creator">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  <rdf:Description rdf:nodeID="n27a6f818cfbf46e2ba4c6633caec76b4b26">
+    <rdf:first rdf:nodeID="n27a6f818cfbf46e2ba4c6633caec76b4b24"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="n31d1ec985cb045a993530d840fe09c08b13">
-    <rdf:first rdf:resource="http://example.org/civicpath/ontology#Service"/>
-    <rdf:rest rdf:nodeID="n31d1ec985cb045a993530d840fe09c08b14"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="n31d1ec985cb045a993530d840fe09c08b19">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <owl:intersectionOf rdf:nodeID="n31d1ec985cb045a993530d840fe09c08b21"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://example.org/civicpath/ontology#website">
+  <rdf:Description rdf:about="http://example.org/civicpath/ontology#urgentFeePKR">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
-    <rdfs:label>website</rdfs:label>
-    <rdfs:domain rdf:resource="http://example.org/civicpath/ontology#Authority"/>
-    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#anyURI"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="n31d1ec985cb045a993530d840fe09c08b2">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-    <owl:onProperty rdf:resource="http://example.org/civicpath/ontology#documentedIn"/>
-    <owl:someValuesFrom rdf:resource="http://example.org/civicpath/ontology#SourcePage"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://example.org/civicpath/ontology#normalFeePKR">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
-    <rdfs:label>normal fee (PKR)</rdfs:label>
-    <rdfs:comment>Fee for normal processing; the lowest value when the page gives a range.</rdfs:comment>
-    <rdfs:domain rdf:resource="http://example.org/civicpath/ontology#Service"/>
-    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://example.org/civicpath/ontology#offersService">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
-    <owl:inverseOf rdf:resource="http://example.org/civicpath/ontology#availableAt"/>
-    <rdfs:label>offers service</rdfs:label>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://example.org/civicpath/ontology#availableAt">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
-    <rdfs:label>available at</rdfs:label>
-    <rdfs:domain rdf:resource="http://example.org/civicpath/ontology#Service"/>
-    <rdfs:range rdf:resource="http://example.org/civicpath/ontology#ServicePoint"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://example.org/civicpath/ontology#accessedOn">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
-    <rdfs:label>accessed on</rdfs:label>
-    <rdfs:domain rdf:resource="http://example.org/civicpath/ontology#SourcePage"/>
-    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="n31d1ec985cb045a993530d840fe09c08b4">
-    <rdf:first rdf:resource="http://example.org/civicpath/ontology#Service"/>
-    <rdf:rest rdf:nodeID="n31d1ec985cb045a993530d840fe09c08b5"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://example.org/civicpath/ontology#processingDays">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
-    <rdfs:label>processing days</rdfs:label>
-    <rdfs:comment>Normal processing time in days.</rdfs:comment>
+    <rdfs:label>urgent fee (PKR)</rdfs:label>
     <rdfs:domain rdf:resource="http://example.org/civicpath/ontology#Service"/>
     <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
   </rdf:Description>
@@ -447,145 +89,66 @@
     <rdfs:label>located in</rdfs:label>
     <rdfs:range rdf:resource="http://example.org/civicpath/ontology#Place"/>
   </rdf:Description>
-  <rdf:Description rdf:about="http://example.org/civicpath/ontology#CivilRegistrationService">
+  <rdf:Description rdf:about="http://example.org/civicpath/ontology#holdsDocument">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label>holds document</rdfs:label>
+    <rdfs:domain rdf:resource="http://example.org/civicpath/ontology#Citizen"/>
+    <rdfs:range rdf:resource="http://example.org/civicpath/ontology#Document"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/civicpath/ontology#provides">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <owl:inverseOf rdf:resource="http://example.org/civicpath/ontology#providedBy"/>
+    <rdfs:label>provides</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/civicpath/ontology#offersService">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <owl:inverseOf rdf:resource="http://example.org/civicpath/ontology#availableAt"/>
+    <rdfs:label>offers service</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/civicpath/ontology#VehicleService">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
     <rdfs:subClassOf rdf:resource="http://example.org/civicpath/ontology#Service"/>
-    <rdfs:label>Civil registration service</rdfs:label>
-    <rdfs:comment>Birth, death, marriage and divorce registration.</rdfs:comment>
+    <rdfs:label>Vehicle service</rdfs:label>
+    <rdfs:comment>Vehicle registration and transfer (Excise and Taxation).</rdfs:comment>
+    <skos:altLabel>vehicle services</skos:altLabel>
   </rdf:Description>
-  <rdf:Description rdf:about="http://example.org/civicpath/ontology#NADRACentre">
+  <rdf:Description rdf:about="http://example.org/civicpath/ontology#CitizenFacilitationCentre">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
     <rdfs:subClassOf rdf:resource="http://example.org/civicpath/ontology#Office"/>
-    <rdfs:label>NADRA registration centre</rdfs:label>
-    <rdfs:comment>A NADRA registration centre.</rdfs:comment>
+    <rdfs:label>Citizen Facilitation Centre</rdfs:label>
+    <rdfs:comment>An ICT Administration centre that handles several services.</rdfs:comment>
+    <skos:altLabel>CFC</skos:altLabel>
+    <skos:altLabel>facilitation centre</skos:altLabel>
+    <skos:altLabel>facilitation center</skos:altLabel>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="n31d1ec985cb045a993530d840fe09c08b21">
-    <rdf:first rdf:resource="http://example.org/civicpath/ontology#Service"/>
-    <rdf:rest rdf:nodeID="n31d1ec985cb045a993530d840fe09c08b22"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="n31d1ec985cb045a993530d840fe09c08b31">
-    <rdf:first rdf:resource="http://example.org/civicpath/ontology#requiresDocument"/>
-    <rdf:rest rdf:nodeID="n31d1ec985cb045a993530d840fe09c08b32"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="n31d1ec985cb045a993530d840fe09c08b30">
-    <rdf:first rdf:nodeID="n31d1ec985cb045a993530d840fe09c08b28"/>
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://example.org/civicpath/ontology#Person">
+  <rdf:Description rdf:about="http://example.org/civicpath/ontology#OnlinePortal">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <rdfs:label>Person</rdfs:label>
-    <rdfs:comment>A human being.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="http://example.org/civicpath/ontology#ServicePoint"/>
+    <rdfs:label>Online portal</rdfs:label>
+    <rdfs:comment>A website or mobile app where citizens apply.</rdfs:comment>
+    <skos:altLabel>website</skos:altLabel>
+    <skos:altLabel>web portal</skos:altLabel>
+    <skos:altLabel>mobile app</skos:altLabel>
   </rdf:Description>
-  <rdf:Description rdf:about="http://example.org/civicpath/ontology#FederalAuthority">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <rdfs:subClassOf rdf:resource="http://example.org/civicpath/ontology#Authority"/>
-    <rdfs:label>Federal authority</rdfs:label>
-    <rdfs:comment>A national body, such as NADRA or DGI&amp;P.</rdfs:comment>
-    <owl:disjointWith rdf:resource="http://example.org/civicpath/ontology#CapitalTerritoryAuthority"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="n31d1ec985cb045a993530d840fe09c08b25">
-    <rdf:first rdf:resource="http://example.org/civicpath/ontology#Service"/>
-    <rdf:rest rdf:nodeID="n31d1ec985cb045a993530d840fe09c08b26"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="n31d1ec985cb045a993530d840fe09c08b28">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-    <owl:onProperty rdf:resource="http://example.org/civicpath/ontology#open24x7"/>
-    <owl:hasValue rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:hasValue>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://example.org/civicpath/ontology#CNICDependentService">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <rdfs:label>CNIC-dependent service</rdfs:label>
-    <rdfs:comment>A service that needs a CNIC to be issued first, directly or indirectly. Membership is inferred, never stated.</rdfs:comment>
-    <owl:equivalentClass rdf:nodeID="n31d1ec985cb045a993530d840fe09c08b11"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://example.org/civicpath/ontology#renews">
+  <rdf:Description rdf:about="http://example.org/civicpath/ontology#requiresIfApplicable">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
-    <rdfs:label>renews</rdfs:label>
-    <rdfs:comment>The service renews or replaces an existing document instead of issuing a new kind.</rdfs:comment>
+    <rdfs:subPropertyOf rdf:resource="http://example.org/civicpath/ontology#listsDocument"/>
+    <rdfs:label>requires if applicable</rdfs:label>
+    <rdfs:comment>Only some applicants need this document (for example an NOC for government employees).</rdfs:comment>
     <rdfs:domain rdf:resource="http://example.org/civicpath/ontology#Service"/>
     <rdfs:range rdf:resource="http://example.org/civicpath/ontology#Document"/>
   </rdf:Description>
-  <rdf:Description rdf:about="http://example.org/civicpath/ontology">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
-    <rdfs:label>CivicPath-ISB ontology</rdfs:label>
-    <rdfs:comment>T-Box for a knowledge graph of Islamabad government services: which documents each service requires, which service issues each document, where services are offered, and which citizens are eligible.</rdfs:comment>
-    <dcterms:creator>Team krr-41-civicpath_isb (Samran Ahmad 24I-3013, Syed Saram Mustafa 24I-0001, Abdul Ghafoor 24I-0118)</dcterms:creator>
-    <owl:versionInfo>Iteration 1, 15 November 2026</owl:versionInfo>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="n31d1ec985cb045a993530d840fe09c08b32">
-    <rdf:first rdf:resource="http://example.org/civicpath/ontology#issuedBy"/>
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://example.org/civicpath/ontology#operatedBy">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
-    <rdfs:label>operated by</rdfs:label>
-    <rdfs:domain rdf:resource="http://example.org/civicpath/ontology#ServicePoint"/>
-    <rdfs:range rdf:resource="http://example.org/civicpath/ontology#Authority"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="n31d1ec985cb045a993530d840fe09c08b24">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-    <owl:onProperty rdf:resource="http://example.org/civicpath/ontology#normalFeePKR"/>
-    <owl:hasValue rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</owl:hasValue>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="n31d1ec985cb045a993530d840fe09c08b17">
-    <rdf:first rdf:resource="http://example.org/civicpath/ontology#Service"/>
-    <rdf:rest rdf:nodeID="n31d1ec985cb045a993530d840fe09c08b18"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="n31d1ec985cb045a993530d840fe09c08b6">
-    <rdf:first rdf:resource="http://example.org/civicpath/ontology#Authority"/>
-    <rdf:rest rdf:nodeID="n31d1ec985cb045a993530d840fe09c08b7"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://example.org/civicpath/ontology#Area">
+  <rdf:Description rdf:about="http://example.org/civicpath/ontology#IdentityService">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <rdfs:subClassOf rdf:resource="http://example.org/civicpath/ontology#Place"/>
-    <rdfs:label>Area</rdfs:label>
-    <rdfs:comment>A sector or locality of Islamabad.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="http://example.org/civicpath/ontology#Service"/>
+    <rdfs:label>Identity service</rdfs:label>
+    <rdfs:comment>Registration and identity cards (NADRA).</rdfs:comment>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="n31d1ec985cb045a993530d840fe09c08b16">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-    <owl:onProperty rdf:resource="http://example.org/civicpath/ontology#issues"/>
-    <owl:someValuesFrom rdf:resource="http://example.org/civicpath/ontology#Document"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://example.org/civicpath/ontology#maximumAge">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
-    <rdfs:label>maximum age</rdfs:label>
-    <rdfs:domain rdf:resource="http://example.org/civicpath/ontology#Service"/>
-    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://example.org/civicpath/ontology#PoliceKhidmatMarkaz">
+  <rdf:Description rdf:about="http://example.org/civicpath/ontology#GovernmentOffice">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
     <rdfs:subClassOf rdf:resource="http://example.org/civicpath/ontology#Office"/>
-    <rdfs:label>Police Khidmat Markaz</rdfs:label>
-    <rdfs:comment>A police service centre (PKM).</rdfs:comment>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="n31d1ec985cb045a993530d840fe09c08b29">
-    <rdf:first rdf:resource="http://example.org/civicpath/ontology#ServicePoint"/>
-    <rdf:rest rdf:nodeID="n31d1ec985cb045a993530d840fe09c08b30"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="n31d1ec985cb045a993530d840fe09c08b10">
-    <rdf:first rdf:resource="http://example.org/civicpath/ontology#SourcePage"/>
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://example.org/civicpath/ontology#RoundTheClockServicePoint">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <rdfs:label>Round-the-clock service point</rdfs:label>
-    <rdfs:comment>A service point that is open 24/7. Membership is inferred.</rdfs:comment>
-    <owl:equivalentClass rdf:nodeID="n31d1ec985cb045a993530d840fe09c08b27"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="n31d1ec985cb045a993530d840fe09c08b26">
-    <rdf:first rdf:nodeID="n31d1ec985cb045a993530d840fe09c08b24"/>
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="n31d1ec985cb045a993530d840fe09c08b8">
-    <rdf:first rdf:resource="http://example.org/civicpath/ontology#Place"/>
-    <rdf:rest rdf:nodeID="n31d1ec985cb045a993530d840fe09c08b9"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://example.org/civicpath/ontology#ResidenceDocument">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <rdfs:subClassOf rdf:resource="http://example.org/civicpath/ontology#Document"/>
-    <rdfs:label>Residence document</rdfs:label>
-    <rdfs:comment>A document that can show where someone lives, such as a utility bill or rent agreement.</rdfs:comment>
+    <rdfs:label>Government office</rdfs:label>
+    <rdfs:comment>Any other government office, such as the Excise and Taxation office.</rdfs:comment>
   </rdf:Description>
   <rdf:Description rdf:about="http://example.org/civicpath/ontology#hasPrerequisiteService">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
@@ -595,18 +158,149 @@
     <rdfs:domain rdf:resource="http://example.org/civicpath/ontology#Service"/>
     <rdfs:range rdf:resource="http://example.org/civicpath/ontology#Service"/>
   </rdf:Description>
-  <rdf:Description rdf:about="http://example.org/civicpath/ontology#City">
+  <rdf:Description rdf:about="http://example.org/civicpath/ontology#availableAt">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label>available at</rdfs:label>
+    <rdfs:domain rdf:resource="http://example.org/civicpath/ontology#Service"/>
+    <rdfs:range rdf:resource="http://example.org/civicpath/ontology#ServicePoint"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/civicpath/ontology#maximumAge">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:label>maximum age</rdfs:label>
+    <rdfs:domain rdf:resource="http://example.org/civicpath/ontology#Service"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/civicpath/ontology#Document">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>Document</rdfs:label>
+    <rdfs:comment>A type of document that a service requires or issues (for example a CNIC).</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n27a6f818cfbf46e2ba4c6633caec76b4b7">
+    <rdf:first rdf:resource="http://example.org/civicpath/ontology#ServicePoint"/>
+    <rdf:rest rdf:nodeID="n27a6f818cfbf46e2ba4c6633caec76b4b8"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/civicpath/ontology#TravelDocumentService">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://example.org/civicpath/ontology#Service"/>
+    <rdfs:label>Travel document service</rdfs:label>
+    <rdfs:comment>Passports (DGI&amp;P).</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n27a6f818cfbf46e2ba4c6633caec76b4b9">
+    <rdf:first rdf:resource="http://example.org/civicpath/ontology#Person"/>
+    <rdf:rest rdf:nodeID="n27a6f818cfbf46e2ba4c6633caec76b4b10"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/civicpath/ontology#requiresIslamabadAddress">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:label>requires Islamabad address</rdfs:label>
+    <rdfs:comment>True when the applicant's CNIC must show an Islamabad address.</rdfs:comment>
+    <rdfs:domain rdf:resource="http://example.org/civicpath/ontology#Service"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n27a6f818cfbf46e2ba4c6633caec76b4b25">
+    <rdf:first rdf:resource="http://example.org/civicpath/ontology#Service"/>
+    <rdf:rest rdf:nodeID="n27a6f818cfbf46e2ba4c6633caec76b4b26"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/civicpath/ontology#partOf">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#TransitiveProperty"/>
+    <rdfs:label>part of</rdfs:label>
+    <rdfs:comment>A department is part of a larger authority.</rdfs:comment>
+    <rdfs:domain rdf:resource="http://example.org/civicpath/ontology#Authority"/>
+    <rdfs:range rdf:resource="http://example.org/civicpath/ontology#Authority"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/civicpath/ontology#validityMonths">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:label>validity (months)</rdfs:label>
+    <rdfs:domain rdf:resource="http://example.org/civicpath/ontology#Service"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/civicpath/ontology#requiresDocument">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:subPropertyOf rdf:resource="http://example.org/civicpath/ontology#listsDocument"/>
+    <rdfs:label>requires document</rdfs:label>
+    <rdfs:comment>Every applicant must provide this document.</rdfs:comment>
+    <rdfs:domain rdf:resource="http://example.org/civicpath/ontology#Service"/>
+    <rdfs:range rdf:resource="http://example.org/civicpath/ontology#Document"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/civicpath/ontology#Area">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
     <rdfs:subClassOf rdf:resource="http://example.org/civicpath/ontology#Place"/>
-    <rdfs:label>City</rdfs:label>
-    <rdfs:comment>A city (Islamabad).</rdfs:comment>
-    <owl:disjointWith rdf:resource="http://example.org/civicpath/ontology#Area"/>
+    <rdfs:label>Area</rdfs:label>
+    <rdfs:comment>A sector or locality of Islamabad.</rdfs:comment>
   </rdf:Description>
-  <rdf:Description rdf:about="http://example.org/civicpath/ontology#feeNote">
+  <rdf:Description rdf:about="http://example.org/civicpath/ontology#maxFeePKR">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
-    <rdfs:label>fee note</rdfs:label>
+    <rdfs:label>maximum fee (PKR)</rdfs:label>
+    <rdfs:comment>Upper end of a fee range.</rdfs:comment>
     <rdfs:domain rdf:resource="http://example.org/civicpath/ontology#Service"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/civicpath/ontology#minimumAge">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:label>minimum age</rdfs:label>
+    <rdfs:domain rdf:resource="http://example.org/civicpath/ontology#Service"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/civicpath/ontology#sourceKind">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:label>source kind</rdfs:label>
+    <rdfs:domain rdf:resource="http://example.org/civicpath/ontology#SourcePage"/>
     <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/civicpath/ontology#openingHours">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:label>opening hours</rdfs:label>
+    <rdfs:domain rdf:resource="http://example.org/civicpath/ontology#ServicePoint"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/civicpath/ontology#Office">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://example.org/civicpath/ontology#ServicePoint"/>
+    <rdfs:label>Office</rdfs:label>
+    <rdfs:comment>A physical place where citizens apply.</rdfs:comment>
+    <owl:disjointWith rdf:resource="http://example.org/civicpath/ontology#OnlinePortal"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/civicpath/ontology#Person">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>Person</rdfs:label>
+    <rdfs:comment>A human being.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n27a6f818cfbf46e2ba4c6633caec76b4b24">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://example.org/civicpath/ontology#normalFeePKR"/>
+    <owl:hasValue rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</owl:hasValue>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/civicpath/ontology#NADRACentre">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://example.org/civicpath/ontology#Office"/>
+    <rdfs:label>NADRA registration centre</rdfs:label>
+    <rdfs:comment>A NADRA registration centre.</rdfs:comment>
+    <skos:altLabel>NADRA office</skos:altLabel>
+    <skos:altLabel>NADRA centre</skos:altLabel>
+    <skos:altLabel>NADRA center</skos:altLabel>
+    <skos:altLabel>NRC</skos:altLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/civicpath/ontology#Licence">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://example.org/civicpath/ontology#Document"/>
+    <rdfs:label>Licence</rdfs:label>
+    <rdfs:comment>A permit to drive: learner permit, driving licence or International Driving Permit.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/civicpath/ontology#issuedBy">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label>issued by</rdfs:label>
+    <rdfs:comment>The service that issues this document.</rdfs:comment>
+    <rdfs:domain rdf:resource="http://example.org/civicpath/ontology#Document"/>
+    <rdfs:range rdf:resource="http://example.org/civicpath/ontology#Service"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/civicpath/ontology#renews">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label>renews</rdfs:label>
+    <rdfs:comment>The service renews or replaces an existing document instead of issuing a new kind.</rdfs:comment>
+    <rdfs:domain rdf:resource="http://example.org/civicpath/ontology#Service"/>
+    <rdfs:range rdf:resource="http://example.org/civicpath/ontology#Document"/>
   </rdf:Description>
   <rdf:Description rdf:about="http://example.org/civicpath/ontology#CapitalTerritoryAuthority">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
@@ -614,21 +308,318 @@
     <rdfs:label>Capital Territory authority</rdfs:label>
     <rdfs:comment>A body that serves Islamabad Capital Territory only.</rdfs:comment>
   </rdf:Description>
-  <rdf:Description rdf:about="http://example.org/civicpath/ontology#holdsDocument">
+  <rdf:Description rdf:nodeID="n27a6f818cfbf46e2ba4c6633caec76b4b15">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:intersectionOf rdf:nodeID="n27a6f818cfbf46e2ba4c6633caec76b4b17"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/civicpath/ontology#feeNote">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:label>fee note</rdfs:label>
+    <rdfs:domain rdf:resource="http://example.org/civicpath/ontology#Service"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/civicpath/ontology#issues">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
-    <rdfs:label>holds document</rdfs:label>
-    <rdfs:domain rdf:resource="http://example.org/civicpath/ontology#Citizen"/>
+    <owl:inverseOf rdf:resource="http://example.org/civicpath/ontology#issuedBy"/>
+    <rdfs:label>issues</rdfs:label>
+    <rdfs:domain rdf:resource="http://example.org/civicpath/ontology#Service"/>
     <rdfs:range rdf:resource="http://example.org/civicpath/ontology#Document"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="n31d1ec985cb045a993530d840fe09c08b9">
-    <rdf:first rdf:resource="http://example.org/civicpath/ontology#Person"/>
-    <rdf:rest rdf:nodeID="n31d1ec985cb045a993530d840fe09c08b10"/>
+  <rdf:Description rdf:about="http://example.org/civicpath/ontology#livesIn">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:subPropertyOf rdf:resource="http://example.org/civicpath/ontology#locatedIn"/>
+    <rdfs:label>lives in</rdfs:label>
+    <rdfs:domain rdf:resource="http://example.org/civicpath/ontology#Citizen"/>
+    <rdfs:range rdf:resource="http://example.org/civicpath/ontology#Area"/>
   </rdf:Description>
-  <rdf:Description rdf:about="http://example.org/civicpath/ontology#urgentFeePKR">
+  <rdf:Description rdf:about="http://example.org/civicpath/ontology#website">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
-    <rdfs:label>urgent fee (PKR)</rdfs:label>
+    <rdfs:label>website</rdfs:label>
+    <rdfs:domain rdf:resource="http://example.org/civicpath/ontology#Authority"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#anyURI"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/civicpath/ontology#Authority">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>Authority</rdfs:label>
+    <rdfs:comment>A government body that provides services.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n27a6f818cfbf46e2ba4c6633caec76b4b5">
+    <rdf:first rdf:resource="http://example.org/civicpath/ontology#Document"/>
+    <rdf:rest rdf:nodeID="n27a6f818cfbf46e2ba4c6633caec76b4b6"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n27a6f818cfbf46e2ba4c6633caec76b4b29">
+    <rdf:first rdf:resource="http://example.org/civicpath/ontology#ServicePoint"/>
+    <rdf:rest rdf:nodeID="n27a6f818cfbf46e2ba4c6633caec76b4b30"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/civicpath/ontology#FreeService">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>Free service</rdfs:label>
+    <rdfs:comment>A service whose normal fee is zero. Membership is inferred.</rdfs:comment>
+    <owl:equivalentClass rdf:nodeID="n27a6f818cfbf46e2ba4c6633caec76b4b23"/>
+    <skos:altLabel>free service</skos:altLabel>
+    <skos:altLabel>free of charge</skos:altLabel>
+    <skos:altLabel>no fee</skos:altLabel>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n27a6f818cfbf46e2ba4c6633caec76b4b20">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://example.org/civicpath/ontology#availableAt"/>
+    <owl:someValuesFrom rdf:resource="http://example.org/civicpath/ontology#OnlinePortal"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/civicpath/ontology#dependsOn">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#TransitiveProperty"/>
+    <rdfs:label>depends on</rdfs:label>
+    <rdfs:comment>The second service must be completed before the first can be applied for. Derived from document requirements by the property chain, and transitive.</rdfs:comment>
+    <owl:propertyChainAxiom rdf:nodeID="n27a6f818cfbf46e2ba4c6633caec76b4b31"/>
+    <rdfs:domain rdf:resource="http://example.org/civicpath/ontology#Service"/>
+    <rdfs:range rdf:resource="http://example.org/civicpath/ontology#Service"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/civicpath/ontology#age">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:label>age</rdfs:label>
+    <rdfs:domain rdf:resource="http://example.org/civicpath/ontology#Citizen"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/civicpath/ontology#RoundTheClockServicePoint">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>Round-the-clock service point</rdfs:label>
+    <rdfs:comment>A service point that is open 24/7. Membership is inferred.</rdfs:comment>
+    <owl:equivalentClass rdf:nodeID="n27a6f818cfbf46e2ba4c6633caec76b4b27"/>
+    <skos:altLabel>24/7</skos:altLabel>
+    <skos:altLabel>24 hours</skos:altLabel>
+    <skos:altLabel>round the clock</skos:altLabel>
+    <skos:altLabel>open all night</skos:altLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/civicpath/ontology#countsAs">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#TransitiveProperty"/>
+    <rdfs:label>counts as</rdfs:label>
+    <rdfs:comment>The first document is accepted wherever the second is asked for (an electricity bill counts as a utility bill).</rdfs:comment>
+    <rdfs:domain rdf:resource="http://example.org/civicpath/ontology#Document"/>
+    <rdfs:range rdf:resource="http://example.org/civicpath/ontology#Document"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/civicpath/ontology#documentedIn">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label>documented in</rdfs:label>
+    <rdfs:comment>Provenance: the official page the facts about this resource come from.</rdfs:comment>
+    <rdfs:range rdf:resource="http://example.org/civicpath/ontology#SourcePage"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n27a6f818cfbf46e2ba4c6633caec76b4b3">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+    <owl:members rdf:nodeID="n27a6f818cfbf46e2ba4c6633caec76b4b4"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/civicpath/ontology#CivilRegistrationService">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://example.org/civicpath/ontology#Service"/>
+    <rdfs:label>Civil registration service</rdfs:label>
+    <rdfs:comment>Birth, death, marriage and divorce registration.</rdfs:comment>
+    <skos:altLabel>civil registration</skos:altLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/civicpath/ontology#SupportingDocument">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://example.org/civicpath/ontology#Document"/>
+    <rdfs:label>Supporting document</rdfs:label>
+    <rdfs:comment>A form, affidavit, NOC or certificate that supports an application.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/civicpath/ontology#Citizen">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://example.org/civicpath/ontology#Person"/>
+    <rdfs:label>Citizen</rdfs:label>
+    <rdfs:comment>An applicant. All citizens in this graph are synthetic test profiles.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/civicpath/ontology#DrivingService">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://example.org/civicpath/ontology#Service"/>
+    <rdfs:label>Driving service</rdfs:label>
+    <rdfs:comment>Learner permit, driving licence and International Driving Permit.</rdfs:comment>
+    <skos:altLabel>driving services</skos:altLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/civicpath/ontology#CNICDependentService">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>CNIC-dependent service</rdfs:label>
+    <rdfs:comment>A service that needs a CNIC to be issued first, directly or indirectly. Membership is inferred, never stated.</rdfs:comment>
+    <owl:equivalentClass rdf:nodeID="n27a6f818cfbf46e2ba4c6633caec76b4b11"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/civicpath/ontology#FederalAuthority">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://example.org/civicpath/ontology#Authority"/>
+    <rdfs:label>Federal authority</rdfs:label>
+    <rdfs:comment>A national body, such as NADRA or DGI&amp;P.</rdfs:comment>
+    <owl:disjointWith rdf:resource="http://example.org/civicpath/ontology#CapitalTerritoryAuthority"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/civicpath/ontology#PoliceKhidmatMarkaz">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://example.org/civicpath/ontology#Office"/>
+    <rdfs:label>Police Khidmat Markaz</rdfs:label>
+    <rdfs:comment>A police service centre (PKM).</rdfs:comment>
+    <skos:altLabel>PKM</skos:altLabel>
+    <skos:altLabel>police service centre</skos:altLabel>
+    <skos:altLabel>police service center</skos:altLabel>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n27a6f818cfbf46e2ba4c6633caec76b4b23">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:intersectionOf rdf:nodeID="n27a6f818cfbf46e2ba4c6633caec76b4b25"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/civicpath/ontology#normalFeePKR">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:label>normal fee (PKR)</rdfs:label>
+    <rdfs:comment>Fee for normal processing; the lowest value when the page gives a range.</rdfs:comment>
     <rdfs:domain rdf:resource="http://example.org/civicpath/ontology#Service"/>
     <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/civicpath/ontology#PoliceService">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://example.org/civicpath/ontology#Service"/>
+    <rdfs:label>Police service</rdfs:label>
+    <rdfs:comment>Character certificate, verification, registrations and lost reports.</rdfs:comment>
+    <skos:altLabel>police services</skos:altLabel>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n27a6f818cfbf46e2ba4c6633caec76b4b17">
+    <rdf:first rdf:resource="http://example.org/civicpath/ontology#Service"/>
+    <rdf:rest rdf:nodeID="n27a6f818cfbf46e2ba4c6633caec76b4b18"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/civicpath/ontology#listsDocument">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label>lists document</rdfs:label>
+    <rdfs:comment>The document is named on the service's official page, as a mandatory or a conditional requirement.</rdfs:comment>
+    <rdfs:domain rdf:resource="http://example.org/civicpath/ontology#Service"/>
+    <rdfs:range rdf:resource="http://example.org/civicpath/ontology#Document"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/civicpath/ontology#VehicleDocument">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://example.org/civicpath/ontology#Document"/>
+    <rdfs:label>Vehicle document</rdfs:label>
+    <rdfs:comment>A document about a vehicle, its purchase or its transfer.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n27a6f818cfbf46e2ba4c6633caec76b4b8">
+    <rdf:first rdf:resource="http://example.org/civicpath/ontology#Place"/>
+    <rdf:rest rdf:nodeID="n27a6f818cfbf46e2ba4c6633caec76b4b9"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/civicpath/ontology#OnlineService">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>Online service</rdfs:label>
+    <rdfs:comment>A service offered through at least one online portal. Membership is inferred.</rdfs:comment>
+    <owl:equivalentClass rdf:nodeID="n27a6f818cfbf46e2ba4c6633caec76b4b19"/>
+    <skos:altLabel>online service</skos:altLabel>
+    <skos:altLabel>apply online</skos:altLabel>
+    <skos:altLabel>online application</skos:altLabel>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n27a6f818cfbf46e2ba4c6633caec76b4b10">
+    <rdf:first rdf:resource="http://example.org/civicpath/ontology#SourcePage"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n27a6f818cfbf46e2ba4c6633caec76b4b18">
+    <rdf:first rdf:nodeID="n27a6f818cfbf46e2ba4c6633caec76b4b16"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n27a6f818cfbf46e2ba4c6633caec76b4b6">
+    <rdf:first rdf:resource="http://example.org/civicpath/ontology#Authority"/>
+    <rdf:rest rdf:nodeID="n27a6f818cfbf46e2ba4c6633caec76b4b7"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/civicpath/ontology#accessedOn">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:label>accessed on</rdfs:label>
+    <rdfs:domain rdf:resource="http://example.org/civicpath/ontology#SourcePage"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/civicpath/ontology#DocumentIssuingService">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>Document-issuing service</rdfs:label>
+    <rdfs:comment>A service that issues at least one document. Membership is inferred.</rdfs:comment>
+    <owl:equivalentClass rdf:nodeID="n27a6f818cfbf46e2ba4c6633caec76b4b15"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/civicpath/ontology#cnicShowsIslamabadAddress">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:label>CNIC shows Islamabad address</rdfs:label>
+    <rdfs:domain rdf:resource="http://example.org/civicpath/ontology#Citizen"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n27a6f818cfbf46e2ba4c6633caec76b4b13">
+    <rdf:first rdf:resource="http://example.org/civicpath/ontology#Service"/>
+    <rdf:rest rdf:nodeID="n27a6f818cfbf46e2ba4c6633caec76b4b14"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n27a6f818cfbf46e2ba4c6633caec76b4b14">
+    <rdf:first rdf:nodeID="n27a6f818cfbf46e2ba4c6633caec76b4b12"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/civicpath/ontology#phone">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:label>phone</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/civicpath/ontology#processingDays">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:label>processing days</rdfs:label>
+    <rdfs:comment>Normal processing time in days.</rdfs:comment>
+    <rdfs:domain rdf:resource="http://example.org/civicpath/ontology#Service"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/civicpath/ontology#Place">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>Place</rdfs:label>
+    <rdfs:comment>A geographical place.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/civicpath/ontology#DocumentGroup">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://example.org/civicpath/ontology#Document"/>
+    <rdfs:label>Document group</rdfs:label>
+    <rdfs:comment>A requirement that any one of several documents can meet (for example 'proof of residence'). The accepted documents are linked to the group with countsAs.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/civicpath/ontology#ResidenceDocument">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://example.org/civicpath/ontology#Document"/>
+    <rdfs:label>Residence document</rdfs:label>
+    <rdfs:comment>A document that can show where someone lives, such as a utility bill or rent agreement.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/civicpath/ontology#localCopy">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:label>local copy</rdfs:label>
+    <rdfs:comment>File name of the saved copy in Dataset/source_pages.</rdfs:comment>
+    <rdfs:domain rdf:resource="http://example.org/civicpath/ontology#SourcePage"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/civicpath/ontology#url">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:label>URL</rdfs:label>
+    <rdfs:domain rdf:resource="http://example.org/civicpath/ontology#SourcePage"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#anyURI"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n27a6f818cfbf46e2ba4c6633caec76b4b16">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://example.org/civicpath/ontology#issues"/>
+    <owl:someValuesFrom rdf:resource="http://example.org/civicpath/ontology#Document"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/civicpath/ontology">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+    <rdfs:label>CivicPath-ISB ontology</rdfs:label>
+    <rdfs:comment>T-Box for a knowledge graph of Islamabad government services: which documents each service requires, which service issues each document, where services are offered, and which citizens are eligible.</rdfs:comment>
+    <dcterms:creator>Team krr-41-civicpath_isb (Samran Ahmad 24I-3013, Syed Saram Mustafa 24I-0001, Abdul Ghafoor 24I-0118)</dcterms:creator>
+    <owl:versionInfo>Iteration 2, November 2026</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n27a6f818cfbf46e2ba4c6633caec76b4b11">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:intersectionOf rdf:nodeID="n27a6f818cfbf46e2ba4c6633caec76b4b13"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n27a6f818cfbf46e2ba4c6633caec76b4b28">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://example.org/civicpath/ontology#open24x7"/>
+    <owl:hasValue rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:hasValue>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/civicpath/ontology#Service">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>Service</rdfs:label>
+    <rdfs:comment>A government service that a citizen can apply for.</rdfs:comment>
+    <rdfs:subClassOf rdf:nodeID="n27a6f818cfbf46e2ba4c6633caec76b4b1"/>
+    <rdfs:subClassOf rdf:nodeID="n27a6f818cfbf46e2ba4c6633caec76b4b2"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/civicpath/ontology#operatedBy">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label>operated by</rdfs:label>
+    <rdfs:domain rdf:resource="http://example.org/civicpath/ontology#ServicePoint"/>
+    <rdfs:range rdf:resource="http://example.org/civicpath/ontology#Authority"/>
   </rdf:Description>
   <rdf:Description rdf:about="http://example.org/civicpath/ontology#fastestProcessingDays">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
@@ -637,9 +628,20 @@
     <rdfs:domain rdf:resource="http://example.org/civicpath/ontology#Service"/>
     <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="n31d1ec985cb045a993530d840fe09c08b14">
-    <rdf:first rdf:nodeID="n31d1ec985cb045a993530d840fe09c08b12"/>
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  <rdf:Description rdf:about="http://example.org/civicpath/ontology#IdentityDocument">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://example.org/civicpath/ontology#Document"/>
+    <rdfs:label>Identity document</rdfs:label>
+    <rdfs:comment>A document that proves identity, such as a CNIC, CRC or passport.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/civicpath/ontology#providedBy">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label>provided by</rdfs:label>
+    <rdfs:domain rdf:resource="http://example.org/civicpath/ontology#Service"/>
+    <rdfs:range rdf:resource="http://example.org/civicpath/ontology#Authority"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.org/dc/terms/creator">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
   </rdf:Description>
   <rdf:Description rdf:about="http://example.org/civicpath/ontology#PassportOffice">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
@@ -647,25 +649,56 @@
     <rdfs:label>Passport office</rdfs:label>
     <rdfs:comment>A DGI&amp;P passport office.</rdfs:comment>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="n27a6f818cfbf46e2ba4c6633caec76b4b1">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://example.org/civicpath/ontology#providedBy"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onClass rdf:resource="http://example.org/civicpath/ontology#Authority"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n27a6f818cfbf46e2ba4c6633caec76b4b22">
+    <rdf:first rdf:nodeID="n27a6f818cfbf46e2ba4c6633caec76b4b20"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n27a6f818cfbf46e2ba4c6633caec76b4b27">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:intersectionOf rdf:nodeID="n27a6f818cfbf46e2ba4c6633caec76b4b29"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n27a6f818cfbf46e2ba4c6633caec76b4b30">
+    <rdf:first rdf:nodeID="n27a6f818cfbf46e2ba4c6633caec76b4b28"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/civicpath/ontology#executiveFeePKR">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:label>executive fee (PKR)</rdfs:label>
+    <rdfs:domain rdf:resource="http://example.org/civicpath/ontology#Service"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n27a6f818cfbf46e2ba4c6633caec76b4b2">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://example.org/civicpath/ontology#documentedIn"/>
+    <owl:someValuesFrom rdf:resource="http://example.org/civicpath/ontology#SourcePage"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n27a6f818cfbf46e2ba4c6633caec76b4b32">
+    <rdf:first rdf:resource="http://example.org/civicpath/ontology#issuedBy"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/civicpath/ontology#wantsService">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label>wants service</rdfs:label>
+    <rdfs:domain rdf:resource="http://example.org/civicpath/ontology#Citizen"/>
+    <rdfs:range rdf:resource="http://example.org/civicpath/ontology#Service"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n27a6f818cfbf46e2ba4c6633caec76b4b19">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:intersectionOf rdf:nodeID="n27a6f818cfbf46e2ba4c6633caec76b4b21"/>
+  </rdf:Description>
   <rdf:Description rdf:about="http://example.org/civicpath/ontology#SourcePage">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
     <rdfs:label>Source page</rdfs:label>
     <rdfs:comment>An official web page that a fact was taken from.</rdfs:comment>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="n31d1ec985cb045a993530d840fe09c08b11">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <owl:intersectionOf rdf:nodeID="n31d1ec985cb045a993530d840fe09c08b13"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="n31d1ec985cb045a993530d840fe09c08b22">
-    <rdf:first rdf:nodeID="n31d1ec985cb045a993530d840fe09c08b20"/>
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="n31d1ec985cb045a993530d840fe09c08b7">
-    <rdf:first rdf:resource="http://example.org/civicpath/ontology#ServicePoint"/>
-    <rdf:rest rdf:nodeID="n31d1ec985cb045a993530d840fe09c08b8"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="n31d1ec985cb045a993530d840fe09c08b5">
-    <rdf:first rdf:resource="http://example.org/civicpath/ontology#Document"/>
-    <rdf:rest rdf:nodeID="n31d1ec985cb045a993530d840fe09c08b6"/>
+  <rdf:Description rdf:nodeID="n27a6f818cfbf46e2ba4c6633caec76b4b4">
+    <rdf:first rdf:resource="http://example.org/civicpath/ontology#Service"/>
+    <rdf:rest rdf:nodeID="n27a6f818cfbf46e2ba4c6633caec76b4b5"/>
   </rdf:Description>
 </rdf:RDF>

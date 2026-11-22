@@ -5,15 +5,19 @@
 @prefix rdfs:    <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix xsd:     <http://www.w3.org/2001/XMLSchema#> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix skos:    <http://www.w3.org/2004/02/skos/core#> .
 
 <http://example.org/civicpath/ontology>
     a owl:Ontology ;
     rdfs:label "CivicPath-ISB ontology" ;
     rdfs:comment "T-Box for a knowledge graph of Islamabad government services: which documents each service requires, which service issues each document, where services are offered, and which citizens are eligible." ;
     dcterms:creator "Team krr-41-civicpath_isb (Samran Ahmad 24I-3013, Syed Saram Mustafa 24I-0001, Abdul Ghafoor 24I-0118)" ;
-    owl:versionInfo "Iteration 1, 15 November 2026" .
+    owl:versionInfo "Iteration 2, November 2026" .
 
 dcterms:creator a owl:AnnotationProperty .
+skos:altLabel a owl:AnnotationProperty ;
+    rdfs:label "alternative label" ;
+    rdfs:comment "Another name people use for a resource (for example 'B-Form' for a CRC). Used to link the words of a question to graph nodes." .
 
 cp:Service a owl:Class ;
     rdfs:label "Service" ;
@@ -223,3 +227,15 @@ cp:url a owl:DatatypeProperty ; rdfs:label "URL" ; rdfs:domain cp:SourcePage ; r
 cp:accessedOn a owl:DatatypeProperty ; rdfs:label "accessed on" ; rdfs:domain cp:SourcePage ; rdfs:range xsd:dateTime .
 cp:sourceKind a owl:DatatypeProperty ; rdfs:label "source kind" ; rdfs:domain cp:SourcePage ; rdfs:range xsd:string .
 cp:localCopy a owl:DatatypeProperty ; rdfs:label "local copy" ; rdfs:comment "File name of the saved copy in Dataset/source_pages." ; rdfs:domain cp:SourcePage ; rdfs:range xsd:string .
+
+cp:OnlineService skos:altLabel "online service", "apply online", "online application" .
+cp:FreeService skos:altLabel "free service", "free of charge", "no fee" .
+cp:RoundTheClockServicePoint skos:altLabel "24/7", "24 hours", "round the clock", "open all night" .
+cp:PoliceKhidmatMarkaz skos:altLabel "PKM", "police service centre", "police service center" .
+cp:CitizenFacilitationCentre skos:altLabel "CFC", "facilitation centre", "facilitation center" .
+cp:NADRACentre skos:altLabel "NADRA office", "NADRA centre", "NADRA center", "NRC" .
+cp:OnlinePortal skos:altLabel "website", "web portal", "mobile app" .
+cp:CivilRegistrationService skos:altLabel "civil registration" .
+cp:PoliceService skos:altLabel "police services" .
+cp:DrivingService skos:altLabel "driving services" .
+cp:VehicleService skos:altLabel "vehicle services" .
