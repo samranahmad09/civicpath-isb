@@ -11,3 +11,5 @@ Report/*.docx
 REVIEW_DEMO_GUIDE.md
 make_zip.py
 sync_teammates.ps1
+Ontology/verify/jars/
+Ontology/verify/classes/
