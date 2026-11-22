@@ -1,0 +1,9 @@
+template,questions,count,reasoner_exact_match,reasoner_precision,reasoner_recall,reasoner_f1,one_hop_exact_match,one_hop_precision,one_hop_recall,one_hop_f1
+T1 prerequisites of a service,all,26,1.00,1.00,1.00,1.00,0.35,1.00,0.57,0.73
+T1 prerequisites of a service,needs multi-hop,17,1.00,1.00,1.00,1.00,0.00,1.00,0.55,0.71
+T2 services that need a service first,all,7,1.00,1.00,1.00,1.00,0.57,1.00,0.57,0.73
+T2 services that need a service first,needs multi-hop,3,1.00,1.00,1.00,1.00,0.00,1.00,0.50,0.67
+T3 services that involve an authority,all,8,1.00,1.00,1.00,1.00,0.75,1.00,0.83,0.91
+T3 services that involve an authority,needs multi-hop,2,1.00,1.00,1.00,1.00,0.00,1.00,0.72,0.84
+All templates,all,41,1.00,1.00,1.00,1.00,0.46,1.00,0.68,0.81
+All templates,needs multi-hop,22,1.00,1.00,1.00,1.00,0.00,1.00,0.59,0.74

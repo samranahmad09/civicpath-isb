@@ -1,0 +1,42 @@
+template,question,gold_answers,reasoner_answers,one_hop_answers,needs_multi_hop,reasoner_exact,one_hop_exact,found_only_by_multi_hop
+T1 prerequisites of a service,svc:BirthRegistration,0,0,0,no,True,True,
+T1 prerequisites of a service,svc:CNIC_New,1,1,1,no,True,True,
+T1 prerequisites of a service,svc:CNIC_Renewal,2,2,1,yes,True,False,svc:BirthRegistration
+T1 prerequisites of a service,svc:CRC_Registration,1,1,1,no,True,True,
+T1 prerequisites of a service,svc:CharacterCertificate,3,3,1,yes,True,False,svc:BirthRegistration; svc:CNIC_New
+T1 prerequisites of a service,svc:DeathRegistration,0,0,0,no,True,True,
+T1 prerequisites of a service,svc:DivorceRegistration,2,2,1,yes,True,False,svc:BirthRegistration
+T1 prerequisites of a service,svc:Domicile,2,2,1,yes,True,False,svc:BirthRegistration
+T1 prerequisites of a service,svc:DrivingLicence,3,3,2,yes,True,False,svc:BirthRegistration
+T1 prerequisites of a service,svc:DrivingLicenceDuplicate,3,3,2,yes,True,False,svc:BirthRegistration
+T1 prerequisites of a service,svc:DrivingLicenceRenewal,4,4,2,yes,True,False,svc:BirthRegistration; svc:LearnerPermit
+T1 prerequisites of a service,svc:FRC,0,0,0,no,True,True,
+T1 prerequisites of a service,svc:GeneralPoliceVerification,0,0,0,no,True,True,
+T1 prerequisites of a service,svc:IDP,5,5,3,yes,True,False,svc:BirthRegistration; svc:LearnerPermit
+T1 prerequisites of a service,svc:JuvenileCard,1,1,1,no,True,True,
+T1 prerequisites of a service,svc:LearnerPermit,2,2,1,yes,True,False,svc:BirthRegistration
+T1 prerequisites of a service,svc:LostReport,2,2,1,yes,True,False,svc:BirthRegistration
+T1 prerequisites of a service,svc:MarriageRegistration,2,2,1,yes,True,False,svc:BirthRegistration
+T1 prerequisites of a service,svc:Passport_Adult,2,2,1,yes,True,False,svc:BirthRegistration
+T1 prerequisites of a service,svc:Passport_LostReissue,3,3,2,yes,True,False,svc:BirthRegistration
+T1 prerequisites of a service,svc:Passport_Minor10to17,0,0,0,no,True,True,
+T1 prerequisites of a service,svc:Passport_MinorUnder10,0,0,0,no,True,True,
+T1 prerequisites of a service,svc:ServantRegistration,2,2,1,yes,True,False,svc:BirthRegistration
+T1 prerequisites of a service,svc:TenantRegistration,2,2,1,yes,True,False,svc:BirthRegistration
+T1 prerequisites of a service,svc:VehicleRegistration,2,2,1,yes,True,False,svc:BirthRegistration
+T1 prerequisites of a service,svc:VehicleTransfer,3,3,2,yes,True,False,svc:BirthRegistration
+T2 services that need a service first,svc:BirthRegistration,20,20,3,yes,True,False,svc:CNIC_Renewal; svc:CharacterCertificate; svc:DivorceRegistration; svc:Domicile; svc:DrivingLicence; svc:DrivingLicenceDuplicate; svc:DrivingLicenceRenewal; svc:IDP; svc:LearnerPermit; svc:LostReport; svc:MarriageRegistration; svc:Passport_Adult; svc:Passport_LostReissue; svc:ServantRegistration; svc:TenantRegistration; svc:VehicleRegistration; svc:VehicleTransfer
+T2 services that need a service first,svc:CNIC_New,17,17,16,yes,True,False,svc:CharacterCertificate
+T2 services that need a service first,svc:DrivingLicence,2,2,2,no,True,True,
+T2 services that need a service first,svc:LearnerPermit,3,3,1,yes,True,False,svc:DrivingLicenceRenewal; svc:IDP
+T2 services that need a service first,svc:LostReport,2,2,2,no,True,True,
+T2 services that need a service first,svc:Passport_Adult,2,2,2,no,True,True,
+T2 services that need a service first,svc:VehicleRegistration,1,1,1,no,True,True,
+T3 services that involve an authority,auth:DGIP,6,6,6,no,True,True,
+T3 services that involve an authority,auth:ICTAdministration,22,22,11,yes,True,False,svc:CNIC_Renewal; svc:CharacterCertificate; svc:DrivingLicence; svc:DrivingLicenceDuplicate; svc:DrivingLicenceRenewal; svc:LearnerPermit; svc:LostReport; svc:Passport_Adult; svc:Passport_LostReissue; svc:ServantRegistration; svc:TenantRegistration
+T3 services that involve an authority,auth:ICTDistrictAdministration,2,2,2,no,True,True,
+T3 services that involve an authority,auth:ICTExcise,2,2,2,no,True,True,
+T3 services that involve an authority,auth:ICTLocalGovernment,2,2,2,no,True,True,
+T3 services that involve an authority,auth:ITP,5,5,5,no,True,True,
+T3 services that involve an authority,auth:IslamabadPolice,11,11,11,no,True,True,
+T3 services that involve an authority,auth:NADRA,21,21,20,yes,True,False,svc:CharacterCertificate
