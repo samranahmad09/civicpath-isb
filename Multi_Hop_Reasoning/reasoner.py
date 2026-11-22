@@ -140,9 +140,20 @@ class Reasoner:
             if service not in provided:
                 routes = [path + provided[target] for target, paths in self.prerequisites(service).items()
                           if target in provided for path in paths]
+                routes += self.group_routes(service, provided)
                 if routes:
                     involved[service] = sorted(routes, key=len)
         return provided, involved
+
+    def group_routes(self, service, provided):
+        routes = []
+        for p, group in self.out[service]:
+            if p == REQUIRES and self.kind.get(group) == "DocumentGroup":
+                for member, path in self.members(group).items():
+                    for q, issuer in self.out[member]:
+                        if q == ISSUED_BY and issuer in provided:
+                            routes.append([(service, p, group)] + list(reversed(path)) + [(member, q, issuer)] + provided[issuer])
+        return routes
 
     def add_holding(self, held, document, evidence):
         held.setdefault(document, evidence)

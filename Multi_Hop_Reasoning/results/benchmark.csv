@@ -39,4 +39,4 @@ T3 services that involve an authority,auth:ICTExcise,2,2,2,no,True,True,
 T3 services that involve an authority,auth:ICTLocalGovernment,2,2,2,no,True,True,
 T3 services that involve an authority,auth:ITP,5,5,5,no,True,True,
 T3 services that involve an authority,auth:IslamabadPolice,11,11,11,no,True,True,
-T3 services that involve an authority,auth:NADRA,21,21,20,yes,True,False,svc:CharacterCertificate
+T3 services that involve an authority,auth:NADRA,24,24,20,yes,True,False,svc:CharacterCertificate; svc:GeneralPoliceVerification; svc:Passport_Minor10to17; svc:Passport_MinorUnder10
