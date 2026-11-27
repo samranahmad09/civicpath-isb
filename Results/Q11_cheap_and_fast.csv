@@ -1,0 +1,9 @@
+service,normalFeePKR,processingDays
+Lost report (lost documents or items),0,1
+Child Registration Certificate (CRC / B-Form),50,7
+Birth registration certificate,200,7
+Death registration certificate,200,7
+Domicile certificate (ICT),200,7
+Marriage registration certificate,200,7
+Servant (domestic staff) registration,500,1
+Tenant registration,500,1

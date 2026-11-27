@@ -1,0 +1,6 @@
+prerequisite
+http://example.org/civicpath/resource/service/BirthRegistration
+http://example.org/civicpath/resource/service/CNIC_New
+http://example.org/civicpath/resource/service/DrivingLicence
+http://example.org/civicpath/resource/service/LearnerPermit
+http://example.org/civicpath/resource/service/Passport_Adult

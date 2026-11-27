@@ -1,0 +1,12 @@
+citizen,wants,eligibleNow,missingDocuments,otherRulesBroken
+Ali (synthetic),Tenant registration,yes,,
+Ayesha (synthetic),International Driving Permit (IDP),no,"CNIC (the applicant's own national identity card), Computerised driving licence, Valid foreign visa, Pakistani passport","needs New CNIC (first national identity card) first (minimum age 18), needs Ordinary e-passport (adult) first (minimum age 18)"
+Bilal (synthetic),Domicile certificate (ICT),no,Affidavit,
+Bilal (synthetic),Learner permit (motorcycle / car),yes,,
+Fatima (synthetic),Ordinary e-passport (minor aged 10 to 17),yes,,
+Hamza (synthetic),Learner permit (motorcycle / car),no,,CNIC must show an Islamabad address
+Kamran (synthetic),New vehicle registration,yes,,
+Mariam (synthetic),"Driving licence (motorcycle + car, non-professional)",yes,,
+Sana (synthetic),International Driving Permit (IDP),yes,,
+Usman (synthetic),Passport re-issue after loss,yes,,
+Zainab (synthetic),Ordinary e-passport (minor under 10),no,Child ID under 10 (CRC or FRC),

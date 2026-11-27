@@ -1,0 +1,8 @@
+check,count
+services without an official source page,0
+services without exactly one providing authority,0
+services with no mandatory document,0
+resources without a label,0
+services nobody can reach (no service point),0
+services that depend on themselves (cycle),0
+documents in the graph (for information),67

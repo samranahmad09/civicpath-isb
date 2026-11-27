@@ -1,0 +1,4 @@
+dependsOn
+http://example.org/civicpath/resource/service/BirthRegistration
+http://example.org/civicpath/resource/service/CNIC_New
+http://example.org/civicpath/resource/service/VehicleRegistration

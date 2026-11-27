@@ -1,0 +1,3 @@
+missingDocument,issuedBy,minimumAge,oldEnough
+CNIC (the applicant's own national identity card),New CNIC (first national identity card),18,false
+Medical certificate (ITP Medical Form-B),,,true

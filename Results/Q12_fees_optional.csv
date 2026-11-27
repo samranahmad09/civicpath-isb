@@ -1,0 +1,27 @@
+service,normalFeePKR,urgentFeePKR,executiveFeePKR,feeNote
+Family Registration Certificate (FRC),,,1000,"Executive processing only: Rs 1,000 for one family, Rs 2,000 for both families"
+International Driving Permit (IDP),,,,The fee is not listed on the official page
+Juvenile Card,,,,The fee is not listed on NADRA's fee page
+New vehicle registration,,,,"Registration fee + advance tax + token tax + income tax, calculated for each vehicle"
+Passport re-issue after loss,,,,"Double fee for a first loss, quadruple for a second loss"
+Birth registration certificate,200,,,"Rs 200 to Rs 1,500 depending on the age of the child"
+CNIC renewal,400,1150,2150,"Normal Rs 400; urgent Rs 1,150; executive Rs 2,150"
+Child Registration Certificate (CRC / B-Form),50,,500,Normal Rs 50 (7 days); executive Rs 500 (1 day)
+Death registration certificate,200,,,"Rs 200 to Rs 1,500 (the official page repeats the birth-certificate wording ""depending on age of child"")"
+Divorce registration certificate,250,,,
+Domicile certificate (ICT),200,,,
+"Driving licence (motorcycle + car, non-professional)",3000,,,"Rs 3,000 plus Rs 2,000 for the digital licence card"
+Driving licence renewal,2000,,,"Rs 2,000 within 30 days of expiry, Rs 2,500 within a year, Rs 3,000 within three years, Rs 8,000 after three years (with a new driving test)"
+Duplicate driving licence (lost licence),3000,,,"Rs 3,000"
+General police verification,1000,,,"Rs 1,000"
+Learner permit (motorcycle / car),1000,,,"Rs 1,000, valid for six months; renewal Rs 500"
+Lost report (lost documents or items),0,,,No fee
+Marriage registration certificate,200,,,
+New CNIC (first national identity card),0,1150,2150,"Normal processing is free; urgent Rs 1,150 (12 days); executive Rs 2,150 (6 days)"
+Ordinary e-passport (adult),9000,15000,,"36 pages, 5 years: normal Rs 9,000, urgent Rs 15,000 (10 years: Rs 13,500 / Rs 22,500)"
+Ordinary e-passport (minor aged 10 to 17),9000,15000,,"36 pages, 5 years: normal Rs 9,000, urgent Rs 15,000"
+Ordinary e-passport (minor under 10),9000,15000,,"36 pages, 5 years: normal Rs 9,000, urgent Rs 15,000"
+Police character certificate,1000,,,"Rs 1,000"
+Servant (domestic staff) registration,500,,,"Rs 500, paid by the employer"
+Tenant registration,500,,,Rs 500
+Vehicle ownership transfer,1200,,,"Rs 1,200 to Rs 3,000, paid in the National Bank"

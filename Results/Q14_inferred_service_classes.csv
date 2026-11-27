@@ -1,0 +1,27 @@
+service,cnicDependent,online,free
+CNIC renewal,true,true,false
+Divorce registration certificate,true,false,false
+Domicile certificate (ICT),true,false,false
+"Driving licence (motorcycle + car, non-professional)",true,false,false
+Driving licence renewal,true,true,false
+Duplicate driving licence (lost licence),true,true,false
+International Driving Permit (IDP),true,false,false
+Learner permit (motorcycle / car),true,true,false
+Lost report (lost documents or items),true,true,true
+Marriage registration certificate,true,false,false
+New vehicle registration,true,true,false
+Ordinary e-passport (adult),true,false,false
+Passport re-issue after loss,true,false,false
+Police character certificate,true,true,false
+Servant (domestic staff) registration,true,true,false
+Tenant registration,true,true,false
+Vehicle ownership transfer,true,false,false
+Birth registration certificate,false,false,false
+Child Registration Certificate (CRC / B-Form),false,false,false
+Death registration certificate,false,false,false
+Family Registration Certificate (FRC),false,false,false
+General police verification,false,true,false
+Juvenile Card,false,true,false
+New CNIC (first national identity card),false,true,true
+Ordinary e-passport (minor aged 10 to 17),false,false,false
+Ordinary e-passport (minor under 10),false,false,false
