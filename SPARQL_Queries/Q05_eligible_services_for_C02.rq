@@ -1,0 +1,29 @@
+# CQ5: Which services can citizen C02 (Bilal, 24, CNIC with an Islamabad address, electricity bill, rent agreement, medical certificate) apply for right now?
+PREFIX cp:   <http://example.org/civicpath/ontology#>
+PREFIX svc:  <http://example.org/civicpath/resource/service/>
+PREFIX doc:  <http://example.org/civicpath/resource/document/>
+PREFIX auth: <http://example.org/civicpath/resource/authority/>
+PREFIX off:  <http://example.org/civicpath/resource/office/>
+PREFIX area: <http://example.org/civicpath/resource/area/>
+PREFIX ctz:  <http://example.org/civicpath/resource/citizen/>
+PREFIX src:  <http://example.org/civicpath/resource/source/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+SELECT ?service ?normalFeePKR
+WHERE {
+  BIND(ctz:C02 AS ?c)
+  ?c cp:age ?age .
+  ?s a cp:Service ;
+     rdfs:label ?service .
+  OPTIONAL { ?s cp:normalFeePKR ?normalFeePKR . }
+  FILTER NOT EXISTS { ?s cp:minimumAge ?min . FILTER(?age < ?min) }
+  FILTER NOT EXISTS { ?s cp:maximumAge ?max . FILTER(?age > ?max) }
+  FILTER NOT EXISTS {
+    ?s cp:requiresIslamabadAddress true .
+    FILTER NOT EXISTS { ?c cp:cnicShowsIslamabadAddress true }
+  }
+  FILTER NOT EXISTS {
+    ?s cp:requiresDocument ?required .
+    FILTER NOT EXISTS { ?c cp:holdsDocument ?held . ?held cp:countsAs* ?required . }
+  }
+}
+ORDER BY ?service

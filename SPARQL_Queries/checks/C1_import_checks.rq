@@ -1,0 +1,49 @@
+# Check C1: data-quality checks after loading. Every count except the last one should be 0.
+PREFIX cp:   <http://example.org/civicpath/ontology#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+
+SELECT ?check ?count
+WHERE {
+  {
+    SELECT ("services without an official source page" AS ?check) (COUNT(?s) AS ?count)
+    WHERE { ?s a cp:Service . FILTER NOT EXISTS { ?s cp:documentedIn ?page } }
+  }
+  UNION
+  {
+    SELECT ("services without exactly one providing authority" AS ?check) (COUNT(?s) AS ?count)
+    WHERE {
+      ?s a cp:Service .
+      { SELECT ?s (COUNT(?a) AS ?n) WHERE { ?s a cp:Service . OPTIONAL { ?s cp:providedBy ?a } } GROUP BY ?s }
+      FILTER(?n != 1)
+    }
+  }
+  UNION
+  {
+    SELECT ("services with no mandatory document" AS ?check) (COUNT(?s) AS ?count)
+    WHERE { ?s a cp:Service . FILTER NOT EXISTS { ?s cp:requiresDocument ?d } }
+  }
+  UNION
+  {
+    SELECT ("resources without a label" AS ?check) (COUNT(DISTINCT ?x) AS ?count)
+    WHERE {
+      ?x a ?class .
+      FILTER(STRSTARTS(STR(?x), "http://example.org/civicpath/resource/"))
+      FILTER NOT EXISTS { ?x rdfs:label ?label }
+    }
+  }
+  UNION
+  {
+    SELECT ("services nobody can reach (no service point)" AS ?check) (COUNT(?s) AS ?count)
+    WHERE { ?s a cp:Service . FILTER NOT EXISTS { ?s cp:availableAt ?o } }
+  }
+  UNION
+  {
+    SELECT ("services that depend on themselves (cycle)" AS ?check) (COUNT(?s) AS ?count)
+    WHERE { ?s cp:dependsOn ?s }
+  }
+  UNION
+  {
+    SELECT ("documents in the graph (for information)" AS ?check) (COUNT(?d) AS ?count)
+    WHERE { ?d a cp:Document }
+  }
+}

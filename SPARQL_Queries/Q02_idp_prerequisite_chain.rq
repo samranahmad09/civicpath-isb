@@ -1,0 +1,19 @@
+# CQ2: Which services must be completed, directly or indirectly, before applying for an International Driving Permit, and in what order?
+PREFIX cp:   <http://example.org/civicpath/ontology#>
+PREFIX svc:  <http://example.org/civicpath/resource/service/>
+PREFIX doc:  <http://example.org/civicpath/resource/document/>
+PREFIX auth: <http://example.org/civicpath/resource/authority/>
+PREFIX off:  <http://example.org/civicpath/resource/office/>
+PREFIX area: <http://example.org/civicpath/resource/area/>
+PREFIX ctz:  <http://example.org/civicpath/resource/citizen/>
+PREFIX src:  <http://example.org/civicpath/resource/source/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+SELECT ?step ?authority (COUNT(DISTINCT ?earlier) AS ?servicesBeforeIt)
+WHERE {
+  svc:IDP cp:dependsOn ?s .
+  ?s rdfs:label ?step ;
+     cp:providedBy/rdfs:label ?authority .
+  OPTIONAL { ?s cp:dependsOn ?earlier }
+}
+GROUP BY ?step ?authority
+ORDER BY ?servicesBeforeIt ?step

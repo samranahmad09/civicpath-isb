@@ -1,0 +1,24 @@
+# CQ6: What is citizen C01 (Ayesha, 17) still missing for a learner permit, which service issues each missing document, and is she old enough for that service?
+PREFIX cp:   <http://example.org/civicpath/ontology#>
+PREFIX svc:  <http://example.org/civicpath/resource/service/>
+PREFIX doc:  <http://example.org/civicpath/resource/document/>
+PREFIX auth: <http://example.org/civicpath/resource/authority/>
+PREFIX off:  <http://example.org/civicpath/resource/office/>
+PREFIX area: <http://example.org/civicpath/resource/area/>
+PREFIX ctz:  <http://example.org/civicpath/resource/citizen/>
+PREFIX src:  <http://example.org/civicpath/resource/source/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+SELECT ?missingDocument ?issuedBy ?minimumAge ?oldEnough
+WHERE {
+  BIND(ctz:C01 AS ?c)
+  ?c cp:age ?age .
+  svc:LearnerPermit cp:requiresDocument ?required .
+  FILTER NOT EXISTS { ?c cp:holdsDocument ?held . ?held cp:countsAs* ?required . }
+  ?required rdfs:label ?missingDocument .
+  OPTIONAL {
+    ?required cp:issuedBy ?issuer .
+    ?issuer rdfs:label ?issuedBy .
+    OPTIONAL { ?issuer cp:minimumAge ?minimumAge . }
+  }
+  BIND(IF(BOUND(?minimumAge), ?age >= ?minimumAge, true) AS ?oldEnough)
+}

@@ -1,0 +1,26 @@
+# CQ13: Which services involve NADRA, either because NADRA provides them or because they require a document that a NADRA service issues?
+PREFIX cp:   <http://example.org/civicpath/ontology#>
+PREFIX svc:  <http://example.org/civicpath/resource/service/>
+PREFIX doc:  <http://example.org/civicpath/resource/document/>
+PREFIX auth: <http://example.org/civicpath/resource/authority/>
+PREFIX off:  <http://example.org/civicpath/resource/office/>
+PREFIX area: <http://example.org/civicpath/resource/area/>
+PREFIX ctz:  <http://example.org/civicpath/resource/citizen/>
+PREFIX src:  <http://example.org/civicpath/resource/source/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+SELECT DISTINCT ?service ?howNADRAIsInvolved
+WHERE {
+  {
+    ?s cp:providedBy auth:NADRA .
+    BIND("provided by NADRA" AS ?howNADRAIsInvolved)
+  }
+  UNION
+  {
+    ?s cp:requiresDocument ?d .
+    ?d cp:issuedBy/cp:providedBy auth:NADRA ;
+       rdfs:label ?documentLabel .
+    BIND(CONCAT("requires ", ?documentLabel) AS ?howNADRAIsInvolved)
+  }
+  ?s rdfs:label ?service .
+}
+ORDER BY ?service

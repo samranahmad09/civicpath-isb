@@ -1,0 +1,20 @@
+# CQ3: For each service in the IDP chain, where can it be done (service point and area) and when is it open?
+PREFIX cp:   <http://example.org/civicpath/ontology#>
+PREFIX svc:  <http://example.org/civicpath/resource/service/>
+PREFIX doc:  <http://example.org/civicpath/resource/document/>
+PREFIX auth: <http://example.org/civicpath/resource/authority/>
+PREFIX off:  <http://example.org/civicpath/resource/office/>
+PREFIX area: <http://example.org/civicpath/resource/area/>
+PREFIX ctz:  <http://example.org/civicpath/resource/citizen/>
+PREFIX src:  <http://example.org/civicpath/resource/source/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+SELECT ?service ?servicePoint ?area ?openingHours
+WHERE {
+  svc:IDP cp:dependsOn ?s .
+  ?s rdfs:label ?service ;
+     cp:availableAt ?o .
+  ?o rdfs:label ?servicePoint .
+  OPTIONAL { ?o cp:locatedIn ?a . ?a a cp:Area ; rdfs:label ?area . }
+  OPTIONAL { ?o cp:openingHours ?openingHours . }
+}
+ORDER BY ?service ?servicePoint

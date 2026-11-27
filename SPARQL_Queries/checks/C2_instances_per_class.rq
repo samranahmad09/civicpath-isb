@@ -1,0 +1,10 @@
+# Check C2: how many instances each class has, counting inferred memberships (compare with the counts printed by build_kg.py).
+PREFIX cp:   <http://example.org/civicpath/ontology#>
+
+SELECT ?class (COUNT(DISTINCT ?x) AS ?instances)
+WHERE {
+  ?x a ?class .
+  FILTER(STRSTARTS(STR(?class), STR(cp:)))
+}
+GROUP BY ?class
+ORDER BY DESC(?instances) ?class

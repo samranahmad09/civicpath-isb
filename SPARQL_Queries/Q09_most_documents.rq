@@ -1,0 +1,18 @@
+# CQ9: Which services require the most mandatory documents?
+PREFIX cp:   <http://example.org/civicpath/ontology#>
+PREFIX svc:  <http://example.org/civicpath/resource/service/>
+PREFIX doc:  <http://example.org/civicpath/resource/document/>
+PREFIX auth: <http://example.org/civicpath/resource/authority/>
+PREFIX off:  <http://example.org/civicpath/resource/office/>
+PREFIX area: <http://example.org/civicpath/resource/area/>
+PREFIX ctz:  <http://example.org/civicpath/resource/citizen/>
+PREFIX src:  <http://example.org/civicpath/resource/source/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+SELECT ?service (COUNT(?d) AS ?mandatoryDocuments)
+WHERE {
+  ?s cp:requiresDocument ?d ;
+     rdfs:label ?service .
+}
+GROUP BY ?service
+ORDER BY DESC(?mandatoryDocuments) ?service
+LIMIT 10

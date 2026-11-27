@@ -1,0 +1,36 @@
+# Rule R1 (closed-world eligibility): for each citizen and each service they want, are they eligible now, and if not, what is missing?
+PREFIX cp:   <http://example.org/civicpath/ontology#>
+PREFIX svc:  <http://example.org/civicpath/resource/service/>
+PREFIX doc:  <http://example.org/civicpath/resource/document/>
+PREFIX auth: <http://example.org/civicpath/resource/authority/>
+PREFIX off:  <http://example.org/civicpath/resource/office/>
+PREFIX area: <http://example.org/civicpath/resource/area/>
+PREFIX ctz:  <http://example.org/civicpath/resource/citizen/>
+PREFIX src:  <http://example.org/civicpath/resource/source/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+SELECT ?citizen ?wants
+       (IF(COUNT(?missingLabel) = 0 && COUNT(?ruleBroken) = 0, "yes", "no") AS ?eligibleNow)
+       (GROUP_CONCAT(DISTINCT ?missingLabel; separator = ", ") AS ?missingDocuments)
+       (GROUP_CONCAT(DISTINCT ?ruleBroken; separator = ", ") AS ?otherRulesBroken)
+WHERE {
+  ?c cp:wantsService ?s ;
+     rdfs:label ?citizen ;
+     cp:age ?age .
+  ?s rdfs:label ?wants .
+  OPTIONAL {
+    ?s cp:requiresDocument ?required .
+    FILTER NOT EXISTS { ?c cp:holdsDocument ?held . ?held cp:countsAs* ?required . }
+    ?required rdfs:label ?missingLabel .
+  }
+  OPTIONAL {
+    { ?s cp:minimumAge ?min . FILTER(?age < ?min) BIND(CONCAT("minimum age ", STR(?min)) AS ?ruleBroken) }
+    UNION
+    { ?s cp:maximumAge ?max . FILTER(?age > ?max) BIND(CONCAT("maximum age ", STR(?max)) AS ?ruleBroken) }
+    UNION
+    { ?s cp:requiresIslamabadAddress true . FILTER NOT EXISTS { ?c cp:cnicShowsIslamabadAddress true } BIND("CNIC must show an Islamabad address" AS ?ruleBroken) }
+    UNION
+    { ?s cp:dependsOn ?earlier . ?earlier cp:minimumAge ?earlierMin ; rdfs:label ?earlierLabel . FILTER(?age < ?earlierMin) BIND(CONCAT("needs ", ?earlierLabel, " first (minimum age ", STR(?earlierMin), ")") AS ?ruleBroken) }
+  }
+}
+GROUP BY ?citizen ?wants
+ORDER BY ?citizen ?wants

@@ -1,0 +1,20 @@
+# CQ10: How many services does each top-level authority provide (counting its departments), how many fees are published, and what is the average normal fee?
+PREFIX cp:   <http://example.org/civicpath/ontology#>
+PREFIX svc:  <http://example.org/civicpath/resource/service/>
+PREFIX doc:  <http://example.org/civicpath/resource/document/>
+PREFIX auth: <http://example.org/civicpath/resource/authority/>
+PREFIX off:  <http://example.org/civicpath/resource/office/>
+PREFIX area: <http://example.org/civicpath/resource/area/>
+PREFIX ctz:  <http://example.org/civicpath/resource/citizen/>
+PREFIX src:  <http://example.org/civicpath/resource/source/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+SELECT ?authority (COUNT(DISTINCT ?s) AS ?services) (COUNT(?fee) AS ?servicesWithFee) (ROUND(AVG(?fee)) AS ?averageNormalFeePKR)
+WHERE {
+  ?s cp:providedBy ?department .
+  ?department cp:partOf* ?top .
+  FILTER NOT EXISTS { ?top cp:partOf ?higher }
+  ?top rdfs:label ?authority .
+  OPTIONAL { ?s cp:normalFeePKR ?fee . }
+}
+GROUP BY ?authority
+ORDER BY DESC(?services)

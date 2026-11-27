@@ -1,0 +1,17 @@
+# CQ8: What is the total normal-processing fee for a first CNIC, a 36-page 5-year e-passport and a learner permit?
+PREFIX cp:   <http://example.org/civicpath/ontology#>
+PREFIX svc:  <http://example.org/civicpath/resource/service/>
+PREFIX doc:  <http://example.org/civicpath/resource/document/>
+PREFIX auth: <http://example.org/civicpath/resource/authority/>
+PREFIX off:  <http://example.org/civicpath/resource/office/>
+PREFIX area: <http://example.org/civicpath/resource/area/>
+PREFIX ctz:  <http://example.org/civicpath/resource/citizen/>
+PREFIX src:  <http://example.org/civicpath/resource/source/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+SELECT (SUM(?fee) AS ?totalPKR)
+       (GROUP_CONCAT(CONCAT(?service, " = Rs ", STR(?fee)); separator = "; ") AS ?breakdown)
+WHERE {
+  VALUES ?s { svc:CNIC_New svc:Passport_Adult svc:LearnerPermit }
+  ?s cp:normalFeePKR ?fee ;
+     rdfs:label ?service .
+}
