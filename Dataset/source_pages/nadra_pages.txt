@@ -1,0 +1,83 @@
+NADRA official pages, read in a browser on 2026-11-13 (the site blocks scripted downloads, so the relevant text was copied by hand).
+Site footer on every page: "Last Updated 17-09-2026 | V3.1.3".
+
+==================================================================
+1. New CNIC
+URL: https://www.nadra.gov.pk/identityDocument/cnic?tab=nic&action=new
+==================================================================
+Eligibility
+CNIC is issued to all Pakistani Citizens in or out of Pakistan, who has attained the age of 18 years and has either not been previously registered with NADRA or is a holder of a Child Registration Certificate (CRC) / Juvenile Card.
+
+Requirements
+- Identity card number of parent(s) or blood relative(s) OR Biometric witness by an ID holder along with undertaking "B" (as per format) if applicant has no blood relative (for System Independent cases only)
+- Computerised Birth certificate (verified) of UC / Municipal Committee / Cantonment or Citizenship / Naturalization certificate
+- Biometric verification of Parent or Blood relative OR Attestation of CNICF as per Regulation 9 (a-h)
+
+Types of CNIC: CNIC (Teslin), Smart CNIC (microchip), CNIC with QR-code.
+Apply through the PakID mobile app or a NADRA Registration Centre.
+
+==================================================================
+2. CNIC renewal
+URL: https://www.nadra.gov.pk/identityDocument/cnic?tab=nic&action=renew
+==================================================================
+Eligibility
+As per Rule 12 of NADRA (NIC) Rules, 2002, a citizen shall at any time but not later than one month after the date of expiry or early termination of validity period, must apply for renewal of his / her card.
+
+Requirements
+- CNIC number
+
+==================================================================
+3. Child Registration Certificate (CRC) / Juvenile Card
+URL: https://www.nadra.gov.pk/identityDocument/juvenile?action=new
+==================================================================
+Child Registration Certificate (CRC) and Juvenile Card are the identity documents and issued to children under 18 years of age under Rule 18 of the NADRA (NIC) Rules, 2002.
+
+Biometric capturing and expiry
+CRC            Up to 3 years    Biometrics not required (photo needed if CRC is for a passport)   Expires on attaining 3 years
+CRC            3 to 10 years    Photograph & IRIS                                                 Expires on attaining 10 years
+CRC            10 to 18 years   Photograph, Fingerprints & IRIS                                   Expires on attaining 18 years
+Juvenile Card  Up to 10 years   Photograph & IRIS                                                 Expires on attaining 10 years
+Juvenile Card  10 to 18 years   Photograph, Fingerprints & IRIS                                   Expires on attaining 18 years
+
+Eligibility
+As per Rule 18(1) of the NADRA (NIC) Rules, 2002, every Pakistani citizen who has not attained the age of eighteen (18) years shall be registered with NADRA ... and is eligible for a CRC / Juvenile Card.
+
+Requirements
+- Presence of children is mandatory for CRC (Above 3 years of age) and Juvenile Card
+- Presence of children up to 03 years of age, only if CRC is being processed for Passport issuance purpose.
+- Computerized Birth Registration Certificate issued by the Union Council / Municipal Committee / Cantonment (for inland births) and Detailed Birth Certificate or S-1 Form (for abroad births).
+
+==================================================================
+4. Family Registration Certificate (FRC)
+URL: https://www.nadra.gov.pk/identityDocument/certificates/frc?tab=frc
+==================================================================
+FRC is issued under Rule 19 of the NADRA (NIC) Rules, 2002. Types: by Birth, by Marriage, by Adoption, by All.
+Eligibility
+To be eligible for a FRC, all family members should be registered with NADRA and have a valid 13-digit identification number.
+Requirements
+- 13-digit ID number of the applicant (CRC / Juvenile Card / CNIC / NICOP / POC).
+
+==================================================================
+5. Fee Structure
+URL: https://www.nadra.gov.pk/feeStructure
+==================================================================
+Processing Fee and Timeline for CNIC, Smart CNIC, CRC, FRC and Cancellation Certificate
+Identity Document Type        Normal   Urgent   Executive
+Priority Timelines            15 days  12 days  06 days
+New CNIC                      0/-      1,150/-  2,150/-
+CNIC Modification             400/-    1,150/-  2,150/-
+Duplicate CNIC                400/-    1,150/-  2,150/-
+CNIC Renewal                  400/-    1,150/-  2,150/-
+New Smart NIC                 750/-    1,500/-  2,500/-
+Smart NIC Renewal             750/-    1,500/-  2,500/-
+
+Priority Timelines            7 days   -        01 days
+CRC (All categories)          PKR 50/- -        PKR 500/-
+FRC (Alpha / Beta / Gama family)  -    -        PKR 1000/-
+FRC (Both)                    -        -        PKR 2000/-
+
+Validity Period of ID Cards and Certificates
+CNIC, Smart CNIC / NICOP for Adults   10 years
+Juvenile Card                         Upon attaining the age of 10 and 18 years
+CRC                                   Attaining the age of 3 or 10 or 18 years
+Delivery charges within Pakistan      PKR 165/-

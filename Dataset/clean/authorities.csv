@@ -1,0 +1,9 @@
+authority_id,label,category,part_of,website
+NADRA,National Database and Registration Authority (NADRA),FederalAuthority,,https://www.nadra.gov.pk/
+DGIP,Directorate General of Immigration and Passports (DGI&P),FederalAuthority,,https://dgip.gov.pk/
+ICTAdministration,Islamabad Capital Territory (ICT) Administration,CapitalTerritoryAuthority,,https://ictadministration.gov.pk/
+ICTDistrictAdministration,"Deputy Commissioner Office, ICT (Assistant Commissioner Saddar and ADC General)",CapitalTerritoryAuthority,ICTAdministration,https://ictadministration.gov.pk/
+ICTLocalGovernment,"Local Government Directorate, ICT",CapitalTerritoryAuthority,ICTAdministration,https://ictadministration.gov.pk/
+ICTExcise,"Excise and Taxation Directorate, ICT",CapitalTerritoryAuthority,ICTAdministration,https://islamabadexcise.gov.pk/
+IslamabadPolice,Islamabad Capital Territory Police,CapitalTerritoryAuthority,,https://islamabadpolice.gov.pk/
+ITP,Islamabad Traffic Police (ITP),CapitalTerritoryAuthority,IslamabadPolice,https://islamabadpolice.gov.pk/division.php?slug=islamabad-traffic-police

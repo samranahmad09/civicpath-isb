@@ -1,0 +1,11 @@
+citizen_id,label,age,lives_in,cnic_islamabad_address,holds,wants,comment
+C01,Ayesha (synthetic),17,G10,,BirthCertificate;CRC;ParentCNIC,IDP,Has no CNIC yet; plans to drive abroad.
+C02,Bilal (synthetic),24,G11,true,CNIC;ElectricityBill;RentAgreement;MedicalCertificate,LearnerPermit;Domicile,Rents a flat in G-11.
+C03,Sana (synthetic),30,F6,true,CNIC;Passport;DrivingLicence;ForeignVisa,IDP,Travelling abroad next month.
+C04,Hamza (synthetic),19,I8,false,CNIC;MedicalCertificate,LearnerPermit,Student whose CNIC shows a Lahore address.
+C05,Fatima (synthetic),12,G9,,BirthCertificate;CRC;ParentCNIC,Passport_Minor10to17,Needs her first passport.
+C06,Usman (synthetic),45,G13,true,CNIC;PoliceLostReport,Passport_LostReissue,Lost his passport.
+C07,Zainab (synthetic),8,F10,,BirthCertificate;ParentCNIC,Passport_MinorUnder10,Has no CRC yet.
+C08,Ali (synthetic),35,H11,true,CNIC;OtherPartyCNIC;RentAgreement,TenantRegistration,Moving into a rented house.
+C09,Mariam (synthetic),22,G14,true,CNIC;LearnerPermit,DrivingLicence,Has held a learner permit for two months.
+C10,Kamran (synthetic),28,G8,true,CNIC;SaleInvoice;GasBill;VehicleApplication,VehicleRegistration,Bought a new locally made car.

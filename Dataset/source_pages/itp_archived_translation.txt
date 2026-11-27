@@ -1,0 +1,60 @@
+Islamabad Traffic Police (ITP) licensing pages, transcribed and translated into English.
+
+The live pages at islamabadpolice.gov.pk/itp/ now return 404 and the new DLIMS portal (dlims.islamabadpolice.gov.pk) timed out on 2026-11-13.
+The official pages were therefore taken from the Internet Archive (Wayback Machine). The pages show their content as images (Urdu);
+the images are saved next to this file and were translated by the team.
+
+------------------------------------------------------------------
+A. itp_archived_img_Learner-Permit-ITP.jpg
+   from https://islamabadpolice.gov.pk/itp/learner-permit.php (snapshot 2025-04-15, image snapshot 2024-11-05)
+------------------------------------------------------------------
+How to get a driving licence from Islamabad
+Documents required for a driving licence:
+ 1. Original identity card (the CNIC must show a temporary or permanent Islamabad address)
+ 2. Photocopy of the original identity card
+How to get a learner permit:
+ - The candidate must come to the traffic office in person.
+ - Wait in the one-window hall; when your token number is called, register your particulars at the counter and check the spelling. The whole process is done at the same counter.
+ - After registration, collect the learner permit and attend a one-hour class on road safety and traffic laws. At the end of the class the instructor signs and stamps the back of the learner permit.
+ - After 42 days, come to the Islamabad Traffic Police office to take the driving test.
+Page banner (same snapshot): "Medical facilities are available at the ITP office. Applicants must bring Medical Form-B, attested by a medical officer, if they undergo medical at any government hospital, along with the RMP number and other details."
+
+------------------------------------------------------------------
+B. itp_archived_img_Motorcycle-Motorcar-Driving-License-ITP.jpg
+   from https://islamabadpolice.gov.pk/itp/motorcycle-motorcar.php (snapshot 2025-04-21)
+------------------------------------------------------------------
+Permanent driving licence for 5 years (motorcycle + motor car)
+ 1. Every candidate must pass the road sign test and the driving test.
+ 2. After completing 42 days, the candidate brings the original CNIC, a photocopy of the CNIC and the learner permit, gets a QMS token and waits in the one-window hall.
+ 3. Fingerprints and photograph are recorded at the counter.
+ 4. Attach the CNIC photocopy and the learner slip to the test form.
+ 5. The theory (road sign) test can be taken on a touch screen: 4 minutes, 10 questions of 10 marks each, pass mark 70 (7 of 10 correct). A manual theory test is also available.
+ 6. Candidates who pass the road sign test take the driving test at the Traffic Education Park.
+ 7. After passing, the form is submitted to the Inspector Licensing office, which issues a licence number slip with the collection date.
+ 8. All driving licence dues are paid through the National Bank of Pakistan branch at the traffic office.
+
+------------------------------------------------------------------
+C. itp_archived_img_fee2024.jpeg
+   from https://islamabadpolice.gov.pk/itp/license-fee-guide.php (image snapshot 2024-11-05; the 2025 image was not archived)
+------------------------------------------------------------------
+ Learner Permit valid for six months (for each category)        1,000
+ Issue of driving licence motor car + motor cycle (non professional)   3,000
+ Issue of driving licence LTV / HTV / PSV (professional)        10,000
+ Digital Driving License Card Fee                               2,000
+ Renewal within 30 days                                         2,000
+ Renewal after 30 days but within one year of expiry            2,500
+ Renewal after one year but within three years of expiry        3,000
+ Renewal after three years of expiry (driving test again)       8,000
+ Duplicate driving licence                                      3,000
+ Renewal of learner permit                                        500
+
+------------------------------------------------------------------
+D. itp_archived_img_special-instructions.png
+------------------------------------------------------------------
+ITP is a corruption-free institution with one fixed licence fee. Every licence is made on merit after a sign-board test and a driving skill test. Do not pay anyone who offers to arrange a licence for money; report them to the SSP or SP.
+
+------------------------------------------------------------------
+E. Current status (official news, 18 Oct 2026, police_itp_online_learner_news.html)
+------------------------------------------------------------------
+From Monday 19 October 2026, learner permits, licence renewals and duplicate licences are applied for online through the ITP web portal,
+and these services are no longer offered at Faizabad Traffic Headquarters and other Police Khidmat Markaz. Renewed and duplicate licences are delivered by TCS courier.

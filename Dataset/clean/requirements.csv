@@ -1,0 +1,87 @@
+service_id,document_id,kind,note
+CNIC_New,BirthCertificate,mandatory,"Computerised birth certificate (verified) of the Union Council, Municipal Committee or Cantonment"
+CNIC_New,ParentCNIC,mandatory,Identity card number of a parent or blood relative (or a biometric witness if there is none)
+CNIC_New,CitizenshipCertificate,if_applicable,"Instead of a birth certificate, for naturalised citizens"
+CNIC_Renewal,CNIC,mandatory,Existing CNIC number
+CRC_Registration,BirthCertificate,mandatory,Computerised birth registration certificate (for births in Pakistan)
+JuvenileCard,BirthCertificate,mandatory,Computerised birth registration certificate (for births in Pakistan)
+FRC,NADRAIdentityNumber,mandatory,"13-digit ID of the applicant (CRC, Juvenile Card, CNIC, NICOP or POC)"
+Passport_Adult,CNIC,mandatory,Original valid CNIC (or NICOP) with a photocopy
+Passport_Adult,Passport,if_applicable,"Previous passport, if one was issued"
+Passport_Adult,EmploymentNOC,if_applicable,"For government, semi-government or autonomous body employees"
+Passport_Adult,ForeignPassport,if_applicable,For dual nationals
+Passport_Adult,PoliceLostReport,if_applicable,If the previous passport was lost
+Passport_Minor10to17,ChildIdentity10Plus,mandatory,"Updated CRC with fingerprints and photo, or a Juvenile Card"
+Passport_Minor10to17,ParentCNIC,mandatory,Original valid CNICs or passports of both parents
+Passport_Minor10to17,CourtCustodyPapers,if_applicable,If the parents are separated or divorced
+Passport_Minor10to17,GuardianshipCertificate,if_applicable,If a court-appointed guardian applies
+Passport_Minor10to17,DeathCertificate,if_applicable,If a parent has died
+Passport_MinorUnder10,ChildIdentityUnder10,mandatory,CRC (Form B) or a Family Registration Certificate
+Passport_MinorUnder10,ParentCNIC,mandatory,Original valid CNICs or passports of both parents
+Passport_MinorUnder10,CourtCustodyPapers,if_applicable,If the parents are separated or divorced
+Passport_MinorUnder10,GuardianshipCertificate,if_applicable,If a court-appointed guardian applies
+Passport_MinorUnder10,DeathCertificate,if_applicable,If a parent has died
+Passport_LostReissue,CNIC,mandatory,CNIC copy
+Passport_LostReissue,PoliceLostReport,mandatory,Police report mentioning the lost passport number
+BirthRegistration,ParentCNIC,mandatory,Photocopy of the father's CNIC (and the mother's CNIC number)
+BirthRegistration,HospitalBirthRecord,mandatory,Attested record of the hospital or clinic and the doctor or midwife
+BirthRegistration,ApplicationForm,mandatory,Filled application form
+DeathRegistration,ApplicationForm,mandatory,Filled form with the particulars of the deceased and of the reporter
+MarriageRegistration,NikahNama,mandatory,Original Nikah Nama and an attested copy
+MarriageRegistration,CNIC,mandatory,Copies of the CNICs of the groom and the bride
+MarriageRegistration,ParentCNIC,mandatory,Copies of the CNICs of the fathers of the groom and the bride
+MarriageRegistration,ForeignPassport,if_applicable,If either spouse is a foreign national
+MarriageRegistration,CRC,if_applicable,B-Form copy if either spouse is under 18
+DivorceRegistration,DivorceDeed,mandatory,Original divorce paper and a copy
+DivorceRegistration,CNIC,mandatory,Copies of the CNICs of both parties
+DivorceRegistration,ParentCNIC,mandatory,Copies of the CNICs of the fathers of both parties
+DivorceRegistration,ApplicationForm,mandatory,Divorce form
+Domicile,CNIC,mandatory,"Copy of the CNIC or Smart Card, at least one year old"
+Domicile,DomicileResidenceProof,mandatory,"Proof of residence in Islamabad, at least one year old"
+Domicile,DomicileUtilityBill,mandatory,One utility bill (electricity or gas) for that residence
+Domicile,Affidavit,mandatory,Affidavit for domicile on plain paper (CFC requirement)
+Domicile,DualAddressNOC,if_applicable,NOC from the other district if the CNIC shows two addresses
+IDP,DrivingLicence,mandatory,Original Pakistani computerised driving licence
+IDP,Passport,mandatory,Original valid passport
+IDP,ForeignVisa,mandatory,Valid visa in the passport
+IDP,CNIC,mandatory,Original CNIC
+VehicleRegistration,CNIC,mandatory,Photocopy of the applicant's CNIC
+VehicleRegistration,VehicleApplication,mandatory,Application to the Excise and Taxation Officer
+VehicleRegistration,ProofOfPurchase,mandatory,"Sale invoice and certificate, bill of entry or lading, or auction voucher"
+VehicleRegistration,VehicleRegistrationResidenceProof,mandatory,Proof of residence in Islamabad
+VehicleTransfer,VehicleApplication,mandatory,Application for transfer of ownership to the MRA / ETO
+VehicleTransfer,CNIC,mandatory,Photocopy of the applicant's CNIC
+VehicleTransfer,FormF,mandatory,Filled and signed Form F
+VehicleTransfer,OtherPartyCNIC,mandatory,Photocopy of the seller's CNIC
+VehicleTransfer,TransferLetter,mandatory,Computerised transfer letter
+VehicleTransfer,TransferOfOwnershipForm,mandatory,Transfer of ownership form
+VehicleTransfer,Affidavit,mandatory,Affidavit that the vehicle is not stolen or wanted in any case
+VehicleTransfer,BankNOC,if_applicable,For a vehicle leased from a bank or leasing company
+VehicleTransfer,VehicleTransferResidenceProof,if_applicable,For a vehicle registered in another district
+VehicleTransfer,RegistrationBook,if_applicable,"Photocopy, for a vehicle registered in another district"
+VehicleTransfer,ExciseNOC,if_applicable,NOC from the other district's Excise and Taxation office
+LearnerPermit,CNIC,mandatory,"Original CNIC showing an Islamabad address, with a photocopy"
+LearnerPermit,MedicalCertificate,mandatory,Medical Form-B attested by a medical officer (or the medical test at the ITP office)
+DrivingLicence,LearnerPermit,mandatory,Learner permit held for at least 42 days
+DrivingLicence,CNIC,mandatory,Original CNIC with a photocopy
+DrivingLicenceRenewal,DrivingLicence,mandatory,The licence being renewed
+DrivingLicenceRenewal,CNIC,mandatory,"Original CNIC showing an Islamabad address, with a photocopy"
+DrivingLicenceDuplicate,CNIC,mandatory,"Original CNIC showing an Islamabad address, with a photocopy"
+DrivingLicenceDuplicate,PoliceLostReport,mandatory,Lost report from the police station
+CharacterCertificate,CNICOrBForm,mandatory,Original CNIC or B-Form
+CharacterCertificate,Passport,mandatory,Original passport
+CharacterCertificate,PoliceResidenceProof,mandatory,Residential proof in Islamabad
+CharacterCertificate,Affidavit,if_applicable,Only if the CNIC does not show an Islamabad address
+GeneralPoliceVerification,CNICOrBForm,mandatory,Original CNIC or B-Form
+GeneralPoliceVerification,PoliceResidenceProof,mandatory,"Rent agreement, official allotment letter or hostel letter"
+GeneralPoliceVerification,Affidavit,if_applicable,Only if the CNIC does not show an Islamabad address
+TenantRegistration,CNIC,mandatory,Tenant's CNIC
+TenantRegistration,OtherPartyCNIC,mandatory,Owner's CNIC
+TenantRegistration,RentAgreement,mandatory,Original rent or lease agreement
+ServantRegistration,CNIC,mandatory,Employer's CNIC
+ServantRegistration,OtherPartyCNIC,mandatory,Servant's CNIC
+ServantRegistration,PoliceResidenceProof,mandatory,Address proof
+ServantRegistration,EmploymentContract,if_applicable,If the servant is employed through a company
+LostReport,CNIC,mandatory,Copy of the CNIC
+LostReport,DrivingLicence,if_applicable,"Copy of the driving licence, if the licence was lost"
+LostReport,Affidavit,if_applicable,For lost items other than a CNIC or driving licence

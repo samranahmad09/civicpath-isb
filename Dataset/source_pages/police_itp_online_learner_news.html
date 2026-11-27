@@ -1,0 +1,1247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Islamabad Capital Territory Police | Official Website</title>
+    <meta name="description" content="ICT Police – Online/Walk-in Services, Locate PS/PKM Near Me, Apps, Divisions, Initiatives. Emergency: 15 | Safe City Coverage 90%">
+
+    <!-- Libraries -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Almarai:wght@400;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,600&family=Inter:wght@400;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+    
+    <style>
+        :root { --primary: #003087; --gold: #D4AF37; --dark: #0f172a; --light: #f8f9fa; --white: #ffffff; }
+        body { font-family: 'Inter', sans-serif; line-height: 1.6; }
+        .top-bar { padding: 0; font-size: 0.88rem; }
+        .navbar { background: var(--primary); box-shadow: 0 4px 20px rgba(0,0,0,0.1); transition: all 0.3s; color: #fff; }
+        .navbar.sticky { position: fixed; top: 0; width: 100%; z-index: 1000; }
+        .navbar .nav-link { transition: color 0.3s; color: #fff; }
+        .navbar .nav-link:hover { color: var(--gold) !important; }
+        .dropdown-menu { animation: fadeIn 0.3s ease-in-out; }
+        @keyframes fadeIn { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+        .hero-slider .swiper-slide { height: 100%; position: relative; }
+        .hero-slider video, .hero-slider img { width: 100%; height: 100%; object-fit: cover; filter: brightness(0.8); transition: filter 0.5s; }
+        .hero-slider .swiper-slide:hover video, .hero-slider .swiper-slide:hover img { filter: brightness(1); }
+        .hero-overlay { position: absolute; inset: 0; background: rgba(0,0,0,0.6); z-index: 1; transition: background 0.5s; }
+        .stat-card { background: var(--light); border-radius: 15px; padding: 30px; transition: all 0.3s; box-shadow: 0 5px 15px rgba(0,0,0,0.1); }
+        .stat-card:hover { transform: scale(1.05); box-shadow: 0 10px 25px rgba(0,0,0,0.2); }
+        .stat-icon { font-size: 3rem; color: var(--primary); }
+        .service-card { transition: all 0.3s ease; box-shadow: 0 5px 15px rgba(0,0,0,0.1); border: none; animation: cardPulse 2s infinite alternate; }
+        @keyframes cardPulse { 0% { transform: scale(1); } 100% { transform: scale(1.02); } }
+        .service-card:hover { transform: translateY(-10px) scale(1.05); box-shadow: 0 15px 30px rgba(0,0,0,0.2); animation: none; }
+        .map-container { height: 500px; border-radius: 15px; box-shadow: 0 5px 20px rgba(0,0,0,0.1); animation: mapGlow 3s infinite alternate; }
+        @keyframes mapGlow { 0% { box-shadow: 0 5px 20px rgba(0,0,0,0.1); } 100% { box-shadow: 0 5px 30px rgba(0,0,0,0.2); } }
+        .search-input { border: 2px solid var(--primary); border-radius: 30px; padding: 12px 25px; font-size: 1.1rem; transition: border-color 0.3s; }
+        .search-input:focus { border-color: var(--gold); }
+        .social-icons a { width: 50px; height: 50px; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center; margin: 0 8px; transition: all 0.3s; box-shadow: 0 5px 15px rgba(0,0,0,0.2); animation: socialBounce 1.5s infinite; }
+        @keyframes socialBounce { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-5px); } }
+        .social-icons a:hover { animation: none; transform: translateY(-5px); box-shadow: 0 10px 25px rgba(0,0,0,0.3); }
+        .emergency-chat-container { position: fixed; bottom: 30px; right: 30px; z-index: 9999; }
+        .main-float-btn { width: 60px; height: 60px; border-radius: 50%; background: var(--primary); color: white; font-size: 1.5rem; box-shadow: 0 5px 15px rgba(0,0,0,0.3); display: flex; align-items: center; justify-content: center; cursor: pointer; transition: all 0.3s; }
+        .main-float-btn:hover { background: var(--gold); }
+        .sub-btn { width: 50px; height: 50px; border-radius: 50%; color: white; font-size: 1.2rem; box-shadow: 0 5px 15px rgba(0,0,0,0.2); display: flex; align-items: center; justify-content: center; text-decoration: none; position: absolute; right: 5px; transition: all 0.3s; opacity: 0; visibility: hidden; }
+        .sub-btn.emergency { background: #dc3545; top: -60px; }
+        .sub-btn.chat { background: #28a745; top: -120px; }
+        .emergency-chat-container.open .sub-btn { opacity: 1; visibility: visible; top: auto; animation: slideDown 0.3s ease-out; }
+        @keyframes slideDown { from { transform: translateY(-20px); opacity: 0; } to { transform: translateY(0); opacity: 1; } }
+        .left-helplines { position: fixed; bottom: 30px; left: 30px; z-index: 9999; }
+        .helpline-main { width: 60px; height: 60px; border-radius: 50%; background: var(--primary); color: white; font-size: 1.5rem; box-shadow: 0 5px 15px rgba(0,0,0,0.3); display: flex; align-items: center; justify-content: center; cursor: pointer; transition: all 0.3s; }
+        .helpline-main:hover { background: var(--gold); }
+        .helpline-sub { width: 50px; height: 50px; border-radius: 50%; color: white; font-size: 1.2rem; box-shadow: 0 5px 15px rgba(0,0,0,0.2); display: flex; align-items: center; justify-content: center; text-decoration: none; position: absolute; left: 5px; transition: all 0.3s; opacity: 0; visibility: hidden; }
+        .helpline-sub.women { background: #ff69b4; top: -60px; }
+        .helpline-sub.igp { background: #28a745; top: -120px; }
+        .helpline-sub.itp { background: #007bff; top: -180px; }
+        .left-helplines.open .helpline-sub { opacity: 1; visibility: visible; top: auto; animation: slideDown 0.3s ease-out; }
+        footer { background: var(--dark); color: white; padding: 50px 0; }
+        .footer-link { color: #ccc; transition: color 0.3s; }
+        .footer-link:hover { color: var(--gold); }
+        .footer-section { border-right: 1px solid #333; }
+        .footer-section:last-child { border-right: none; }
+        .section-online { background: #e3f2fd; } /* Light blue for online */
+        .section-apps { background: #e8f5e9; } /* Light green for apps */
+        .section-walkin { background: #fff3e0; } /* Light orange for walk-in */
+        .section-divisions { background: #f3e5f5; } /* Light purple for divisions */
+        .section-locator { background: #e0f7fa; } /* Light cyan for locator */
+        .section-media { background: #fce4ec; } /* Light pink for media */
+    </style>
+    <link rel="stylesheet" href="assets/css/responsive.css">
+    <link rel="stylesheet" href="assets/css/homepage-responsive.css">
+
+</head>
+<body>
+<div class="helplines-sidebar" id="helplinesSidebar" aria-label="Emergency helplines">
+    <a href="tel:15" class="helpline-btn pucar" data-helpline>
+        <i class="fas fa-phone-volume" aria-hidden="true"></i>
+        <span>Emergency 15</span>
+    </a>
+    <a href="tel:1815" class="helpline-btn women" data-helpline>
+        <i class="fas fa-female" aria-hidden="true"></i>
+        <span>Online Women PS 1815</span>
+    </a>
+    <a href="tel:1715" class="helpline-btn igp" data-helpline>
+        <i class="fas fa-shield" aria-hidden="true"></i>
+        <span>IGP Complaint Cell 1715</span>
+    </a>
+    <a href="tel:1915" class="helpline-btn itp" data-helpline>
+        <i class="fas fa-car" aria-hidden="true"></i>
+        <span>Traffic Helpline 1915</span>
+    </a>
+</div>
+
+<style>
+.helplines-sidebar {
+    position: fixed;
+    top: 50%;
+    left: 0;
+    transform: translateY(-50%);
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    z-index: 9998;
+    padding: 8px 0;
+    max-width: calc(100vw - 12px);
+}
+
+.helpline-btn {
+    display: flex;
+    align-items: center;
+    width: 42px;
+    height: 42px;
+    background: #003087;
+    color: #fff;
+    font-size: 1rem;
+    text-decoration: none;
+    transition: width 0.28s ease, background 0.28s ease, box-shadow 0.28s ease;
+    overflow: hidden;
+    white-space: nowrap;
+    border-top-right-radius: 21px;
+    border-bottom-right-radius: 21px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.22);
+    -webkit-tap-highlight-color: transparent;
+    touch-action: manipulation;
+}
+
+.helpline-btn i {
+    flex: 0 0 42px;
+    width: 42px;
+    text-align: center;
+    line-height: 42px;
+}
+
+.helpline-btn span {
+    opacity: 0;
+    max-width: 0;
+    overflow: hidden;
+    transition: opacity 0.22s ease, max-width 0.28s ease;
+    padding-right: 0;
+    font-weight: 600;
+    font-size: 0.88rem;
+}
+
+.helpline-btn.is-expanded,
+.helplines-sidebar.has-expanded .helpline-btn.is-expanded {
+    width: min(248px, calc(100vw - 20px));
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.28);
+}
+
+.helpline-btn.is-expanded span,
+.helplines-sidebar.has-expanded .helpline-btn.is-expanded span {
+    opacity: 1;
+    max-width: 200px;
+    padding-right: 14px;
+}
+
+@media (hover: hover) and (pointer: fine) {
+    .helpline-btn:hover {
+        width: min(248px, calc(100vw - 20px));
+        box-shadow: 0 4px 14px rgba(0, 0, 0, 0.28);
+    }
+
+    .helpline-btn:hover span {
+        opacity: 1;
+        max-width: 200px;
+        padding-right: 14px;
+    }
+}
+
+.pucar { background: #bb333b; }
+.pucar:hover,
+.pucar.is-expanded { background: #c93d45; }
+.women { background: #ff69b4; }
+.women:hover,
+.women.is-expanded { background: #ff4d9f; }
+.igp { background: #28a745; }
+.igp:hover,
+.igp.is-expanded { background: #218838; }
+.itp { background: #007bff; }
+.itp:hover,
+.itp.is-expanded { background: #0069d9; }
+
+@media (max-width: 575.98px) {
+    .helplines-sidebar {
+        top: 50%;
+        left: 0;
+        bottom: auto;
+        right: auto;
+        transform: translateY(-50%);
+    }
+
+    .helpline-btn {
+        width: 40px;
+        height: 40px;
+    }
+
+    .helpline-btn i {
+        flex: 0 0 40px;
+        width: 40px;
+        line-height: 40px;
+        font-size: 0.95rem;
+    }
+
+    .helpline-btn.is-expanded,
+    .helplines-sidebar.has-expanded .helpline-btn.is-expanded {
+        width: min(260px, calc(100vw - 16px));
+    }
+
+    .helpline-btn span {
+        font-size: 0.82rem;
+    }
+}
+</style>
+
+<script>
+(function () {
+    var sidebar = document.getElementById('helplinesSidebar');
+    if (!sidebar) return;
+
+    var buttons = sidebar.querySelectorAll('[data-helpline]');
+
+    function needsTwoTap() {
+        return window.matchMedia('(hover: none), (pointer: coarse)').matches;
+    }
+
+    function collapseAll() {
+        buttons.forEach(function (btn) {
+            btn.classList.remove('is-expanded');
+            btn.removeAttribute('data-expanded');
+        });
+        sidebar.classList.remove('has-expanded');
+    }
+
+    buttons.forEach(function (btn) {
+        btn.addEventListener('click', function (e) {
+            if (!needsTwoTap()) {
+                return;
+            }
+
+            if (btn.getAttribute('data-expanded') === '1') {
+                collapseAll();
+                return;
+            }
+
+            e.preventDefault();
+            e.stopPropagation();
+
+            buttons.forEach(function (other) {
+                if (other !== btn) {
+                    other.classList.remove('is-expanded');
+                    other.removeAttribute('data-expanded');
+                }
+            });
+
+            btn.classList.add('is-expanded');
+            btn.setAttribute('data-expanded', '1');
+            sidebar.classList.add('has-expanded');
+        });
+    });
+
+    document.addEventListener('click', function (e) {
+        if (!sidebar.classList.contains('has-expanded')) {
+            return;
+        }
+        if (sidebar.contains(e.target)) {
+            return;
+        }
+        collapseAll();
+    });
+
+    document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape') {
+            collapseAll();
+        }
+    });
+
+    window.addEventListener('resize', function () {
+        if (!needsTwoTap()) {
+            collapseAll();
+        }
+    });
+})();
+</script>
+<style>
+.top-bar {
+    position: relative;
+    background: linear-gradient(105deg, #001f5c 0%, #003087 42%, #004aad 100%);
+    border-bottom: 3px solid #D4AF37;
+    animation: fadeIn 0.5s ease-in;
+    padding: 0.55rem 0;
+    overflow: hidden;
+}
+.top-bar::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(circle at 50% 120%, rgba(212, 175, 55, 0.16) 0%, transparent 58%);
+    pointer-events: none;
+}
+.top-bar-inner {
+    position: relative;
+    z-index: 1;
+}
+.top-bar-grid {
+    display: grid;
+    grid-template-columns: auto 1fr auto;
+    align-items: center;
+    gap: 1rem;
+}
+.top-bar-logo {
+    display: flex;
+    align-items: center;
+    justify-self: start;
+}
+.top-bar-logo a {
+    display: inline-flex;
+    line-height: 0;
+}
+.top-bar-logo a:hover .logo-img {
+    transform: scale(1.02);
+}
+.top-bar-center {
+    text-align: center;
+    justify-self: center;
+    width: 100%;
+    max-width: 640px;
+    margin: 0 auto;
+}
+.top-bar-tagline {
+    line-height: 1.3;
+}
+.top-bar-dept {
+    display: block;
+    font-family: 'Playfair Display', Georgia, 'Times New Roman', serif;
+    font-size: clamp(0.75rem, 1.65vw, 1.01rem);
+    font-weight: 700;
+    color: #fff;
+    letter-spacing: 0.03em;
+    line-height: 1.25;
+    text-transform: uppercase;
+    text-shadow: 0 2px 12px rgba(0, 0, 0, 0.2);
+}
+.top-bar-motto {
+    display: block;
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: clamp(0.79rem, 1.8vw, 1.09rem);
+    font-weight: 600;
+    font-style: italic;
+    color: #f3dfa0;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    margin-top: 0.15rem;
+    text-shadow: 0 1px 8px rgba(0, 0, 0, 0.18);
+}
+.top-bar-motto::before,
+.top-bar-motto::after {
+    content: '—';
+    color: rgba(212, 175, 55, 0.75);
+    margin: 0 0.45rem;
+    font-style: normal;
+    font-weight: 500;
+}
+.top-bar-helplines {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    justify-self: end;
+}
+.logo-img {
+    height: 72px;
+    width: auto;
+    filter: drop-shadow(0 3px 10px rgba(0, 0, 0, 0.28));
+    transition: transform 0.3s ease;
+}
+.helpline-chip.emergency {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    padding: 0.48rem 1rem;
+    border-radius: 999px;
+    font-family: 'Inter', sans-serif;
+    font-size: 0.88rem;
+    font-weight: 700;
+    text-decoration: none;
+    color: #fff;
+    background: linear-gradient(135deg, #dc2626, #b91c1c);
+    border: 1px solid rgba(255, 255, 255, 0.35);
+    box-shadow: 0 4px 14px rgba(220, 38, 38, 0.35);
+    animation: emergencyPulse 2s infinite;
+    white-space: nowrap;
+    transition: transform 0.25s ease, background 0.25s ease;
+}
+.helpline-chip.emergency i {
+    font-size: 0.9rem;
+}
+.helpline-chip.emergency span.num {
+    color: #fff7d6;
+    font-weight: 800;
+    letter-spacing: 0.05em;
+}
+.helpline-chip.emergency:hover {
+    transform: translateY(-2px);
+    background: linear-gradient(135deg, #ef4444, #dc2626);
+    color: #fff;
+}
+@keyframes emergencyPulse {
+    0% { box-shadow: 0 4px 14px rgba(220, 38, 38, 0.35), 0 0 0 0 rgba(220, 38, 38, 0.5); }
+    70% { box-shadow: 0 4px 14px rgba(220, 38, 38, 0.35), 0 0 0 8px rgba(220, 38, 38, 0); }
+    100% { box-shadow: 0 4px 14px rgba(220, 38, 38, 0.35), 0 0 0 0 rgba(220, 38, 38, 0); }
+}
+@media (max-width: 991.98px) {
+    .top-bar-grid {
+        grid-template-columns: auto 1fr;
+        grid-template-areas:
+            "logo emergency"
+            "center center";
+        gap: 0.65rem 1rem;
+    }
+    .top-bar-logo { grid-area: logo; }
+    .top-bar-center { grid-area: center; }
+    .top-bar-helplines {
+        grid-area: emergency;
+        justify-content: flex-end;
+    }
+}
+@media (max-width: 575.98px) {
+    .logo-img {
+        height: 54px;
+    }
+    .top-bar-motto {
+        letter-spacing: 0.06em;
+    }
+    .top-bar-motto::before,
+    .top-bar-motto::after {
+        margin: 0 0.3rem;
+    }
+}
+</style>
+
+<div class="top-bar">
+    <div class="container top-bar-inner py-2">
+        <div class="top-bar-grid">
+            <div class="top-bar-logo">
+                <a href="index.php">
+                    <img src="assets/images/Capital_Territory_Police.png" alt="ICT Police" class="logo-img">
+                </a>
+            </div>
+
+            <div class="top-bar-center">
+                <div class="top-bar-tagline">
+                    <span class="top-bar-dept">Islamabad Capital Territory Police</span>
+                    <span class="top-bar-motto">Service With Passion</span>
+                </div>
+            </div>
+
+            <div class="top-bar-helplines">
+                                <a href="tel:15" class="helpline-chip emergency">
+                    <i class="fas fa-phone-volume"></i>
+                    <span>Emergency</span>
+                    <span class="num">15</span>
+                </a>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- Sticky Navbar -->
+<style>
+.navbar {
+    background: #0c315d;
+    border-bottom: 1px solid #fff;
+    border-top: 1px solid #fff;
+}
+.navbar-nav .nav-link {
+    color: #fff !important;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+.navbar-nav .nav-link:hover {
+    color: #D4AF37 !important;
+}
+.dropdown-menu {
+    background: #1e3a8a;
+    border: none;
+    border-radius: 8px;
+}
+.dropdown-item {
+    color: #fff !important;
+    font-weight: 400;
+}
+.dropdown-item:hover {
+    background: #D4AF37;
+    color: #000 !important;
+}
+</style>
+<nav class="navbar navbar-expand-lg navbar-dark">
+    <div class="container">
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMain">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navMain">
+            <ul class="navbar-nav w-100 d-flex flex-lg-row justify-content-lg-around fw-semibold">
+                                <li class="nav-item ">
+                    <a class="nav-link " 
+                       href="index.php" 
+                       >
+                                                    <i class="fas fa-home me-2"></i>
+                                                Home                    </a>
+                                    </li>
+                                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" 
+                       href="#" 
+                       data-bs-toggle="dropdown">
+                                                    <i class="fas fa-shield me-2"></i>
+                                                About Us                    </a>
+                                        <ul class="dropdown-menu">
+                                                                        <li>
+                            <a class="dropdown-item" href="about.php">
+                                                                    <i class="fas fa-shield me-2"></i>
+                                                                About ICTP                            </a>
+                        </li>
+                                                <li>
+                            <a class="dropdown-item" href="vision.php">
+                                                                    <i class="fas fa-receipt me-2"></i>
+                                                                Our Vision &amp; Mission                            </a>
+                        </li>
+                                                <li>
+                            <a class="dropdown-item" href="igp-message.php">
+                                                                    <i class="fas fa-id-card me-2"></i>
+                                                                IGP Message                            </a>
+                        </li>
+                                                <li>
+                            <a class="dropdown-item" href="officers.php">
+                                                                    <i class="fas fa-shield me-2"></i>
+                                                                Officers of Islamabad Police                            </a>
+                        </li>
+                                                <li>
+                            <a class="dropdown-item" href="organ.php">
+                                                                    <i class="fas fa-shield me-2"></i>
+                                                                Organogram                            </a>
+                        </li>
+                                                                    </ul>
+                                    </li>
+                                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" 
+                       href="#" 
+                       data-bs-toggle="dropdown">
+                                                    <i class="fas fa-laptop me-2"></i>
+                                                Services                    </a>
+                                        <ul class="dropdown-menu">
+                                                                            <li>
+                            <a class="dropdown-item" href="https://soft.islamabadpolice.gov.pk/appointment/" target="_blank" rel="noopener noreferrer">
+                                                                    <i class="fas fa-book me-2"></i>
+                                                                Book Online Appointment                            </a>
+                        </li>
+                                                    <li>
+                            <a class="dropdown-item" href="srv-cc.php">
+                                                                    <i class="fas fa-id-card me-2"></i>
+                                                                Character Certificate                            </a>
+                        </li>
+                                                    <li>
+                            <a class="dropdown-item" href="srv-gv.php">
+                                                                    <i class="fas fa-check me-2"></i>
+                                                                General Police Verification                            </a>
+                        </li>
+                                                    <li>
+                            <a class="dropdown-item" href="srv-tr.php">
+                                                                    <i class="fas fa-home me-2"></i>
+                                                                Tenant Registration                            </a>
+                        </li>
+                                                    <li>
+                            <a class="dropdown-item" href="srv-sr.php">
+                                                                    <i class="fas fa-user me-2"></i>
+                                                                Servant Registration                            </a>
+                        </li>
+                                                    <li>
+                            <a class="dropdown-item" href="srv-fr.php">
+                                                                    <i class="fas fa-globe me-2"></i>
+                                                                Foreigner Registration                            </a>
+                        </li>
+                                                    <li>
+                            <a class="dropdown-item" href="https://dlims.islamabadpolice.gov.pk/" target="_blank" rel="noopener noreferrer">
+                                                                    <i class="fas fa-id-card-alt me-2"></i>
+                                                                Driving License Renewal                            </a>
+                        </li>
+                                                    <li>
+                            <a class="dropdown-item" href="https://dlims.islamabadpolice.gov.pk/" target="_blank" rel="noopener noreferrer">
+                                                                    <i class="fas fa-id-card-alt me-2"></i>
+                                                                Online Learner Permit                            </a>
+                        </li>
+                                                    <li>
+                            <a class="dropdown-item" href="https://traffic.islamabadpolice.gov.pk/Echallan" target="_blank" rel="noopener noreferrer">
+                                                                    <i class="fas fa-receipt me-2"></i>
+                                                                E-Challan Verification                            </a>
+                        </li>
+                                                    <li>
+                            <a class="dropdown-item" href="https://dlims.islamabadpolice.gov.pk/" target="_blank" rel="noopener noreferrer">
+                                                                    <i class="fas fa-id-card-alt me-2"></i>
+                                                                Driving License Verification                            </a>
+                        </li>
+                                                    <li>
+                            <a class="dropdown-item" href="srv-fir.php">
+                                                                    <i class="fas fa-copy me-2"></i>
+                                                                Copy of FIR                            </a>
+                        </li>
+                                                    <li>
+                            <a class="dropdown-item" href="srv-lr.php">
+                                                                    <i class="fas fa-file-alt me-2"></i>
+                                                                Lost Report                            </a>
+                        </li>
+                                                    <li>
+                            <a class="dropdown-item" href="https://islamabadpolice.gov.pk/fms/complaints.php" target="_blank" rel="noopener noreferrer">
+                                                                    <i class="fas fa-comment-dots me-2"></i>
+                                                                Report an Incident                            </a>
+                        </li>
+                                                    <li>
+                            <a class="dropdown-item" href="https://islamabadpolice.gov.pk/fms/" target="_blank" rel="noopener noreferrer">
+                                                                    <i class="fas fa-book me-2"></i>
+                                                                Give Feedback                            </a>
+                        </li>
+                                                    <li>
+                            <a class="dropdown-item" href="facilitation-on-wheels.php">
+                                                                    <i class="fas fa-bus me-2"></i>
+                                                                Facilitation On Wheels                            </a>
+                        </li>
+                                                    <li>
+                            <a class="dropdown-item" href="https://soft.islamabadpolice.gov.pk/tvs/login" target="_blank" rel="noopener noreferrer">
+                                                                    <i class="fas fa-car me-2"></i>
+                                                                Taxi Verification System                            </a>
+                        </li>
+                                                                        </ul>
+                                    </li>
+                                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" 
+                       href="heros.php" 
+                       data-bs-toggle="dropdown">
+                                                    <i class="fas fa-medal me-2"></i>
+                                                Our Heroes                    </a>
+                                        <ul class="dropdown-menu">
+                                                                        <li>
+                            <a class="dropdown-item" href="heros.php">
+                                                                    <i class="fas fa-moon me-2"></i>
+                                                                Our Martyrs                            </a>
+                        </li>
+                                                <li>
+                            <a class="dropdown-item" href="ghazis.php">
+                                                                    <i class="fas fa-medal me-2"></i>
+                                                                Our Ghazis                            </a>
+                        </li>
+                                                                    </ul>
+                                    </li>
+                                <li class="nav-item ">
+                    <a class="nav-link " 
+                       href="https://islamabadpolice.gov.pk/notices/notice_6ac9f986381d89.00574470.pdf" 
+                       >
+                                                    <i class="fas fa-book me-2"></i>
+                                                Hajj &amp; Umrah                    </a>
+                                    </li>
+                                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" 
+                       href="#" 
+                       data-bs-toggle="dropdown">
+                                                    <i class="fas fa-building me-2"></i>
+                                                Divisions                    </a>
+                                        <ul class="dropdown-menu">
+                                                                        <li>
+                            <a class="dropdown-item" href="division.php?slug=safe-city-islamabad">
+                                                                    <i class="fas fa-shield me-2"></i>
+                                                                Safe City Islamabad                            </a>
+                        </li>
+                                                <li>
+                            <a class="dropdown-item" href="division.php?slug=operations-division">
+                                                                    <i class="fas fa-shield me-2"></i>
+                                                                Operations Division                            </a>
+                        </li>
+                                                <li>
+                            <a class="dropdown-item" href="division.php?slug=law-order-and-training-division">
+                                                                    <i class="fas fa-shield me-2"></i>
+                                                                Law &amp; Order and Training Division                            </a>
+                        </li>
+                                                <li>
+                            <a class="dropdown-item" href="division.php?slug=security-division">
+                                                                    <i class="fas fa-shield me-2"></i>
+                                                                Security Division                            </a>
+                        </li>
+                                                <li>
+                            <a class="dropdown-item" href="division.php?slug=headquarters-logistics-division">
+                                                                    <i class="fas fa-shield me-2"></i>
+                                                                Headquarters &amp; Logistics Division                            </a>
+                        </li>
+                                                <li>
+                            <a class="dropdown-item" href="division.php?slug=islamabad-traffic-police">
+                                                                    <i class="fas fa-shield me-2"></i>
+                                                                Islamabad Traffic Police (ITP)                            </a>
+                        </li>
+                                                <li>
+                            <a class="dropdown-item" href="division.php?slug=ctd">
+                                                                    <i class="fas fa-shield me-2"></i>
+                                                                Counter Terrorism Department (CTD)                            </a>
+                        </li>
+                                                <li>
+                            <a class="dropdown-item" href="division.php?slug=special-branch">
+                                                                    <i class="fas fa-shield me-2"></i>
+                                                                Special Branch Islamabad Police                            </a>
+                        </li>
+                                                                    </ul>
+                                    </li>
+                                <li class="nav-item ">
+                    <a class="nav-link " 
+                       href="media.php" 
+                       >
+                                                    <i class="fas fa-hands-helping me-2"></i>
+                                                Media                    </a>
+                                    </li>
+                                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" 
+                       href="#" 
+                       data-bs-toggle="dropdown">
+                                                    <i class="fas fa-bullhorn me-2"></i>
+                                                Notices                    </a>
+                                        <ul class="dropdown-menu">
+                                                                        <li>
+                            <a class="dropdown-item" href="notices.php">
+                                                                    <i class="fas fa-book me-2"></i>
+                                                                Hajj &amp; Umrah                            </a>
+                        </li>
+                                                <li>
+                            <a class="dropdown-item" href="tender.php">
+                                                                    <i class="fas fa-file-contract me-2"></i>
+                                                                Tender                            </a>
+                        </li>
+                                                <li>
+                            <a class="dropdown-item" href="auction.php">
+                                                                    <i class="fas fa-gavel me-2"></i>
+                                                                Auctions                            </a>
+                        </li>
+                                                <li>
+                            <a class="dropdown-item" href="job.php">
+                                                                    <i class="fas fa-briefcase me-2"></i>
+                                                                Jobs                            </a>
+                        </li>
+                                                                    </ul>
+                                    </li>
+                                <li class="nav-item ">
+                    <a class="nav-link " 
+                       href="contact.php" 
+                       >
+                                                    <i class="fas fa-envelope me-2"></i>
+                                                Contact                    </a>
+                                    </li>
+                            </ul>
+        </div>
+    </div>
+</nav>
+
+
+<style>
+.news-hero {
+    background: linear-gradient(rgba(8,28,55,0.82), rgba(10,42,82,0.8)), url('assets/images/news/news-b96d9858646e0774.jpg') center/cover no-repeat;
+    color: white;
+    padding: 5rem 0 4rem;
+    border-bottom: 4px solid #c9a227;
+}
+.news-meta {
+    background: rgba(0,0,0,0.45);
+    padding: 0.75rem 1.4rem;
+    border-radius: 999px;
+    display: inline-block;
+}
+.news-content {
+    font-size: 1.08rem;
+    line-height: 1.85;
+    color: #334155;
+}
+.news-gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 0.85rem;
+    margin-bottom: 1.75rem;
+}
+.news-gallery a {
+    display: block;
+    border-radius: 14px;
+    overflow: hidden;
+    border: 1px solid #e8eef6;
+    box-shadow: 0 8px 20px rgba(10,42,82,0.08);
+    aspect-ratio: 4/3;
+}
+.news-gallery img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+.news-gallery a:hover img { transform: scale(1.05); }
+.news-lightbox {
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.88);
+    display: none;
+    align-items: center;
+    justify-content: center;
+    z-index: 2000;
+    padding: 1rem;
+}
+.news-lightbox.open { display: flex; }
+.news-lightbox img {
+    max-width: min(96vw, 1100px);
+    max-height: 88vh;
+    border-radius: 10px;
+    box-shadow: 0 20px 60px rgba(0,0,0,0.45);
+}
+.news-lightbox-close {
+    position: absolute;
+    top: 1rem;
+    right: 1rem;
+    border: 0;
+    background: rgba(255,255,255,0.15);
+    color: #fff;
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    font-size: 1.4rem;
+}
+</style>
+
+<section class="news-hero">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-10 mx-auto text-center">
+                <h1 class="display-5 fw-bold mb-4">ITP Introduces Online Applications for Learner Permits, License Renewals and Duplicate Licenses</h1>
+                <div class="news-meta">
+                    <i class="far fa-calendar-alt me-2"></i>18 Oct 2026                    <span class="mx-2">|</span>
+                    <i class="far fa-clock me-1"></i>05:05 PM                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<div class="container py-5">
+    <div class="row">
+        <div class="col-lg-10 mx-auto">
+            <div class="card shadow-lg border-0 mb-4">
+                <div class="card-body p-4 p-md-5">
+                                        <div class="news-gallery">
+                                                    <a href="assets/images/news/news-b96d9858646e0774.jpg" class="news-gallery-item" data-full="assets/images/news/news-b96d9858646e0774.jpg">
+                                <img src="assets/images/news/news-b96d9858646e0774.jpg" alt="ITP Introduces Online Applications for Learner Permits, License Renewals and Duplicate Licenses" loading="lazy">
+                            </a>
+                                            </div>
+                                        <div class="news-content">
+                        No: 1423/PRB/CPO.  According to the details, Islamabad Traffic Police (ITP) has expanded its online services on the directives of Inspector General of Police Islamabad, Captain (Retd.) Muhammad Sohail Chaudhry, to facilitate citizens. Residents can now apply online from home for learner permits, driving licence renewals, and duplicate licences through the Islamabad Traffic Police web portal.
+
+Effective Monday, October 19, these services will no longer be available at Faizabad Traffic Headquarters and other Police Khidmat Markaz. Renewed and duplicate driving licences will instead be delivered directly to citizens through TCS courier services.
+
+Chief Traffic Officer (CTO) Islamabad Kainat Azhar Khan said citizens would no longer need to make unnecessary visits to police offices to collect their driving licences. She advised applicants to provide their full name, correct residential address, and active mobile number when submitting online applications, as incorrect or incomplete addresses may delay delivery.
+
+CTO Islamabad Kainat Azhar Khan further stated that Islamabad Traffic Police is committed to providing modern, convenient, and efficient online services. Facilitating citizens and saving their time remain the top priorities of Islamabad Traffic Police.                    </div>
+                </div>
+            </div>
+            <div class="text-center">
+                <a href="media.php" class="btn btn-outline-primary me-2">Back to Media</a>
+                <a href="all-news.php" class="btn btn-primary">All News</a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="news-lightbox" id="newsLightbox" role="dialog" aria-modal="true">
+    <button type="button" class="news-lightbox-close" id="newsLightboxClose" aria-label="Close">&times;</button>
+    <img src="" alt="">
+</div>
+
+<script>
+(function () {
+    const box = document.getElementById('newsLightbox');
+    const img = box.querySelector('img');
+    document.querySelectorAll('.news-gallery-item').forEach(a => {
+        a.addEventListener('click', (e) => {
+            e.preventDefault();
+            img.src = a.getAttribute('data-full') || a.getAttribute('href');
+            box.classList.add('open');
+        });
+    });
+    function closeLb() { box.classList.remove('open'); img.src = ''; }
+    document.getElementById('newsLightboxClose').addEventListener('click', closeLb);
+    box.addEventListener('click', (e) => { if (e.target === box) closeLb(); });
+    document.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeLb(); });
+})();
+document.title = "ITP Introduces Online Applications for Learner Permits, License Renewals and Duplicate Licenses | ICT Police";
+</script>
+
+<footer class="bg-dark text-white py-5" id="site-footer">
+    <div class="container">
+        <div class="row g-4 mb-4">
+            <div class="col-lg-4 footer-section">
+                <img src="assets/images/Capital_Territory_Police.png" alt="ICT Police" height="72" class="mb-3">
+                <h5 class="fw-bold text-gold mb-3">Islamabad Capital Territory Police</h5>
+                <p class="small text-white-50 mb-0">
+                    Serving citizens with integrity, innovation, and community-focused policing across Islamabad.
+                </p>
+            </div>
+
+            <div class="col-lg-4 footer-section">
+                <h5 class="fw-bold mb-3">Quick Links</h5>
+                <ul class="list-unstyled footer-links mb-0">
+                                        <li class="mb-2">
+                        <a href="index.php#online-services" class="footer-link">
+                                                            <i class="fas fa-laptop-house me-2"></i>
+                                                        Citizen Services                        </a>
+                    </li>
+                                        <li class="mb-2">
+                        <a href="index.php#locator" class="footer-link">
+                                                            <i class="fas fa-map-marker-alt me-2"></i>
+                                                        Find PS / PKM                        </a>
+                    </li>
+                                        <li class="mb-2">
+                        <a href="media.php" class="footer-link">
+                                                            <i class="fas fa-newspaper me-2"></i>
+                                                        News &amp; Media                        </a>
+                    </li>
+                                        <li class="mb-2">
+                        <a href="notices.php" class="footer-link">
+                                                            <i class="fas fa-briefcase me-2"></i>
+                                                        Jobs, Tenders &amp; Auctions                        </a>
+                    </li>
+                                        <li class="mb-2">
+                        <a href="contact.php" class="footer-link">
+                                                            <i class="fas fa-headset me-2"></i>
+                                                        Contact Us                        </a>
+                    </li>
+                                        <li class="mb-2">
+                        <a href="igp-message.php" class="footer-link">
+                                                            <i class="fas fa-user-shield me-2"></i>
+                                                        IGP Message                        </a>
+                    </li>
+                                        <li class="mb-2">
+                        <a href="privacy_policy.php" class="footer-link">
+                                                            <i class="fas fa-lock me-2"></i>
+                                                        Privacy Policy                        </a>
+                    </li>
+                                    </ul>
+            </div>
+
+            <div class="col-lg-4 footer-section">
+                <h5 class="fw-bold mb-3">Emergency Helplines</h5>
+                <ul class="list-unstyled footer-helplines mb-4">
+                                        <li class="mb-2">
+                        <a href="tel:15" class="footer-link">
+                            <i class="fas fa-phone-volume me-2 text-gold"></i>
+                            <strong>Emergency:</strong>
+                            15                        </a>
+                    </li>
+                                        <li class="mb-2">
+                        <a href="tel:1715" class="footer-link">
+                            <i class="fas fa-phone-alt me-2 text-gold"></i>
+                            <strong>IGP Helpline:</strong>
+                            1715                        </a>
+                    </li>
+                                        <li class="mb-2">
+                        <a href="tel:1815" class="footer-link">
+                            <i class="fas fa-users me-2 text-gold"></i>
+                            <strong>Online Women Helpline:</strong>
+                            1815                        </a>
+                    </li>
+                                        <li class="mb-2">
+                        <a href="tel:1915" class="footer-link">
+                            <i class="fas fa-car me-2 text-gold"></i>
+                            <strong>ITP Helpline:</strong>
+                            1915                        </a>
+                    </li>
+                                    </ul>
+                <div class="footer-social d-flex gap-2 flex-wrap">
+                    <a href="https://www.facebook.com/islamabadpolice" target="_blank" rel="noopener" class="social-btn" aria-label="Facebook">
+                        <i class="fab fa-facebook-f"></i>
+                    </a>
+                    <a href="https://twitter.com/ICT_Police" target="_blank" rel="noopener" class="social-btn" aria-label="X">
+                        <i class="fab fa-x-twitter"></i>
+                    </a>
+                    <a href="https://www.instagram.com/islamabadpolice/" target="_blank" rel="noopener" class="social-btn" aria-label="Instagram">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                    <a href="https://www.youtube.com/c/IslamabadPolice1" target="_blank" rel="noopener" class="social-btn" aria-label="YouTube">
+                        <i class="fab fa-youtube"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <hr class="border-secondary opacity-50">
+
+        <div class="row align-items-center pt-2">
+            <div class="col-md-6 text-center text-md-start">
+                <p class="mb-0 small text-white-50">
+                    <i class="fas fa-copyright me-2"></i>2026 Islamabad Capital Territory Police. All Rights Reserved.
+                </p>
+            </div>
+            <div class="col-md-6 text-center text-md-end">
+                <p class="mb-0 small text-white-50">
+                    Developed by <strong class="text-gold">Safe City Islamabad</strong>
+                </p>
+            </div>
+        </div>
+    </div>
+</footer>
+
+<style>
+.bg-dark {
+    background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%) !important;
+}
+.text-gold { color: #D4AF37 !important; }
+.footer-link {
+    color: rgba(255, 255, 255, 0.82);
+    text-decoration: none;
+    font-size: 0.95rem;
+    transition: color 0.2s ease;
+}
+.footer-link:hover { color: #D4AF37; }
+.social-btn {
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(255, 255, 255, 0.1);
+    color: #fff;
+    text-decoration: none;
+    transition: background 0.2s ease, transform 0.2s ease;
+}
+.social-btn:hover {
+    background: #D4AF37;
+    color: #0f172a;
+    transform: translateY(-2px);
+}
+@media (max-width: 992px) {
+    .footer-section h5 { text-align: center; }
+}
+@media (max-width: 576px) {
+    .footer-section { text-align: center; }
+    .footer-social { justify-content: center; }
+}
+</style>
+
+
+<a href="https://wa.me/923326001069?text=Hello%2C%20I%20would%20like%20to%20chat%20with%20ICT%20Police."
+   class="ict-whatsapp-float"
+   id="ictWhatsAppFloat"
+   target="_blank"
+   rel="noopener noreferrer"
+   aria-label="Chat on WhatsApp — +92 332 6001069">
+    <span class="ict-whatsapp-float__pulse" aria-hidden="true"></span>
+    <i class="fab fa-whatsapp" aria-hidden="true"></i>
+    <span class="ict-whatsapp-float__label">Live Chat</span>
+</a>
+
+<style>
+.ict-whatsapp-float {
+    position: fixed;
+    bottom: 24px;
+    right: 24px;
+    z-index: 9999;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.65rem;
+    padding: 0.85rem 1.15rem 0.85rem 0.95rem;
+    border-radius: 999px;
+    background: linear-gradient(135deg, #25d366 0%, #128c7e 100%);
+    color: #fff !important;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.95rem;
+    line-height: 1;
+    box-shadow:
+        0 8px 24px rgba(37, 211, 102, 0.45),
+        0 2px 8px rgba(0, 0, 0, 0.15);
+    transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
+}
+
+.ict-whatsapp-float:hover {
+    transform: translateY(-3px) scale(1.02);
+    color: #fff !important;
+    box-shadow:
+        0 12px 28px rgba(37, 211, 102, 0.5),
+        0 4px 12px rgba(0, 0, 0, 0.18);
+}
+
+.ict-whatsapp-float:focus-visible {
+    outline: 3px solid #d4af37;
+    outline-offset: 3px;
+}
+
+.ict-whatsapp-float i {
+    font-size: 1.65rem;
+}
+
+.ict-whatsapp-float__label {
+    letter-spacing: 0.02em;
+}
+
+.ict-whatsapp-float__pulse {
+    position: absolute;
+    inset: 0;
+    border-radius: 999px;
+    background: rgba(37, 211, 102, 0.35);
+    animation: ict-whatsapp-pulse 2.2s ease-out infinite;
+    pointer-events: none;
+}
+
+@keyframes ict-whatsapp-pulse {
+    0% {
+        transform: scale(1);
+        opacity: 0.7;
+    }
+    70% {
+        transform: scale(1.35);
+        opacity: 0;
+    }
+    100% {
+        transform: scale(1.35);
+        opacity: 0;
+    }
+}
+
+@media (max-width: 575.98px) {
+    .ict-whatsapp-float {
+        padding: 0.75rem;
+        border-radius: 50%;
+        width: 56px;
+        height: 56px;
+        justify-content: center;
+    }
+
+    .ict-whatsapp-float__label {
+        display: none;
+    }
+
+    .ict-whatsapp-float i {
+        font-size: 1.75rem;
+    }
+}
+</style>
+
+<script>
+(function () {
+    var btn = document.getElementById('ictWhatsAppFloat');
+    if (!btn) {
+        return;
+    }
+
+    function isMobileView() {
+        return window.matchMedia('(max-width: 575.98px)').matches;
+    }
+
+    function resetDesktopPosition() {
+        btn.style.removeProperty('left');
+        btn.style.removeProperty('top');
+        btn.style.removeProperty('right');
+        btn.style.removeProperty('bottom');
+    }
+
+    function pinWhatsApp() {
+        if (!isMobileView() || !window.visualViewport) {
+            resetDesktopPosition();
+            return;
+        }
+
+        var vv = window.visualViewport;
+        var margin = 16;
+        var w = btn.offsetWidth || 56;
+        var h = btn.offsetHeight || 56;
+        var left = vv.offsetLeft + vv.width - w - margin;
+        var top = vv.offsetTop + vv.height - h - margin;
+
+        btn.style.setProperty('left', Math.round(left) + 'px', 'important');
+        btn.style.setProperty('top', Math.round(top) + 'px', 'important');
+        btn.style.setProperty('right', 'auto', 'important');
+        btn.style.setProperty('bottom', 'auto', 'important');
+    }
+
+    window.ictPinWhatsApp = pinWhatsApp;
+
+    if (window.visualViewport) {
+        window.visualViewport.addEventListener('resize', pinWhatsApp, { passive: true });
+        window.visualViewport.addEventListener('scroll', pinWhatsApp, { passive: true });
+    }
+    window.addEventListener('resize', pinWhatsApp, { passive: true });
+    window.addEventListener('orientationchange', pinWhatsApp, { passive: true });
+    window.addEventListener('scroll', pinWhatsApp, { passive: true });
+
+    if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', pinWhatsApp);
+    } else {
+        pinWhatsApp();
+    }
+})();
+</script>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({ duration: 1000, once: true });
+
+        function animateHeroContent(slide) {
+            if (!slide) return;
+            const content = slide.querySelector('.hero-content');
+            if (!content) return;
+            content.classList.remove('is-visible');
+            void content.offsetWidth;
+            content.classList.add('is-visible');
+        }
+
+        const heroSliderEl = document.querySelector('.hero-slider');
+        if (heroSliderEl) {
+            new Swiper('.hero-slider', {
+                loop: true,
+                autoplay: { delay: 4000 },
+                pagination: { el: '.swiper-pagination', clickable: true },
+                speed: 700,
+                on: {
+                    init(swiper) {
+                        animateHeroContent(swiper.slides[swiper.activeIndex]);
+                    },
+                    slideChangeTransitionStart(swiper) {
+                        swiper.slides.forEach(slide => {
+                            const content = slide.querySelector('.hero-content');
+                            if (content) content.classList.remove('is-visible');
+                        });
+                    },
+                    slideChangeTransitionEnd(swiper) {
+                        animateHeroContent(swiper.slides[swiper.activeIndex]);
+                    },
+                },
+            });
+        }
+
+        const navbar = document.querySelector('.navbar');
+        if (navbar) {
+            window.addEventListener('scroll', () => {
+                navbar.classList.toggle('sticky', window.scrollY > 0);
+            }, { passive: true });
+        }
+    </script>
+</body>
+</html>

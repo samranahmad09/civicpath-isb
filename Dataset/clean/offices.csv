@@ -1,0 +1,22 @@
+office_id,label,category,operated_by,area,address_or_url,opening_hours,open_24x7,phone,source
+CFC_G11,"Citizen Facilitation Center (CFC), G-11/4",CitizenFacilitationCentre,ICTAdministration,G11,"Mauve Area, G-11/4, Islamabad","Mon-Fri 09:00-18:00, Friday break 12:30-14:30",false,051-8899611,ICT_Domicile
+PakistanAsaanMarkaz_G9,"Pakistan Asaan Khidmat Markaz, G-9",CitizenFacilitationCentre,ICTAdministration,G9,"Rohtas Road, G-9/1 (G-9 Markaz), Islamabad","08:00-20:00 (police counters)",false,051-9259022,ICT_Domicile;Police_CharacterCertificate
+CFC_Taramri,"Citizen Facilitation Center, Park Road Taramri",CitizenFacilitationCentre,ICTAdministration,Taramri,"Park Road, Taramri, Islamabad","Mon-Fri 09:00-18:00",false,051-8899611,ICT_Domicile
+AgricultureComplex_G11,"Local Government office, Agriculture Complex G-11/4",GovernmentOffice,ICTLocalGovernment,G11,"Agriculture Complex, G-11/4, Islamabad","Mon-Fri 09:00-18:00, Friday break 12:30-14:30",false,,ICT_Divorce
+Excise_H9,"Excise and Taxation office, H-9",GovernmentOffice,ICTExcise,H9,"Adjacent to HEC Building, Service Road, Sector H-9, Islamabad","Mon-Fri 08:00-13:30",false,,ICT_VehicleRegistration
+RPO_G10,"Regional Passport Office, G-10/4",PassportOffice,DGIP,G10,"G-10/4, Islamabad","24/7 (morning, evening and night shifts)",true,+92-51-111-344-777,DGIP_Passport
+NADRA_NRC,NADRA Registration Centre (any),NADRACentre,NADRA,Islamabad,Any NADRA Registration Centre,,false,1777,NADRA_CNIC
+PKM_G8,"Police Khidmat Markaz, Chamber of Commerce G-8/1",PoliceKhidmatMarkaz,IslamabadPolice,G8,"Islamabad Chamber of Commerce, G-8/1",08:30-17:00,false,051-9259022,Police_CharacterCertificate
+PKM_Cascade,Police Khidmat Markaz Cascade,PoliceKhidmatMarkaz,IslamabadPolice,DiplomaticEnclave,"Isfahani Road, Diplomatic Enclave, Islamabad",24/7,true,051-9259022,Police_CharacterCertificate
+PKM_GulbergGreen,Police Khidmat Markaz Gulberg Green,PoliceKhidmatMarkaz,IslamabadPolice,GulbergGreen,"Gulberg Green, Islamabad",08:30-17:00,false,051-9259022,Police_CharacterCertificate
+PKM_F6,Police Khidmat Markaz F-6,PoliceKhidmatMarkaz,IslamabadPolice,F6,"Near Super Market, F-6, Islamabad",24/7,true,051-9201522,Police_CharacterCertificate
+PKM_H11,Police Khidmat Markaz H-11 (Police Lines),PoliceKhidmatMarkaz,IslamabadPolice,H11,"Police Lines, H-11, Islamabad",08:30-17:00,false,051-9259022,Police_CharacterCertificate
+PKM_BaniGala,Police Khidmat Markaz Bani Gala,PoliceKhidmatMarkaz,IslamabadPolice,BaniGala,"Bani Gala, Islamabad",08:30-17:00,false,0300-7980325,Police_CharacterCertificate
+PKM_Khanna,Police Khidmat Markaz Khanna,PoliceKhidmatMarkaz,IslamabadPolice,Khanna,"Khanna Pull, near Police Station Khanna, Islamabad",08:30-17:00,false,051-4473600,Police_CharacterCertificate
+PKM_G14,Police Khidmat Markaz G-14/4,PoliceKhidmatMarkaz,IslamabadPolice,G14,"G-14/4, Islamabad",08:30-17:00,false,,Police_CharacterCertificate
+PKM_SoanGarden,Police Khidmat Markaz Soan Garden,PoliceKhidmatMarkaz,IslamabadPolice,SoanGarden,"Soan Garden, Islamabad",08:30-17:00,false,051-9259022,Police_CharacterCertificate
+PKM_DCOffice_G11,"Police Khidmat Markaz, DC Office G-11",PoliceKhidmatMarkaz,IslamabadPolice,G11,"DC Office, G-11, Islamabad",08:30-17:00,false,051-9259022,Police_CharacterCertificate
+PakIDApp,PakID mobile app (NADRA),OnlinePortal,NADRA,,https://id.nadra.gov.pk/,24/7,true,,NADRA_CNIC
+ITPPortal,ITP online licensing portal (DLIMS),OnlinePortal,ITP,,https://dlims.islamabadpolice.gov.pk/,24/7,true,1915,ITP_News_Online
+IslamabadPolicePortal,Islamabad Police online service forms,OnlinePortal,IslamabadPolice,,https://islamabadpolice.gov.pk/,24/7,true,,Police_CharacterCertificate
+CityIslamabadApp,City Islamabad mobile app (ICT Administration),OnlinePortal,ICTAdministration,,City Islamabad app (Android / iOS),24/7,true,,ICT_VehicleRegistration

@@ -1,0 +1,27 @@
+source_id,title,url,accessed_on,kind,local_copy
+ICT_Services,ICT Administration: list of citizen services,https://ictadministration.gov.pk/services/,2026-11-13,official page,ict_services.html
+ICT_Domicile,ICT Administration: Domicile Certificate,https://ictadministration.gov.pk/domicile-certificate/,2026-11-13,official page,ict_domicile-certificate.html
+CFC_Domicile,Citizen Facilitation Center ICT: Domicile Certificate,https://cfc-ict.gov.pk/domicile/info,2026-11-13,official page,cfc_domicile_info.html
+ICT_Birth,ICT Administration: Birth Certificate,https://ictadministration.gov.pk/birth-certificate/,2026-11-13,official page,ict_birth-certificate.html
+ICT_Death,ICT Administration: Death Registration,https://ictadministration.gov.pk/death-registration/,2026-11-13,official page,ict_death-registration.html
+ICT_Marriage,ICT Administration: Marriage Registration Certificate,https://ictadministration.gov.pk/marriage-registration/,2026-11-13,official page,ict_marriage-registration.html
+ICT_Divorce,ICT Administration: Divorce Registration Certificate,https://ictadministration.gov.pk/divorce-registration/,2026-11-13,official page,ict_divorce-registration.html
+ICT_IDP,ICT Administration: International Driving Permit,https://ictadministration.gov.pk/international-driving-permit/,2026-11-13,official page,ict_international-driving-permit.html
+ICT_VehicleRegistration,ICT Administration: Vehicle Registration,https://ictadministration.gov.pk/vehicle-registration/,2026-11-13,official page,ict_vehicle-registration.html
+ICT_VehicleTransfer,ICT Administration: Vehicle Transfer,https://ictadministration.gov.pk/vehicle-transfer/,2026-11-13,official page,ict_vehicle-transfer.html
+DGIP_Passport,DGI&P: General Requirements for Passport,https://dgip.gov.pk/passport/ordinary-passport.php,2026-11-13,official page,dgip_ordinary-passport.html
+NADRA_CNIC,NADRA: Apply for New CNIC,https://www.nadra.gov.pk/identityDocument/cnic?tab=nic&action=new,2026-11-13,official page (text copied from a browser),nadra_pages.txt
+NADRA_CNIC_Renew,NADRA: CNIC Renewal,https://www.nadra.gov.pk/identityDocument/cnic?tab=nic&action=renew,2026-11-13,official page (text copied from a browser),nadra_pages.txt
+NADRA_CRC,NADRA: Child Registration Certificate / Juvenile Card,https://www.nadra.gov.pk/identityDocument/juvenile?action=new,2026-11-13,official page (text copied from a browser),nadra_pages.txt
+NADRA_FRC,NADRA: Family Registration Certificate,https://www.nadra.gov.pk/identityDocument/certificates/frc?tab=frc,2026-11-13,official page (text copied from a browser),nadra_pages.txt
+NADRA_Fees,NADRA: Fee Structure,https://www.nadra.gov.pk/feeStructure,2026-11-13,official page (text copied from a browser),nadra_pages.txt
+Police_CharacterCertificate,ICT Police: Police Character Certificate (with the Police Khidmat Markaz list),https://islamabadpolice.gov.pk/srv-cc.php,2026-11-13,official page,police_srv-cc.html
+Police_Verification,ICT Police: General Police Verification,https://islamabadpolice.gov.pk/srv-gv.php,2026-11-13,official page,police_srv-gv.html
+Police_Tenant,ICT Police: Tenant Registration,https://islamabadpolice.gov.pk/srv-tr.php,2026-11-13,official page,police_srv-tr.html
+Police_Servant,ICT Police: Servant Registration,https://islamabadpolice.gov.pk/srv-sr.php,2026-11-13,official page,police_srv-sr.html
+Police_LostReport,ICT Police: Lost Report,https://islamabadpolice.gov.pk/srv-lr.php,2026-11-13,official page,police_srv-lr.html
+ITP_News_Online,"ICT Police news, 18 Oct 2026: ITP introduces online learner permits, licence renewals and duplicate licences",https://islamabadpolice.gov.pk/news-detail.php?slug=itp-introduces-online-applications-for-learner-permits-license-renewals-and-duplicate-licenses,2026-11-13,official page,police_itp_online_learner_news.html
+ITP_Archived_Learner,ITP: Learner Permit and Medical Test (Internet Archive copy of 2025-04-15),https://web.archive.org/web/20250415205153/https://islamabadpolice.gov.pk/itp/learner-permit.php,2026-11-13,official page (Internet Archive copy),itp_archived_learner-permit.html; itp_archived_img_Learner-Permit-ITP.jpg
+ITP_Archived_Licence,ITP: Motorcycle and Motorcar Driving Licence (Internet Archive copy of 2025-04-21),https://web.archive.org/web/20250421110710/https://islamabadpolice.gov.pk/itp/motorcycle-motorcar.php,2026-11-13,official page (Internet Archive copy),itp_archived_motorcycle-motorcar.html; itp_archived_img_Motorcycle-Motorcar-Driving-License-ITP.jpg
+ITP_Archived_Renewal,"ITP: Conversion, Renewal and Duplicate Licence (Internet Archive copy of 2025-04-09)",https://web.archive.org/web/20250409134725/https://islamabadpolice.gov.pk/itp/conversion-renewal-duplicate.php,2026-11-13,official page (Internet Archive copy),itp_archived_conversion-renewal-duplicate.html; itp_archived_img_Conversion-Renewal-and-Duplicate-of-Diriving-License-ITP.jpg
+ITP_Archived_Fees,ITP: Driving Licence Fee Guide (Internet Archive copy of the 2024 fee table),https://web.archive.org/web/20241105001429/https://islamabadpolice.gov.pk/itp/images/license/fee2024.jpeg,2026-11-13,official page (Internet Archive copy),itp_archived_img_fee2024.jpeg
