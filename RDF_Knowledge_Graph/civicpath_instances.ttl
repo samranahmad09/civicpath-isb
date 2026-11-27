@@ -1,0 +1,1334 @@
+@prefix area: <http://example.org/civicpath/resource/area/> .
+@prefix auth: <http://example.org/civicpath/resource/authority/> .
+@prefix cp: <http://example.org/civicpath/ontology#> .
+@prefix ctz: <http://example.org/civicpath/resource/citizen/> .
+@prefix doc: <http://example.org/civicpath/resource/document/> .
+@prefix off: <http://example.org/civicpath/resource/office/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix src: <http://example.org/civicpath/resource/source/> .
+@prefix svc: <http://example.org/civicpath/resource/service/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+ctz:C01 a cp:Citizen ;
+    rdfs:label "Ayesha (synthetic)" ;
+    cp:age 17 ;
+    cp:holdsDocument doc:BirthCertificate,
+        doc:CRC,
+        doc:ParentCNIC ;
+    cp:livesIn area:G10 ;
+    cp:wantsService svc:IDP ;
+    rdfs:comment "Has no CNIC yet; plans to drive abroad." .
+
+ctz:C02 a cp:Citizen ;
+    rdfs:label "Bilal (synthetic)" ;
+    cp:age 24 ;
+    cp:cnicShowsIslamabadAddress true ;
+    cp:holdsDocument doc:CNIC,
+        doc:ElectricityBill,
+        doc:MedicalCertificate,
+        doc:RentAgreement ;
+    cp:livesIn area:G11 ;
+    cp:wantsService svc:Domicile,
+        svc:LearnerPermit ;
+    rdfs:comment "Rents a flat in G-11." .
+
+ctz:C03 a cp:Citizen ;
+    rdfs:label "Sana (synthetic)" ;
+    cp:age 30 ;
+    cp:cnicShowsIslamabadAddress true ;
+    cp:holdsDocument doc:CNIC,
+        doc:DrivingLicence,
+        doc:ForeignVisa,
+        doc:Passport ;
+    cp:livesIn area:F6 ;
+    cp:wantsService svc:IDP ;
+    rdfs:comment "Travelling abroad next month." .
+
+ctz:C04 a cp:Citizen ;
+    rdfs:label "Hamza (synthetic)" ;
+    cp:age 19 ;
+    cp:cnicShowsIslamabadAddress false ;
+    cp:holdsDocument doc:CNIC,
+        doc:MedicalCertificate ;
+    cp:livesIn area:I8 ;
+    cp:wantsService svc:LearnerPermit ;
+    rdfs:comment "Student whose CNIC shows a Lahore address." .
+
+ctz:C05 a cp:Citizen ;
+    rdfs:label "Fatima (synthetic)" ;
+    cp:age 12 ;
+    cp:holdsDocument doc:BirthCertificate,
+        doc:CRC,
+        doc:ParentCNIC ;
+    cp:livesIn area:G9 ;
+    cp:wantsService svc:Passport_Minor10to17 ;
+    rdfs:comment "Needs her first passport." .
+
+ctz:C06 a cp:Citizen ;
+    rdfs:label "Usman (synthetic)" ;
+    cp:age 45 ;
+    cp:cnicShowsIslamabadAddress true ;
+    cp:holdsDocument doc:CNIC,
+        doc:PoliceLostReport ;
+    cp:livesIn area:G13 ;
+    cp:wantsService svc:Passport_LostReissue ;
+    rdfs:comment "Lost his passport." .
+
+ctz:C07 a cp:Citizen ;
+    rdfs:label "Zainab (synthetic)" ;
+    cp:age 8 ;
+    cp:holdsDocument doc:BirthCertificate,
+        doc:ParentCNIC ;
+    cp:livesIn area:F10 ;
+    cp:wantsService svc:Passport_MinorUnder10 ;
+    rdfs:comment "Has no CRC yet." .
+
+ctz:C08 a cp:Citizen ;
+    rdfs:label "Ali (synthetic)" ;
+    cp:age 35 ;
+    cp:cnicShowsIslamabadAddress true ;
+    cp:holdsDocument doc:CNIC,
+        doc:OtherPartyCNIC,
+        doc:RentAgreement ;
+    cp:livesIn area:H11 ;
+    cp:wantsService svc:TenantRegistration ;
+    rdfs:comment "Moving into a rented house." .
+
+ctz:C09 a cp:Citizen ;
+    rdfs:label "Mariam (synthetic)" ;
+    cp:age 22 ;
+    cp:cnicShowsIslamabadAddress true ;
+    cp:holdsDocument doc:CNIC,
+        doc:LearnerPermit ;
+    cp:livesIn area:G14 ;
+    cp:wantsService svc:DrivingLicence ;
+    rdfs:comment "Has held a learner permit for two months." .
+
+ctz:C10 a cp:Citizen ;
+    rdfs:label "Kamran (synthetic)" ;
+    cp:age 28 ;
+    cp:cnicShowsIslamabadAddress true ;
+    cp:holdsDocument doc:CNIC,
+        doc:GasBill,
+        doc:SaleInvoice,
+        doc:VehicleApplication ;
+    cp:livesIn area:G8 ;
+    cp:wantsService svc:VehicleRegistration ;
+    rdfs:comment "Bought a new locally made car." .
+
+doc:AllotmentLetter a cp:ResidenceDocument ;
+    rdfs:label "Allotment letter" ;
+    cp:countsAs doc:DomicileResidenceProof,
+        doc:PoliceResidenceProof,
+        doc:VehicleRegistrationResidenceProof,
+        doc:VehicleTransferResidenceProof .
+
+doc:AuctionVoucher a cp:VehicleDocument ;
+    rdfs:label "Auction voucher (auctioned vehicle)" ;
+    cp:countsAs doc:ProofOfPurchase .
+
+doc:BillOfEntry a cp:VehicleDocument ;
+    rdfs:label "Bill of entry / bill of lading (imported vehicle)" ;
+    cp:countsAs doc:ProofOfPurchase .
+
+doc:CharacterCertificate a cp:PoliceRecord ;
+    rdfs:label "Police character certificate" ;
+    cp:issuedBy svc:CharacterCertificate .
+
+doc:ChurchCertificate a cp:ResidenceDocument ;
+    rdfs:label "Church certificate" ;
+    cp:countsAs doc:DomicileResidenceProof .
+
+doc:DivorceCertificate a cp:CivilRecord ;
+    rdfs:label "Divorce registration certificate" ;
+    cp:issuedBy svc:DivorceRegistration .
+
+doc:DomicileCertificate a cp:ResidenceDocument ;
+    rdfs:label "Domicile certificate" ;
+    cp:issuedBy svc:Domicile .
+
+doc:FRC a cp:IdentityDocument ;
+    rdfs:label "Family Registration Certificate (FRC)" ;
+    cp:countsAs doc:ChildIdentityUnder10 ;
+    cp:issuedBy svc:FRC .
+
+doc:HostelLetter a cp:ResidenceDocument ;
+    rdfs:label "Hostel letter on official letterhead" ;
+    cp:countsAs doc:PoliceResidenceProof .
+
+doc:InternationalDrivingPermit a cp:Licence ;
+    rdfs:label "International Driving Permit (IDP)" ;
+    cp:issuedBy svc:IDP .
+
+doc:JuvenileCard a cp:IdentityDocument ;
+    rdfs:label "Juvenile Card" ;
+    cp:countsAs doc:ChildIdentity10Plus,
+        doc:NADRAIdentityNumber ;
+    cp:issuedBy svc:JuvenileCard .
+
+doc:MarriageCertificate a cp:CivilRecord ;
+    rdfs:label "Marriage registration certificate" ;
+    cp:issuedBy svc:MarriageRegistration .
+
+doc:NICOP a cp:IdentityDocument ;
+    rdfs:label "NICOP (identity card for overseas Pakistanis)" ;
+    cp:countsAs doc:NADRAIdentityNumber ;
+    rdfs:comment "Outside the scope of this graph (overseas applicants)." .
+
+doc:OfficeCard a cp:ResidenceDocument ;
+    rdfs:label "Office card / appointment letter (government servants)" ;
+    cp:countsAs doc:VehicleRegistrationResidenceProof,
+        doc:VehicleTransferResidenceProof .
+
+doc:POC a cp:IdentityDocument ;
+    rdfs:label "Pakistan Origin Card (POC)" ;
+    cp:countsAs doc:NADRAIdentityNumber ;
+    rdfs:comment "Outside the scope of this graph (foreign nationals of Pakistani origin)." .
+
+doc:PoliceVerification a cp:PoliceRecord ;
+    rdfs:label "Police verification certificate" ;
+    cp:issuedBy svc:GeneralPoliceVerification .
+
+doc:PropertyRegistry a cp:ResidenceDocument ;
+    rdfs:label "Fard / registry / registered property deed" ;
+    cp:countsAs doc:DomicileResidenceProof,
+        doc:VehicleRegistrationResidenceProof,
+        doc:VehicleTransferResidenceProof .
+
+doc:ServantRegistrationSlip a cp:PoliceRecord ;
+    rdfs:label "Servant registration record" ;
+    cp:issuedBy svc:ServantRegistration .
+
+doc:TelephoneBill a cp:ResidenceDocument ;
+    rdfs:label "Telephone bill" ;
+    cp:countsAs doc:UtilityBill ;
+    rdfs:comment "Accepted for vehicle transfer, but not as the utility bill for a domicile." .
+
+doc:TenantRegistrationSlip a cp:PoliceRecord ;
+    rdfs:label "Tenant registration record" ;
+    cp:issuedBy svc:TenantRegistration .
+
+doc:UCResidenceCertificate a cp:ResidenceDocument ;
+    rdfs:label "Union Council residence certificate" ;
+    cp:countsAs doc:DomicileResidenceProof .
+
+svc:CNIC_Renewal a cp:IdentityService ;
+    rdfs:label "CNIC renewal" ;
+    cp:availableAt off:NADRA_NRC,
+        off:PakIDApp ;
+    cp:documentedIn src:NADRA_CNIC_Renew,
+        src:NADRA_Fees ;
+    cp:executiveFeePKR 2150 ;
+    cp:fastestProcessingDays 6 ;
+    cp:feeNote "Normal Rs 400; urgent Rs 1,150; executive Rs 2,150" ;
+    cp:minimumAge 18 ;
+    cp:normalFeePKR 400 ;
+    cp:processingDays 15 ;
+    cp:providedBy auth:NADRA ;
+    cp:renews doc:CNIC ;
+    cp:requiresDocument doc:CNIC ;
+    cp:requiresIslamabadAddress false ;
+    cp:urgentFeePKR 1150 ;
+    cp:validityMonths 120 ;
+    rdfs:comment "Apply no later than one month after the card expires." .
+
+svc:DrivingLicenceDuplicate a cp:DrivingService ;
+    rdfs:label "Duplicate driving licence (lost licence)" ;
+    cp:availableAt off:ITPPortal ;
+    cp:documentedIn src:ITP_Archived_Fees,
+        src:ITP_Archived_Renewal,
+        src:ITP_News_Online ;
+    cp:feeNote "Rs 3,000" ;
+    cp:normalFeePKR 3000 ;
+    cp:providedBy auth:ITP ;
+    cp:renews doc:DrivingLicence ;
+    cp:requiresDocument doc:CNIC,
+        doc:PoliceLostReport ;
+    cp:requiresIslamabadAddress true ;
+    rdfs:comment "A police lost report is required for a lost licence. Applied for online since 19 October 2026." .
+
+svc:DrivingLicenceRenewal a cp:DrivingService ;
+    rdfs:label "Driving licence renewal" ;
+    cp:availableAt off:ITPPortal ;
+    cp:documentedIn src:ITP_Archived_Fees,
+        src:ITP_Archived_Renewal,
+        src:ITP_News_Online ;
+    cp:feeNote "Rs 2,000 within 30 days of expiry, Rs 2,500 within a year, Rs 3,000 within three years, Rs 8,000 after three years (with a new driving test)" ;
+    cp:maxFeePKR 8000 ;
+    cp:normalFeePKR 2000 ;
+    cp:providedBy auth:ITP ;
+    cp:renews doc:DrivingLicence ;
+    cp:requiresDocument doc:CNIC,
+        doc:DrivingLicence ;
+    cp:requiresIslamabadAddress true ;
+    cp:validityMonths 60 ;
+    rdfs:comment "Applied for online since 19 October 2026; the renewed licence is delivered by TCS courier." .
+
+svc:VehicleTransfer a cp:VehicleService ;
+    rdfs:label "Vehicle ownership transfer" ;
+    cp:availableAt off:Excise_H9 ;
+    cp:documentedIn src:ICT_VehicleTransfer ;
+    cp:feeNote "Rs 1,200 to Rs 3,000, paid in the National Bank" ;
+    cp:hasPrerequisiteService svc:VehicleRegistration ;
+    cp:maxFeePKR 3000 ;
+    cp:normalFeePKR 1200 ;
+    cp:processingDays 28 ;
+    cp:providedBy auth:ICTExcise ;
+    cp:requiresDocument doc:Affidavit,
+        doc:CNIC,
+        doc:FormF,
+        doc:OtherPartyCNIC,
+        doc:TransferLetter,
+        doc:TransferOfOwnershipForm,
+        doc:VehicleApplication ;
+    cp:requiresIfApplicable doc:BankNOC,
+        doc:ExciseNOC,
+        doc:RegistrationBook,
+        doc:VehicleTransferResidenceProof ;
+    cp:requiresIslamabadAddress false ;
+    rdfs:comment "Only for vehicles already registered with Excise and Taxation; extra documents if the vehicle is registered in another district." .
+
+src:ICT_Services a cp:SourcePage ;
+    rdfs:label "ICT Administration: list of citizen services" ;
+    cp:accessedOn "2026-11-13T00:00:00"^^xsd:dateTime ;
+    cp:localCopy "ict_services.html" ;
+    cp:sourceKind "official page" ;
+    cp:url "https://ictadministration.gov.pk/services/"^^xsd:anyURI .
+
+area:BaniGala a cp:Area ;
+    rdfs:label "Bani Gala" ;
+    cp:locatedIn area:Islamabad .
+
+area:DiplomaticEnclave a cp:Area ;
+    rdfs:label "Diplomatic Enclave" ;
+    cp:locatedIn area:Islamabad .
+
+area:F10 a cp:Area ;
+    rdfs:label "Sector F-10" ;
+    cp:locatedIn area:Islamabad .
+
+area:G13 a cp:Area ;
+    rdfs:label "Sector G-13" ;
+    cp:locatedIn area:Islamabad .
+
+area:GulbergGreen a cp:Area ;
+    rdfs:label "Gulberg Green" ;
+    cp:locatedIn area:Islamabad .
+
+area:H9 a cp:Area ;
+    rdfs:label "Sector H-9" ;
+    cp:locatedIn area:Islamabad .
+
+area:I8 a cp:Area ;
+    rdfs:label "Sector I-8" ;
+    cp:locatedIn area:Islamabad .
+
+area:Khanna a cp:Area ;
+    rdfs:label "Khanna" ;
+    cp:locatedIn area:Islamabad .
+
+area:SoanGarden a cp:Area ;
+    rdfs:label "Soan Garden" ;
+    cp:locatedIn area:Islamabad .
+
+area:Taramri a cp:Area ;
+    rdfs:label "Taramri (Park Road)" ;
+    cp:locatedIn area:Islamabad .
+
+doc:BankNOC a cp:VehicleDocument ;
+    rdfs:label "NOC / transfer letter from the leasing bank" .
+
+doc:CitizenshipCertificate a cp:CivilRecord ;
+    rdfs:label "Citizenship / naturalisation certificate" .
+
+doc:DivorceDeed a cp:CivilRecord ;
+    rdfs:label "Divorce paper" .
+
+doc:DualAddressNOC a cp:SupportingDocument ;
+    rdfs:label "NOC from the other district (two addresses on the CNIC)" .
+
+doc:ElectricityBill a cp:ResidenceDocument ;
+    rdfs:label "Electricity bill" ;
+    cp:countsAs doc:DomicileUtilityBill,
+        doc:UtilityBill .
+
+doc:EmploymentContract a cp:SupportingDocument ;
+    rdfs:label "Employment contract (company-employed staff)" .
+
+doc:EmploymentNOC a cp:SupportingDocument ;
+    rdfs:label "NOC from the employer (government employees)" .
+
+doc:ExciseNOC a cp:VehicleDocument ;
+    rdfs:label "NOC from the other district's Excise and Taxation office" .
+
+doc:FormF a cp:VehicleDocument ;
+    rdfs:label "Form F (signed)" .
+
+doc:GasBill a cp:ResidenceDocument ;
+    rdfs:label "Sui-gas bill" ;
+    cp:countsAs doc:DomicileUtilityBill,
+        doc:UtilityBill .
+
+doc:HospitalBirthRecord a cp:CivilRecord ;
+    rdfs:label "Attested hospital / clinic birth record" .
+
+doc:NikahNama a cp:CivilRecord ;
+    rdfs:label "Nikah Nama (marriage contract)" .
+
+doc:RegistrationBook a cp:VehicleDocument ;
+    rdfs:label "Vehicle registration book" ;
+    cp:issuedBy svc:VehicleRegistration .
+
+doc:SaleInvoice a cp:VehicleDocument ;
+    rdfs:label "Sale invoice and sale certificate (locally made vehicle)" ;
+    cp:countsAs doc:ProofOfPurchase .
+
+doc:TransferLetter a cp:VehicleDocument ;
+    rdfs:label "Computerised transfer letter" .
+
+doc:TransferOfOwnershipForm a cp:VehicleDocument ;
+    rdfs:label "Transfer of ownership form" .
+
+off:AgricultureComplex_G11 a cp:GovernmentOffice ;
+    rdfs:label "Local Government office, Agriculture Complex G-11/4" ;
+    cp:address "Agriculture Complex, G-11/4, Islamabad" ;
+    cp:documentedIn src:ICT_Divorce ;
+    cp:locatedIn area:G11 ;
+    cp:open24x7 false ;
+    cp:openingHours "Mon-Fri 09:00-18:00, Friday break 12:30-14:30" ;
+    cp:operatedBy auth:ICTLocalGovernment .
+
+off:CFC_Taramri a cp:CitizenFacilitationCentre ;
+    rdfs:label "Citizen Facilitation Center, Park Road Taramri" ;
+    cp:address "Park Road, Taramri, Islamabad" ;
+    cp:documentedIn src:ICT_Domicile ;
+    cp:locatedIn area:Taramri ;
+    cp:open24x7 false ;
+    cp:openingHours "Mon-Fri 09:00-18:00" ;
+    cp:operatedBy auth:ICTAdministration ;
+    cp:phone "051-8899611" .
+
+off:CityIslamabadApp a cp:OnlinePortal ;
+    rdfs:label "City Islamabad mobile app (ICT Administration)" ;
+    cp:address "City Islamabad app (Android / iOS)" ;
+    cp:documentedIn src:ICT_VehicleRegistration ;
+    cp:open24x7 true ;
+    cp:openingHours "24/7" ;
+    cp:operatedBy auth:ICTAdministration .
+
+svc:BirthRegistration a cp:CivilRegistrationService ;
+    rdfs:label "Birth registration certificate" ;
+    cp:availableAt off:CFC_G11 ;
+    cp:documentedIn src:ICT_Birth ;
+    cp:feeNote "Rs 200 to Rs 1,500 depending on the age of the child" ;
+    cp:maxFeePKR 1500 ;
+    cp:normalFeePKR 200 ;
+    cp:processingDays 7 ;
+    cp:providedBy auth:ICTAdministration ;
+    cp:requiresDocument doc:ApplicationForm,
+        doc:HospitalBirthRecord,
+        doc:ParentCNIC ;
+    cp:requiresIslamabadAddress false ;
+    rdfs:comment "A date for collecting the certificate is given when the documents are submitted." .
+
+svc:CNIC_New a cp:IdentityService ;
+    rdfs:label "New CNIC (first national identity card)" ;
+    cp:availableAt off:NADRA_NRC,
+        off:PakIDApp ;
+    cp:documentedIn src:NADRA_CNIC,
+        src:NADRA_Fees ;
+    cp:executiveFeePKR 2150 ;
+    cp:fastestProcessingDays 6 ;
+    cp:feeNote "Normal processing is free; urgent Rs 1,150 (12 days); executive Rs 2,150 (6 days)" ;
+    cp:minimumAge 18 ;
+    cp:normalFeePKR 0 ;
+    cp:processingDays 15 ;
+    cp:providedBy auth:NADRA ;
+    cp:requiresDocument doc:BirthCertificate,
+        doc:ParentCNIC ;
+    cp:requiresIfApplicable doc:CitizenshipCertificate ;
+    cp:requiresIslamabadAddress false ;
+    cp:urgentFeePKR 1150 ;
+    cp:validityMonths 120 ;
+    rdfs:comment "For citizens aged 18 or more who are not yet registered with NADRA or who hold a CRC / Juvenile Card. The main route is modelled; a citizenship certificate replaces the birth certificate for naturalised citizens." .
+
+svc:CRC_Registration a cp:IdentityService ;
+    rdfs:label "Child Registration Certificate (CRC / B-Form)" ;
+    cp:availableAt off:NADRA_NRC ;
+    cp:documentedIn src:NADRA_CRC,
+        src:NADRA_Fees ;
+    cp:executiveFeePKR 500 ;
+    cp:fastestProcessingDays 1 ;
+    cp:feeNote "Normal Rs 50 (7 days); executive Rs 500 (1 day)" ;
+    cp:maximumAge 17 ;
+    cp:normalFeePKR 50 ;
+    cp:processingDays 7 ;
+    cp:providedBy auth:NADRA ;
+    cp:requiresDocument doc:BirthCertificate ;
+    cp:requiresIslamabadAddress false ;
+    rdfs:comment "For children under 18. A CRC expires at ages 3, 10 and 18; from age 10 it records fingerprints." .
+
+svc:CharacterCertificate a cp:PoliceService ;
+    rdfs:label "Police character certificate" ;
+    cp:availableAt off:IslamabadPolicePortal,
+        off:PKM_BaniGala,
+        off:PKM_Cascade,
+        off:PKM_DCOffice_G11,
+        off:PKM_F6,
+        off:PKM_G14,
+        off:PKM_G8,
+        off:PKM_GulbergGreen,
+        off:PKM_H11,
+        off:PKM_Khanna,
+        off:PKM_SoanGarden,
+        off:PakistanAsaanMarkaz_G9 ;
+    cp:documentedIn src:Police_CharacterCertificate ;
+    cp:feeNote "Rs 1,000" ;
+    cp:normalFeePKR 1000 ;
+    cp:processingDays 3 ;
+    cp:providedBy auth:IslamabadPolice ;
+    cp:requiresDocument doc:CNICOrBForm,
+        doc:Passport,
+        doc:PoliceResidenceProof ;
+    cp:requiresIfApplicable doc:Affidavit ;
+    cp:requiresIslamabadAddress false ;
+    rdfs:comment "Needed for visas, overseas jobs, immigration and university admission abroad." .
+
+svc:DeathRegistration a cp:CivilRegistrationService ;
+    rdfs:label "Death registration certificate" ;
+    cp:availableAt off:CFC_G11 ;
+    cp:documentedIn src:ICT_Death ;
+    cp:feeNote "Rs 200 to Rs 1,500 (the official page repeats the birth-certificate wording \"depending on age of child\")" ;
+    cp:maxFeePKR 1500 ;
+    cp:normalFeePKR 200 ;
+    cp:processingDays 7 ;
+    cp:providedBy auth:ICTAdministration ;
+    cp:requiresDocument doc:ApplicationForm ;
+    cp:requiresIslamabadAddress false ;
+    rdfs:comment "Needs the particulars of the deceased and of the person making the report." .
+
+svc:DivorceRegistration a cp:CivilRegistrationService ;
+    rdfs:label "Divorce registration certificate" ;
+    cp:availableAt off:AgricultureComplex_G11 ;
+    cp:documentedIn src:ICT_Divorce ;
+    cp:normalFeePKR 250 ;
+    cp:providedBy auth:ICTLocalGovernment ;
+    cp:requiresDocument doc:ApplicationForm,
+        doc:CNIC,
+        doc:DivorceDeed,
+        doc:ParentCNIC ;
+    cp:requiresIslamabadAddress false ;
+    rdfs:comment "Both parties appear before the arbitration council." .
+
+svc:FRC a cp:IdentityService ;
+    rdfs:label "Family Registration Certificate (FRC)" ;
+    cp:availableAt off:NADRA_NRC ;
+    cp:documentedIn src:NADRA_FRC,
+        src:NADRA_Fees ;
+    cp:executiveFeePKR 1000 ;
+    cp:fastestProcessingDays 1 ;
+    cp:feeNote "Executive processing only: Rs 1,000 for one family, Rs 2,000 for both families" ;
+    cp:maxFeePKR 2000 ;
+    cp:providedBy auth:NADRA ;
+    cp:requiresDocument doc:NADRAIdentityNumber ;
+    cp:requiresIslamabadAddress false ;
+    rdfs:comment "All family members must be registered with NADRA." .
+
+svc:GeneralPoliceVerification a cp:PoliceService ;
+    rdfs:label "General police verification" ;
+    cp:availableAt off:IslamabadPolicePortal ;
+    cp:documentedIn src:Police_Verification ;
+    cp:feeNote "Rs 1,000" ;
+    cp:normalFeePKR 1000 ;
+    cp:processingDays 3 ;
+    cp:providedBy auth:IslamabadPolice ;
+    cp:requiresDocument doc:CNICOrBForm,
+        doc:PoliceResidenceProof ;
+    cp:requiresIfApplicable doc:Affidavit ;
+    cp:requiresIslamabadAddress false ;
+    rdfs:comment "For job applications and for checking domestic staff." .
+
+svc:JuvenileCard a cp:IdentityService ;
+    rdfs:label "Juvenile Card" ;
+    cp:availableAt off:NADRA_NRC,
+        off:PakIDApp ;
+    cp:documentedIn src:NADRA_CRC ;
+    cp:feeNote "The fee is not listed on NADRA's fee page" ;
+    cp:maximumAge 17 ;
+    cp:providedBy auth:NADRA ;
+    cp:requiresDocument doc:BirthCertificate ;
+    cp:requiresIslamabadAddress false ;
+    rdfs:comment "Identity card for children under 18; it expires at ages 10 and 18." .
+
+svc:LostReport a cp:PoliceService ;
+    rdfs:label "Lost report (lost documents or items)" ;
+    cp:availableAt off:IslamabadPolicePortal,
+        off:PKM_BaniGala,
+        off:PKM_Cascade,
+        off:PKM_DCOffice_G11,
+        off:PKM_F6,
+        off:PKM_G14,
+        off:PKM_G8,
+        off:PKM_GulbergGreen,
+        off:PKM_H11,
+        off:PKM_Khanna,
+        off:PKM_SoanGarden,
+        off:PakistanAsaanMarkaz_G9 ;
+    cp:documentedIn src:Police_LostReport ;
+    cp:feeNote "No fee" ;
+    cp:normalFeePKR 0 ;
+    cp:processingDays 1 ;
+    cp:providedBy auth:IslamabadPolice ;
+    cp:requiresDocument doc:CNIC ;
+    cp:requiresIfApplicable doc:Affidavit,
+        doc:DrivingLicence ;
+    cp:requiresIslamabadAddress false ;
+    rdfs:comment "No affidavit is needed for a lost CNIC or Islamabad driving licence." .
+
+svc:MarriageRegistration a cp:CivilRegistrationService ;
+    rdfs:label "Marriage registration certificate" ;
+    cp:availableAt off:CFC_G11 ;
+    cp:documentedIn src:ICT_Marriage ;
+    cp:normalFeePKR 200 ;
+    cp:processingDays 7 ;
+    cp:providedBy auth:ICTLocalGovernment ;
+    cp:requiresDocument doc:CNIC,
+        doc:NikahNama,
+        doc:ParentCNIC ;
+    cp:requiresIfApplicable doc:CRC,
+        doc:ForeignPassport ;
+    cp:requiresIslamabadAddress false ;
+    rdfs:comment "The applicant must appear in person; documents go in a file cover." .
+
+svc:Passport_Adult a cp:TravelDocumentService ;
+    rdfs:label "Ordinary e-passport (adult)" ;
+    cp:availableAt off:RPO_G10 ;
+    cp:documentedIn src:DGIP_Passport ;
+    cp:fastestProcessingDays 5 ;
+    cp:feeNote "36 pages, 5 years: normal Rs 9,000, urgent Rs 15,000 (10 years: Rs 13,500 / Rs 22,500)" ;
+    cp:minimumAge 18 ;
+    cp:normalFeePKR 9000 ;
+    cp:processingDays 21 ;
+    cp:providedBy auth:DGIP ;
+    cp:requiresDocument doc:CNIC ;
+    cp:requiresIfApplicable doc:EmploymentNOC,
+        doc:ForeignPassport,
+        doc:Passport,
+        doc:PoliceLostReport ;
+    cp:requiresIslamabadAddress false ;
+    cp:urgentFeePKR 15000 ;
+    cp:validityMonths 60 ;
+    rdfs:comment "21 working days normal, 5 working days urgent. A citizen may apply at any passport office, whatever the address on the CNIC." .
+
+svc:Passport_LostReissue a cp:TravelDocumentService ;
+    rdfs:label "Passport re-issue after loss" ;
+    cp:availableAt off:RPO_G10 ;
+    cp:documentedIn src:DGIP_Passport ;
+    cp:fastestProcessingDays 5 ;
+    cp:feeNote "Double fee for a first loss, quadruple for a second loss" ;
+    cp:minimumAge 18 ;
+    cp:processingDays 21 ;
+    cp:providedBy auth:DGIP ;
+    cp:requiresDocument doc:CNIC,
+        doc:PoliceLostReport ;
+    cp:requiresIslamabadAddress false ;
+    cp:validityMonths 60 ;
+    rdfs:comment "Third-time loss cases are referred to DGI&P headquarters in Islamabad." .
+
+svc:Passport_Minor10to17 a cp:TravelDocumentService ;
+    rdfs:label "Ordinary e-passport (minor aged 10 to 17)" ;
+    cp:availableAt off:RPO_G10 ;
+    cp:documentedIn src:DGIP_Passport,
+        src:NADRA_CRC ;
+    cp:fastestProcessingDays 5 ;
+    cp:feeNote "36 pages, 5 years: normal Rs 9,000, urgent Rs 15,000" ;
+    cp:maximumAge 17 ;
+    cp:minimumAge 10 ;
+    cp:normalFeePKR 9000 ;
+    cp:processingDays 21 ;
+    cp:providedBy auth:DGIP ;
+    cp:requiresDocument doc:ChildIdentity10Plus,
+        doc:ParentCNIC ;
+    cp:requiresIfApplicable doc:CourtCustodyPapers,
+        doc:DeathCertificate,
+        doc:GuardianshipCertificate ;
+    cp:requiresIslamabadAddress false ;
+    cp:urgentFeePKR 15000 ;
+    cp:validityMonths 60 ;
+    rdfs:comment "The CRC must be the updated one with fingerprints and photo. Children under 15 get 5-year validity only. A parent or a court-appointed guardian must come with the child." .
+
+svc:Passport_MinorUnder10 a cp:TravelDocumentService ;
+    rdfs:label "Ordinary e-passport (minor under 10)" ;
+    cp:availableAt off:RPO_G10 ;
+    cp:documentedIn src:DGIP_Passport ;
+    cp:fastestProcessingDays 5 ;
+    cp:feeNote "36 pages, 5 years: normal Rs 9,000, urgent Rs 15,000" ;
+    cp:maximumAge 9 ;
+    cp:normalFeePKR 9000 ;
+    cp:processingDays 21 ;
+    cp:providedBy auth:DGIP ;
+    cp:requiresDocument doc:ChildIdentityUnder10,
+        doc:ParentCNIC ;
+    cp:requiresIfApplicable doc:CourtCustodyPapers,
+        doc:DeathCertificate,
+        doc:GuardianshipCertificate ;
+    cp:requiresIslamabadAddress false ;
+    cp:urgentFeePKR 15000 ;
+    cp:validityMonths 60 ;
+    rdfs:comment "5-year validity only. A parent or a court-appointed guardian must come with the child." .
+
+svc:ServantRegistration a cp:PoliceService ;
+    rdfs:label "Servant (domestic staff) registration" ;
+    cp:availableAt off:IslamabadPolicePortal ;
+    cp:documentedIn src:Police_Servant ;
+    cp:feeNote "Rs 500, paid by the employer" ;
+    cp:normalFeePKR 500 ;
+    cp:processingDays 1 ;
+    cp:providedBy auth:IslamabadPolice ;
+    cp:requiresDocument doc:CNIC,
+        doc:OtherPartyCNIC,
+        doc:PoliceResidenceProof ;
+    cp:requiresIfApplicable doc:EmploymentContract ;
+    cp:requiresIslamabadAddress false ;
+    rdfs:comment "The employer applies for the servant." .
+
+src:CFC_Domicile a cp:SourcePage ;
+    rdfs:label "Citizen Facilitation Center ICT: Domicile Certificate" ;
+    cp:accessedOn "2026-11-13T00:00:00"^^xsd:dateTime ;
+    cp:localCopy "cfc_domicile_info.html" ;
+    cp:sourceKind "official page" ;
+    cp:url "https://cfc-ict.gov.pk/domicile/info"^^xsd:anyURI .
+
+src:ICT_Birth a cp:SourcePage ;
+    rdfs:label "ICT Administration: Birth Certificate" ;
+    cp:accessedOn "2026-11-13T00:00:00"^^xsd:dateTime ;
+    cp:localCopy "ict_birth-certificate.html" ;
+    cp:sourceKind "official page" ;
+    cp:url "https://ictadministration.gov.pk/birth-certificate/"^^xsd:anyURI .
+
+src:ICT_Death a cp:SourcePage ;
+    rdfs:label "ICT Administration: Death Registration" ;
+    cp:accessedOn "2026-11-13T00:00:00"^^xsd:dateTime ;
+    cp:localCopy "ict_death-registration.html" ;
+    cp:sourceKind "official page" ;
+    cp:url "https://ictadministration.gov.pk/death-registration/"^^xsd:anyURI .
+
+src:ICT_IDP a cp:SourcePage ;
+    rdfs:label "ICT Administration: International Driving Permit" ;
+    cp:accessedOn "2026-11-13T00:00:00"^^xsd:dateTime ;
+    cp:localCopy "ict_international-driving-permit.html" ;
+    cp:sourceKind "official page" ;
+    cp:url "https://ictadministration.gov.pk/international-driving-permit/"^^xsd:anyURI .
+
+src:ICT_Marriage a cp:SourcePage ;
+    rdfs:label "ICT Administration: Marriage Registration Certificate" ;
+    cp:accessedOn "2026-11-13T00:00:00"^^xsd:dateTime ;
+    cp:localCopy "ict_marriage-registration.html" ;
+    cp:sourceKind "official page" ;
+    cp:url "https://ictadministration.gov.pk/marriage-registration/"^^xsd:anyURI .
+
+src:ICT_VehicleTransfer a cp:SourcePage ;
+    rdfs:label "ICT Administration: Vehicle Transfer" ;
+    cp:accessedOn "2026-11-13T00:00:00"^^xsd:dateTime ;
+    cp:localCopy "ict_vehicle-transfer.html" ;
+    cp:sourceKind "official page" ;
+    cp:url "https://ictadministration.gov.pk/vehicle-transfer/"^^xsd:anyURI .
+
+src:ITP_Archived_Learner a cp:SourcePage ;
+    rdfs:label "ITP: Learner Permit and Medical Test (Internet Archive copy of 2025-04-15)" ;
+    cp:accessedOn "2026-11-13T00:00:00"^^xsd:dateTime ;
+    cp:localCopy "itp_archived_learner-permit.html; itp_archived_img_Learner-Permit-ITP.jpg" ;
+    cp:sourceKind "official page (Internet Archive copy)" ;
+    cp:url "https://web.archive.org/web/20250415205153/https://islamabadpolice.gov.pk/itp/learner-permit.php"^^xsd:anyURI .
+
+src:ITP_Archived_Licence a cp:SourcePage ;
+    rdfs:label "ITP: Motorcycle and Motorcar Driving Licence (Internet Archive copy of 2025-04-21)" ;
+    cp:accessedOn "2026-11-13T00:00:00"^^xsd:dateTime ;
+    cp:localCopy "itp_archived_motorcycle-motorcar.html; itp_archived_img_Motorcycle-Motorcar-Driving-License-ITP.jpg" ;
+    cp:sourceKind "official page (Internet Archive copy)" ;
+    cp:url "https://web.archive.org/web/20250421110710/https://islamabadpolice.gov.pk/itp/motorcycle-motorcar.php"^^xsd:anyURI .
+
+src:NADRA_CNIC_Renew a cp:SourcePage ;
+    rdfs:label "NADRA: CNIC Renewal" ;
+    cp:accessedOn "2026-11-13T00:00:00"^^xsd:dateTime ;
+    cp:localCopy "nadra_pages.txt" ;
+    cp:sourceKind "official page (text copied from a browser)" ;
+    cp:url "https://www.nadra.gov.pk/identityDocument/cnic?tab=nic&action=renew"^^xsd:anyURI .
+
+src:NADRA_FRC a cp:SourcePage ;
+    rdfs:label "NADRA: Family Registration Certificate" ;
+    cp:accessedOn "2026-11-13T00:00:00"^^xsd:dateTime ;
+    cp:localCopy "nadra_pages.txt" ;
+    cp:sourceKind "official page (text copied from a browser)" ;
+    cp:url "https://www.nadra.gov.pk/identityDocument/certificates/frc?tab=frc"^^xsd:anyURI .
+
+src:Police_LostReport a cp:SourcePage ;
+    rdfs:label "ICT Police: Lost Report" ;
+    cp:accessedOn "2026-11-13T00:00:00"^^xsd:dateTime ;
+    cp:localCopy "police_srv-lr.html" ;
+    cp:sourceKind "official page" ;
+    cp:url "https://islamabadpolice.gov.pk/srv-lr.php"^^xsd:anyURI .
+
+src:Police_Servant a cp:SourcePage ;
+    rdfs:label "ICT Police: Servant Registration" ;
+    cp:accessedOn "2026-11-13T00:00:00"^^xsd:dateTime ;
+    cp:localCopy "police_srv-sr.html" ;
+    cp:sourceKind "official page" ;
+    cp:url "https://islamabadpolice.gov.pk/srv-sr.php"^^xsd:anyURI .
+
+src:Police_Tenant a cp:SourcePage ;
+    rdfs:label "ICT Police: Tenant Registration" ;
+    cp:accessedOn "2026-11-13T00:00:00"^^xsd:dateTime ;
+    cp:localCopy "police_srv-tr.html" ;
+    cp:sourceKind "official page" ;
+    cp:url "https://islamabadpolice.gov.pk/srv-tr.php"^^xsd:anyURI .
+
+src:Police_Verification a cp:SourcePage ;
+    rdfs:label "ICT Police: General Police Verification" ;
+    cp:accessedOn "2026-11-13T00:00:00"^^xsd:dateTime ;
+    cp:localCopy "police_srv-gv.html" ;
+    cp:sourceKind "official page" ;
+    cp:url "https://islamabadpolice.gov.pk/srv-gv.php"^^xsd:anyURI .
+
+area:F6 a cp:Area ;
+    rdfs:label "Sector F-6" ;
+    cp:locatedIn area:Islamabad .
+
+area:G10 a cp:Area ;
+    rdfs:label "Sector G-10" ;
+    cp:locatedIn area:Islamabad .
+
+area:G14 a cp:Area ;
+    rdfs:label "Sector G-14" ;
+    cp:locatedIn area:Islamabad .
+
+area:G8 a cp:Area ;
+    rdfs:label "Sector G-8" ;
+    cp:locatedIn area:Islamabad .
+
+area:G9 a cp:Area ;
+    rdfs:label "Sector G-9" ;
+    cp:locatedIn area:Islamabad .
+
+area:H11 a cp:Area ;
+    rdfs:label "Sector H-11" ;
+    cp:locatedIn area:Islamabad .
+
+auth:ICTDistrictAdministration a cp:CapitalTerritoryAuthority ;
+    rdfs:label "Deputy Commissioner Office, ICT (Assistant Commissioner Saddar and ADC General)" ;
+    cp:partOf auth:ICTAdministration ;
+    cp:website "https://ictadministration.gov.pk/"^^xsd:anyURI .
+
+doc:CourtCustodyPapers a cp:CivilRecord ;
+    rdfs:label "Court custody papers" .
+
+doc:DeathCertificate a cp:CivilRecord ;
+    rdfs:label "Death registration certificate" ;
+    cp:issuedBy svc:DeathRegistration .
+
+doc:ForeignPassport a cp:IdentityDocument ;
+    rdfs:label "Foreign passport (dual nationals)" .
+
+doc:ForeignVisa a cp:SupportingDocument ;
+    rdfs:label "Valid foreign visa" .
+
+doc:GuardianshipCertificate a cp:CivilRecord ;
+    rdfs:label "Court guardianship certificate" .
+
+doc:LearnerPermit a cp:Licence ;
+    rdfs:label "Learner permit" ;
+    cp:issuedBy svc:LearnerPermit .
+
+off:Excise_H9 a cp:GovernmentOffice ;
+    rdfs:label "Excise and Taxation office, H-9" ;
+    cp:address "Adjacent to HEC Building, Service Road, Sector H-9, Islamabad" ;
+    cp:documentedIn src:ICT_VehicleRegistration ;
+    cp:locatedIn area:H9 ;
+    cp:open24x7 false ;
+    cp:openingHours "Mon-Fri 08:00-13:30" ;
+    cp:operatedBy auth:ICTExcise .
+
+svc:Domicile a cp:ResidencyService ;
+    rdfs:label "Domicile certificate (ICT)" ;
+    cp:availableAt off:CFC_G11,
+        off:CFC_Taramri,
+        off:PakistanAsaanMarkaz_G9 ;
+    cp:documentedIn src:CFC_Domicile,
+        src:ICT_Domicile ;
+    cp:normalFeePKR 200 ;
+    cp:processingDays 7 ;
+    cp:providedBy auth:ICTDistrictAdministration ;
+    cp:requiresDocument doc:Affidavit,
+        doc:CNIC,
+        doc:DomicileResidenceProof,
+        doc:DomicileUtilityBill ;
+    cp:requiresIfApplicable doc:DualAddressNOC ;
+    cp:requiresIslamabadAddress true ;
+    rdfs:comment "The CNIC must be at least one year old (a first CNIC at 18 is exempt) and must show an Islamabad address. A domicile can be held from one city only." .
+
+svc:DrivingLicence a cp:DrivingService ;
+    rdfs:label "Driving licence (motorcycle + car, non-professional)" ;
+    cp:availableAt off:PKM_Cascade,
+        off:PKM_F6,
+        off:PKM_GulbergGreen ;
+    cp:documentedIn src:ITP_Archived_Fees,
+        src:ITP_Archived_Licence ;
+    cp:feeNote "Rs 3,000 plus Rs 2,000 for the digital licence card" ;
+    cp:normalFeePKR 3000 ;
+    cp:providedBy auth:ITP ;
+    cp:requiresDocument doc:CNIC,
+        doc:LearnerPermit ;
+    cp:requiresIslamabadAddress true ;
+    cp:validityMonths 60 ;
+    cp:waitingPeriodDays 42 ;
+    rdfs:comment "Road sign test (7 of 10 correct) and driving test, taken at least 42 days after the learner permit was issued." .
+
+svc:TenantRegistration a cp:PoliceService ;
+    rdfs:label "Tenant registration" ;
+    cp:availableAt off:IslamabadPolicePortal,
+        off:PKM_BaniGala,
+        off:PKM_Cascade,
+        off:PKM_DCOffice_G11,
+        off:PKM_F6,
+        off:PKM_G14,
+        off:PKM_G8,
+        off:PKM_GulbergGreen,
+        off:PKM_H11,
+        off:PKM_Khanna,
+        off:PKM_SoanGarden,
+        off:PakistanAsaanMarkaz_G9 ;
+    cp:documentedIn src:Police_Tenant ;
+    cp:feeNote "Rs 500" ;
+    cp:normalFeePKR 500 ;
+    cp:processingDays 1 ;
+    cp:providedBy auth:IslamabadPolice ;
+    cp:requiresDocument doc:CNIC,
+        doc:OtherPartyCNIC,
+        doc:RentAgreement ;
+    cp:requiresIslamabadAddress false ;
+    rdfs:comment "Mandatory for all tenants in Islamabad Capital Territory." .
+
+src:ICT_Divorce a cp:SourcePage ;
+    rdfs:label "ICT Administration: Divorce Registration Certificate" ;
+    cp:accessedOn "2026-11-13T00:00:00"^^xsd:dateTime ;
+    cp:localCopy "ict_divorce-registration.html" ;
+    cp:sourceKind "official page" ;
+    cp:url "https://ictadministration.gov.pk/divorce-registration/"^^xsd:anyURI .
+
+src:ITP_Archived_Renewal a cp:SourcePage ;
+    rdfs:label "ITP: Conversion, Renewal and Duplicate Licence (Internet Archive copy of 2025-04-09)" ;
+    cp:accessedOn "2026-11-13T00:00:00"^^xsd:dateTime ;
+    cp:localCopy "itp_archived_conversion-renewal-duplicate.html; itp_archived_img_Conversion-Renewal-and-Duplicate-of-Diriving-License-ITP.jpg" ;
+    cp:sourceKind "official page (Internet Archive copy)" ;
+    cp:url "https://web.archive.org/web/20250409134725/https://islamabadpolice.gov.pk/itp/conversion-renewal-duplicate.php"^^xsd:anyURI .
+
+auth:ICTExcise a cp:CapitalTerritoryAuthority ;
+    rdfs:label "Excise and Taxation Directorate, ICT" ;
+    cp:partOf auth:ICTAdministration ;
+    cp:website "https://islamabadexcise.gov.pk/"^^xsd:anyURI .
+
+auth:ICTLocalGovernment a cp:CapitalTerritoryAuthority ;
+    rdfs:label "Local Government Directorate, ICT" ;
+    cp:partOf auth:ICTAdministration ;
+    cp:website "https://ictadministration.gov.pk/"^^xsd:anyURI .
+
+doc:ApplicationForm a cp:SupportingDocument ;
+    rdfs:label "Filled application form" .
+
+doc:CRC a cp:IdentityDocument ;
+    rdfs:label "Child Registration Certificate (CRC / B-Form)" ;
+    cp:countsAs doc:CNICOrBForm,
+        doc:ChildIdentity10Plus,
+        doc:ChildIdentityUnder10,
+        doc:NADRAIdentityNumber ;
+    cp:issuedBy svc:CRC_Registration ;
+    rdfs:comment "For a passport at age 10 or more, the CRC must be the updated one with fingerprints." .
+
+doc:ChildIdentity10Plus a cp:DocumentGroup ;
+    rdfs:label "Child ID for ages 10 to 17 (updated CRC or Juvenile Card)" .
+
+doc:ChildIdentityUnder10 a cp:DocumentGroup ;
+    rdfs:label "Child ID under 10 (CRC or FRC)" .
+
+doc:DomicileUtilityBill a cp:DocumentGroup ;
+    rdfs:label "Utility bill accepted for domicile (electricity or gas)" .
+
+doc:MedicalCertificate a cp:SupportingDocument ;
+    rdfs:label "Medical certificate (ITP Medical Form-B)" ;
+    rdfs:comment "Not the same thing as NADRA's B-Form (CRC)." .
+
+doc:RentAgreement a cp:ResidenceDocument ;
+    rdfs:label "Rent / lease agreement" ;
+    cp:countsAs doc:DomicileResidenceProof,
+        doc:PoliceResidenceProof,
+        doc:VehicleRegistrationResidenceProof,
+        doc:VehicleTransferResidenceProof .
+
+doc:UtilityBill a cp:DocumentGroup ;
+    rdfs:label "Utility bill (electricity / sui-gas / telephone)" ;
+    cp:countsAs doc:VehicleRegistrationResidenceProof,
+        doc:VehicleTransferResidenceProof .
+
+doc:VehicleApplication a cp:VehicleDocument ;
+    rdfs:label "Application to the Excise and Taxation Officer" .
+
+off:ITPPortal a cp:OnlinePortal ;
+    rdfs:label "ITP online licensing portal (DLIMS)" ;
+    cp:address "https://dlims.islamabadpolice.gov.pk/" ;
+    cp:documentedIn src:ITP_News_Online ;
+    cp:open24x7 true ;
+    cp:openingHours "24/7" ;
+    cp:operatedBy auth:ITP ;
+    cp:phone "1915" .
+
+off:PKM_BaniGala a cp:PoliceKhidmatMarkaz ;
+    rdfs:label "Police Khidmat Markaz Bani Gala" ;
+    cp:address "Bani Gala, Islamabad" ;
+    cp:documentedIn src:Police_CharacterCertificate ;
+    cp:locatedIn area:BaniGala ;
+    cp:open24x7 false ;
+    cp:openingHours "08:30-17:00" ;
+    cp:operatedBy auth:IslamabadPolice ;
+    cp:phone "0300-7980325" .
+
+off:PKM_DCOffice_G11 a cp:PoliceKhidmatMarkaz ;
+    rdfs:label "Police Khidmat Markaz, DC Office G-11" ;
+    cp:address "DC Office, G-11, Islamabad" ;
+    cp:documentedIn src:Police_CharacterCertificate ;
+    cp:locatedIn area:G11 ;
+    cp:open24x7 false ;
+    cp:openingHours "08:30-17:00" ;
+    cp:operatedBy auth:IslamabadPolice ;
+    cp:phone "051-9259022" .
+
+off:PKM_G14 a cp:PoliceKhidmatMarkaz ;
+    rdfs:label "Police Khidmat Markaz G-14/4" ;
+    cp:address "G-14/4, Islamabad" ;
+    cp:documentedIn src:Police_CharacterCertificate ;
+    cp:locatedIn area:G14 ;
+    cp:open24x7 false ;
+    cp:openingHours "08:30-17:00" ;
+    cp:operatedBy auth:IslamabadPolice .
+
+off:PKM_G8 a cp:PoliceKhidmatMarkaz ;
+    rdfs:label "Police Khidmat Markaz, Chamber of Commerce G-8/1" ;
+    cp:address "Islamabad Chamber of Commerce, G-8/1" ;
+    cp:documentedIn src:Police_CharacterCertificate ;
+    cp:locatedIn area:G8 ;
+    cp:open24x7 false ;
+    cp:openingHours "08:30-17:00" ;
+    cp:operatedBy auth:IslamabadPolice ;
+    cp:phone "051-9259022" .
+
+off:PKM_H11 a cp:PoliceKhidmatMarkaz ;
+    rdfs:label "Police Khidmat Markaz H-11 (Police Lines)" ;
+    cp:address "Police Lines, H-11, Islamabad" ;
+    cp:documentedIn src:Police_CharacterCertificate ;
+    cp:locatedIn area:H11 ;
+    cp:open24x7 false ;
+    cp:openingHours "08:30-17:00" ;
+    cp:operatedBy auth:IslamabadPolice ;
+    cp:phone "051-9259022" .
+
+off:PKM_Khanna a cp:PoliceKhidmatMarkaz ;
+    rdfs:label "Police Khidmat Markaz Khanna" ;
+    cp:address "Khanna Pull, near Police Station Khanna, Islamabad" ;
+    cp:documentedIn src:Police_CharacterCertificate ;
+    cp:locatedIn area:Khanna ;
+    cp:open24x7 false ;
+    cp:openingHours "08:30-17:00" ;
+    cp:operatedBy auth:IslamabadPolice ;
+    cp:phone "051-4473600" .
+
+off:PKM_SoanGarden a cp:PoliceKhidmatMarkaz ;
+    rdfs:label "Police Khidmat Markaz Soan Garden" ;
+    cp:address "Soan Garden, Islamabad" ;
+    cp:documentedIn src:Police_CharacterCertificate ;
+    cp:locatedIn area:SoanGarden ;
+    cp:open24x7 false ;
+    cp:openingHours "08:30-17:00" ;
+    cp:operatedBy auth:IslamabadPolice ;
+    cp:phone "051-9259022" .
+
+off:PakIDApp a cp:OnlinePortal ;
+    rdfs:label "PakID mobile app (NADRA)" ;
+    cp:address "https://id.nadra.gov.pk/" ;
+    cp:documentedIn src:NADRA_CNIC ;
+    cp:open24x7 true ;
+    cp:openingHours "24/7" ;
+    cp:operatedBy auth:NADRA .
+
+svc:IDP a cp:DrivingService ;
+    rdfs:label "International Driving Permit (IDP)" ;
+    cp:availableAt off:CFC_G11,
+        off:PKM_F6,
+        off:PKM_GulbergGreen ;
+    cp:documentedIn src:ICT_IDP ;
+    cp:feeNote "The fee is not listed on the official page" ;
+    cp:providedBy auth:ICTDistrictAdministration ;
+    cp:requiresDocument doc:CNIC,
+        doc:DrivingLicence,
+        doc:ForeignVisa,
+        doc:Passport ;
+    cp:requiresIslamabadAddress false ;
+    rdfs:comment "Issued under the Vienna Convention 1968; valid only together with a valid driving licence." .
+
+svc:LearnerPermit a cp:DrivingService ;
+    rdfs:label "Learner permit (motorcycle / car)" ;
+    cp:availableAt off:ITPPortal ;
+    cp:documentedIn src:ITP_Archived_Fees,
+        src:ITP_Archived_Learner,
+        src:ITP_News_Online ;
+    cp:feeNote "Rs 1,000, valid for six months; renewal Rs 500" ;
+    cp:normalFeePKR 1000 ;
+    cp:providedBy auth:ITP ;
+    cp:requiresDocument doc:CNIC,
+        doc:MedicalCertificate ;
+    cp:requiresIslamabadAddress true ;
+    cp:validityMonths 6 ;
+    rdfs:comment "Includes a one-hour road-safety class. Applied for online since 19 October 2026." .
+
+svc:VehicleRegistration a cp:VehicleService ;
+    rdfs:label "New vehicle registration" ;
+    cp:availableAt off:CityIslamabadApp,
+        off:Excise_H9 ;
+    cp:documentedIn src:ICT_VehicleRegistration ;
+    cp:feeNote "Registration fee + advance tax + token tax + income tax, calculated for each vehicle" ;
+    cp:processingDays 90 ;
+    cp:providedBy auth:ICTExcise ;
+    cp:requiresDocument doc:CNIC,
+        doc:ProofOfPurchase,
+        doc:VehicleApplication,
+        doc:VehicleRegistrationResidenceProof ;
+    cp:requiresIslamabadAddress false ;
+    rdfs:comment "Physical inspection by an Excise Inspector; a late fee applies after 60 days from the invoice date." .
+
+src:ICT_VehicleRegistration a cp:SourcePage ;
+    rdfs:label "ICT Administration: Vehicle Registration" ;
+    cp:accessedOn "2026-11-13T00:00:00"^^xsd:dateTime ;
+    cp:localCopy "ict_vehicle-registration.html" ;
+    cp:sourceKind "official page" ;
+    cp:url "https://ictadministration.gov.pk/vehicle-registration/"^^xsd:anyURI .
+
+src:NADRA_CNIC a cp:SourcePage ;
+    rdfs:label "NADRA: Apply for New CNIC" ;
+    cp:accessedOn "2026-11-13T00:00:00"^^xsd:dateTime ;
+    cp:localCopy "nadra_pages.txt" ;
+    cp:sourceKind "official page (text copied from a browser)" ;
+    cp:url "https://www.nadra.gov.pk/identityDocument/cnic?tab=nic&action=new"^^xsd:anyURI .
+
+src:NADRA_CRC a cp:SourcePage ;
+    rdfs:label "NADRA: Child Registration Certificate / Juvenile Card" ;
+    cp:accessedOn "2026-11-13T00:00:00"^^xsd:dateTime ;
+    cp:localCopy "nadra_pages.txt" ;
+    cp:sourceKind "official page (text copied from a browser)" ;
+    cp:url "https://www.nadra.gov.pk/identityDocument/juvenile?action=new"^^xsd:anyURI .
+
+area:G11 a cp:Area ;
+    rdfs:label "Sector G-11" ;
+    cp:locatedIn area:Islamabad .
+
+doc:CNICOrBForm a cp:DocumentGroup ;
+    rdfs:label "CNIC or B-Form" .
+
+doc:OtherPartyCNIC a cp:IdentityDocument ;
+    rdfs:label "CNIC of the other party (seller, owner or servant)" ;
+    rdfs:comment "Belongs to someone else, so it creates no dependency for the applicant." .
+
+doc:Passport a cp:IdentityDocument ;
+    rdfs:label "Pakistani passport" ;
+    cp:issuedBy svc:Passport_Adult ;
+    rdfs:comment "Linked to its main issuing service only; minors' passports are issued by the same directorate." .
+
+doc:PoliceLostReport a cp:PoliceRecord ;
+    rdfs:label "Police lost report" ;
+    cp:issuedBy svc:LostReport .
+
+doc:ProofOfPurchase a cp:DocumentGroup ;
+    rdfs:label "Proof of vehicle purchase" .
+
+off:PKM_Cascade a cp:PoliceKhidmatMarkaz ;
+    rdfs:label "Police Khidmat Markaz Cascade" ;
+    cp:address "Isfahani Road, Diplomatic Enclave, Islamabad" ;
+    cp:documentedIn src:Police_CharacterCertificate ;
+    cp:locatedIn area:DiplomaticEnclave ;
+    cp:open24x7 true ;
+    cp:openingHours "24/7" ;
+    cp:operatedBy auth:IslamabadPolice ;
+    cp:phone "051-9259022" .
+
+off:PakistanAsaanMarkaz_G9 a cp:CitizenFacilitationCentre ;
+    rdfs:label "Pakistan Asaan Khidmat Markaz, G-9" ;
+    cp:address "Rohtas Road, G-9/1 (G-9 Markaz), Islamabad" ;
+    cp:documentedIn src:ICT_Domicile,
+        src:Police_CharacterCertificate ;
+    cp:locatedIn area:G9 ;
+    cp:open24x7 false ;
+    cp:openingHours "08:00-20:00 (police counters)" ;
+    cp:operatedBy auth:ICTAdministration ;
+    cp:phone "051-9259022" .
+
+off:RPO_G10 a cp:PassportOffice ;
+    rdfs:label "Regional Passport Office, G-10/4" ;
+    cp:address "G-10/4, Islamabad" ;
+    cp:documentedIn src:DGIP_Passport ;
+    cp:locatedIn area:G10 ;
+    cp:open24x7 true ;
+    cp:openingHours "24/7 (morning, evening and night shifts)" ;
+    cp:operatedBy auth:DGIP ;
+    cp:phone "+92-51-111-344-777" .
+
+src:ICT_Domicile a cp:SourcePage ;
+    rdfs:label "ICT Administration: Domicile Certificate" ;
+    cp:accessedOn "2026-11-13T00:00:00"^^xsd:dateTime ;
+    cp:localCopy "ict_domicile-certificate.html" ;
+    cp:sourceKind "official page" ;
+    cp:url "https://ictadministration.gov.pk/domicile-certificate/"^^xsd:anyURI .
+
+src:ITP_Archived_Fees a cp:SourcePage ;
+    rdfs:label "ITP: Driving Licence Fee Guide (Internet Archive copy of the 2024 fee table)" ;
+    cp:accessedOn "2026-11-13T00:00:00"^^xsd:dateTime ;
+    cp:localCopy "itp_archived_img_fee2024.jpeg" ;
+    cp:sourceKind "official page (Internet Archive copy)" ;
+    cp:url "https://web.archive.org/web/20241105001429/https://islamabadpolice.gov.pk/itp/images/license/fee2024.jpeg"^^xsd:anyURI .
+
+src:ITP_News_Online a cp:SourcePage ;
+    rdfs:label "ICT Police news, 18 Oct 2026: ITP introduces online learner permits, licence renewals and duplicate licences" ;
+    cp:accessedOn "2026-11-13T00:00:00"^^xsd:dateTime ;
+    cp:localCopy "police_itp_online_learner_news.html" ;
+    cp:sourceKind "official page" ;
+    cp:url "https://islamabadpolice.gov.pk/news-detail.php?slug=itp-introduces-online-applications-for-learner-permits-license-renewals-and-duplicate-licenses"^^xsd:anyURI .
+
+src:NADRA_Fees a cp:SourcePage ;
+    rdfs:label "NADRA: Fee Structure" ;
+    cp:accessedOn "2026-11-13T00:00:00"^^xsd:dateTime ;
+    cp:localCopy "nadra_pages.txt" ;
+    cp:sourceKind "official page (text copied from a browser)" ;
+    cp:url "https://www.nadra.gov.pk/feeStructure"^^xsd:anyURI .
+
+auth:DGIP a cp:FederalAuthority ;
+    rdfs:label "Directorate General of Immigration and Passports (DGI&P)" ;
+    cp:website "https://dgip.gov.pk/"^^xsd:anyURI .
+
+auth:ITP a cp:CapitalTerritoryAuthority ;
+    rdfs:label "Islamabad Traffic Police (ITP)" ;
+    cp:partOf auth:IslamabadPolice ;
+    cp:website "https://islamabadpolice.gov.pk/division.php?slug=islamabad-traffic-police"^^xsd:anyURI .
+
+doc:Affidavit a cp:SupportingDocument ;
+    rdfs:label "Affidavit" .
+
+off:CFC_G11 a cp:CitizenFacilitationCentre ;
+    rdfs:label "Citizen Facilitation Center (CFC), G-11/4" ;
+    cp:address "Mauve Area, G-11/4, Islamabad" ;
+    cp:documentedIn src:ICT_Domicile ;
+    cp:locatedIn area:G11 ;
+    cp:open24x7 false ;
+    cp:openingHours "Mon-Fri 09:00-18:00, Friday break 12:30-14:30" ;
+    cp:operatedBy auth:ICTAdministration ;
+    cp:phone "051-8899611" .
+
+off:IslamabadPolicePortal a cp:OnlinePortal ;
+    rdfs:label "Islamabad Police online service forms" ;
+    cp:address "https://islamabadpolice.gov.pk/" ;
+    cp:documentedIn src:Police_CharacterCertificate ;
+    cp:open24x7 true ;
+    cp:openingHours "24/7" ;
+    cp:operatedBy auth:IslamabadPolice .
+
+off:NADRA_NRC a cp:NADRACentre ;
+    rdfs:label "NADRA Registration Centre (any)" ;
+    cp:address "Any NADRA Registration Centre" ;
+    cp:documentedIn src:NADRA_CNIC ;
+    cp:locatedIn area:Islamabad ;
+    cp:open24x7 false ;
+    cp:operatedBy auth:NADRA ;
+    cp:phone "1777" .
+
+off:PKM_F6 a cp:PoliceKhidmatMarkaz ;
+    rdfs:label "Police Khidmat Markaz F-6" ;
+    cp:address "Near Super Market, F-6, Islamabad" ;
+    cp:documentedIn src:Police_CharacterCertificate ;
+    cp:locatedIn area:F6 ;
+    cp:open24x7 true ;
+    cp:openingHours "24/7" ;
+    cp:operatedBy auth:IslamabadPolice ;
+    cp:phone "051-9201522" .
+
+off:PKM_GulbergGreen a cp:PoliceKhidmatMarkaz ;
+    rdfs:label "Police Khidmat Markaz Gulberg Green" ;
+    cp:address "Gulberg Green, Islamabad" ;
+    cp:documentedIn src:Police_CharacterCertificate ;
+    cp:locatedIn area:GulbergGreen ;
+    cp:open24x7 false ;
+    cp:openingHours "08:30-17:00" ;
+    cp:operatedBy auth:IslamabadPolice ;
+    cp:phone "051-9259022" .
+
+src:DGIP_Passport a cp:SourcePage ;
+    rdfs:label "DGI&P: General Requirements for Passport" ;
+    cp:accessedOn "2026-11-13T00:00:00"^^xsd:dateTime ;
+    cp:localCopy "dgip_ordinary-passport.html" ;
+    cp:sourceKind "official page" ;
+    cp:url "https://dgip.gov.pk/passport/ordinary-passport.php"^^xsd:anyURI .
+
+doc:BirthCertificate a cp:CivilRecord ;
+    rdfs:label "Computerised birth registration certificate" ;
+    cp:issuedBy svc:BirthRegistration .
+
+doc:DomicileResidenceProof a cp:DocumentGroup ;
+    rdfs:label "Proof of Islamabad residence accepted for domicile (allotment letter, fard / registry, UC certificate, church certificate or lease agreement)" .
+
+doc:DrivingLicence a cp:Licence ;
+    rdfs:label "Computerised driving licence" ;
+    cp:countsAs doc:VehicleTransferResidenceProof ;
+    cp:issuedBy svc:DrivingLicence ;
+    rdfs:comment "The vehicle transfer page accepts a driving licence as proof of residence." .
+
+doc:NADRAIdentityNumber a cp:DocumentGroup ;
+    rdfs:label "Any 13-digit NADRA ID (CRC, Juvenile Card, CNIC, NICOP or POC)" .
+
+doc:PoliceResidenceProof a cp:DocumentGroup ;
+    rdfs:label "Residential proof accepted by Islamabad Police (rent agreement, allotment letter or hostel letter)" .
+
+auth:NADRA a cp:FederalAuthority ;
+    rdfs:label "National Database and Registration Authority (NADRA)" ;
+    cp:website "https://www.nadra.gov.pk/"^^xsd:anyURI .
+
+doc:VehicleRegistrationResidenceProof a cp:DocumentGroup ;
+    rdfs:label "Proof of residence accepted for vehicle registration" .
+
+doc:VehicleTransferResidenceProof a cp:DocumentGroup ;
+    rdfs:label "Proof of residence accepted for vehicle transfer" .
+
+auth:ICTAdministration a cp:CapitalTerritoryAuthority ;
+    rdfs:label "Islamabad Capital Territory (ICT) Administration" ;
+    cp:website "https://ictadministration.gov.pk/"^^xsd:anyURI .
+
+doc:ParentCNIC a cp:IdentityDocument ;
+    rdfs:label "CNIC of a parent or blood relative" ;
+    rdfs:comment "Belongs to someone else, so it creates no dependency for the applicant." .
+
+src:Police_CharacterCertificate a cp:SourcePage ;
+    rdfs:label "ICT Police: Police Character Certificate (with the Police Khidmat Markaz list)" ;
+    cp:accessedOn "2026-11-13T00:00:00"^^xsd:dateTime ;
+    cp:localCopy "police_srv-cc.html" ;
+    cp:sourceKind "official page" ;
+    cp:url "https://islamabadpolice.gov.pk/srv-cc.php"^^xsd:anyURI .
+
+auth:IslamabadPolice a cp:CapitalTerritoryAuthority ;
+    rdfs:label "Islamabad Capital Territory Police" ;
+    cp:website "https://islamabadpolice.gov.pk/"^^xsd:anyURI .
+
+area:Islamabad a cp:City ;
+    rdfs:label "Islamabad" .
+
+doc:CNIC a cp:IdentityDocument ;
+    rdfs:label "CNIC (the applicant's own national identity card)" ;
+    cp:countsAs doc:CNICOrBForm,
+        doc:NADRAIdentityNumber,
+        doc:VehicleRegistrationResidenceProof,
+        doc:VehicleTransferResidenceProof ;
+    cp:issuedBy svc:CNIC_New ;
+    rdfs:comment "The vehicle pages accept a CNIC as proof of residence in Islamabad." .
+
