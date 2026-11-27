@@ -7,7 +7,12 @@ Domicile certificate (ICT),requires CNIC (the applicant's own national identity 
 "Driving licence (motorcycle + car, non-professional)",requires CNIC (the applicant's own national identity card)
 Driving licence renewal,requires CNIC (the applicant's own national identity card)
 Duplicate driving licence (lost licence),requires CNIC (the applicant's own national identity card)
+Family Registration Certificate (FRC),"requires Any 13-digit NADRA ID (CRC, Juvenile Card, CNIC, NICOP or POC), met by CNIC (the applicant's own national identity card)"
+Family Registration Certificate (FRC),"requires Any 13-digit NADRA ID (CRC, Juvenile Card, CNIC, NICOP or POC), met by Juvenile Card"
+Family Registration Certificate (FRC),"requires Any 13-digit NADRA ID (CRC, Juvenile Card, CNIC, NICOP or POC), met by Child Registration Certificate (CRC / B-Form)"
 Family Registration Certificate (FRC),provided by NADRA
+General police verification,"requires CNIC or B-Form, met by CNIC (the applicant's own national identity card)"
+General police verification,"requires CNIC or B-Form, met by Child Registration Certificate (CRC / B-Form)"
 International Driving Permit (IDP),requires CNIC (the applicant's own national identity card)
 Juvenile Card,provided by NADRA
 Learner permit (motorcycle / car),requires CNIC (the applicant's own national identity card)
@@ -15,8 +20,15 @@ Lost report (lost documents or items),requires CNIC (the applicant's own nationa
 Marriage registration certificate,requires CNIC (the applicant's own national identity card)
 New CNIC (first national identity card),provided by NADRA
 New vehicle registration,requires CNIC (the applicant's own national identity card)
+New vehicle registration,"requires Proof of residence accepted for vehicle registration, met by CNIC (the applicant's own national identity card)"
 Ordinary e-passport (adult),requires CNIC (the applicant's own national identity card)
+Ordinary e-passport (minor aged 10 to 17),"requires Child ID for ages 10 to 17 (updated CRC or Juvenile Card), met by Juvenile Card"
+Ordinary e-passport (minor aged 10 to 17),"requires Child ID for ages 10 to 17 (updated CRC or Juvenile Card), met by Child Registration Certificate (CRC / B-Form)"
+Ordinary e-passport (minor under 10),"requires Child ID under 10 (CRC or FRC), met by Family Registration Certificate (FRC)"
+Ordinary e-passport (minor under 10),"requires Child ID under 10 (CRC or FRC), met by Child Registration Certificate (CRC / B-Form)"
 Passport re-issue after loss,requires CNIC (the applicant's own national identity card)
+Police character certificate,"requires CNIC or B-Form, met by CNIC (the applicant's own national identity card)"
+Police character certificate,"requires CNIC or B-Form, met by Child Registration Certificate (CRC / B-Form)"
 Servant (domestic staff) registration,requires CNIC (the applicant's own national identity card)
 Tenant registration,requires CNIC (the applicant's own national identity card)
 Vehicle ownership transfer,requires CNIC (the applicant's own national identity card)

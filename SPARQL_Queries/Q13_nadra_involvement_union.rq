@@ -16,10 +16,13 @@ WHERE {
   }
   UNION
   {
-    ?s cp:requiresDocument ?d .
-    ?d cp:issuedBy/cp:providedBy auth:NADRA ;
+    ?s cp:requiresDocument ?required .
+    ?required rdfs:label ?requiredLabel .
+    ?d cp:countsAs* ?required ;
+       cp:issuedBy/cp:providedBy auth:NADRA ;
        rdfs:label ?documentLabel .
-    BIND(CONCAT("requires ", ?documentLabel) AS ?howNADRAIsInvolved)
+    BIND(IF(?d = ?required, CONCAT("requires ", ?documentLabel),
+            CONCAT("requires ", ?requiredLabel, ", met by ", ?documentLabel)) AS ?howNADRAIsInvolved)
   }
   ?s rdfs:label ?service .
 }
