@@ -1,0 +1,125 @@
+kind,entity_id,alias
+service,CNIC_New,new CNIC
+service,CNIC_New,first CNIC
+service,CNIC_New,ID card
+service,CNIC_New,identity card
+service,CNIC_New,national identity card
+service,CNIC_New,shanakhti card
+service,CNIC_Renewal,renew CNIC
+service,CNIC_Renewal,renew ID card
+service,CNIC_Renewal,ID card renewal
+service,CNIC_Renewal,expired CNIC
+service,CRC_Registration,B-Form
+service,CRC_Registration,B Form
+service,CRC_Registration,child registration
+service,JuvenileCard,juvenile ID card
+service,JuvenileCard,child ID card
+service,FRC,family registration certificate
+service,FRC,family tree certificate
+service,Passport_Adult,passport
+service,Passport_Adult,e-passport
+service,Passport_Adult,new passport
+service,Passport_Adult,adult passport
+service,Passport_Minor10to17,child passport
+service,Passport_Minor10to17,passport for a child
+service,Passport_MinorUnder10,child passport
+service,Passport_MinorUnder10,baby passport
+service,Passport_LostReissue,lost passport
+service,Passport_LostReissue,replace passport
+service,BirthRegistration,birth certificate
+service,BirthRegistration,register a birth
+service,DeathRegistration,death certificate
+service,DeathRegistration,register a death
+service,MarriageRegistration,marriage certificate
+service,MarriageRegistration,nikah registration
+service,MarriageRegistration,register a marriage
+service,DivorceRegistration,divorce certificate
+service,DivorceRegistration,register a divorce
+service,Domicile,domicile
+service,IDP,international driving licence
+service,IDP,international driving license
+service,IDP,international licence
+service,IDP,international license
+service,VehicleRegistration,car registration
+service,VehicleRegistration,register a car
+service,VehicleRegistration,register a vehicle
+service,VehicleRegistration,new car
+service,VehicleTransfer,car transfer
+service,VehicleTransfer,transfer a car
+service,VehicleTransfer,transfer ownership
+service,VehicleTransfer,used car
+service,LearnerPermit,learner licence
+service,LearnerPermit,learner license
+service,LearnerPermit,learning licence
+service,LearnerPermit,learning license
+service,DrivingLicence,driving licence
+service,DrivingLicence,driving license
+service,DrivingLicence,car licence
+service,DrivingLicence,motorcycle licence
+service,DrivingLicence,driving test
+service,DrivingLicenceRenewal,renew driving licence
+service,DrivingLicenceRenewal,renew driving license
+service,DrivingLicenceRenewal,licence renewal
+service,DrivingLicenceRenewal,license renewal
+service,DrivingLicenceDuplicate,duplicate licence
+service,DrivingLicenceDuplicate,duplicate license
+service,DrivingLicenceDuplicate,lost licence
+service,DrivingLicenceDuplicate,lost license
+service,CharacterCertificate,character certificate
+service,CharacterCertificate,police certificate
+service,CharacterCertificate,police clearance certificate
+service,GeneralPoliceVerification,police verification
+service,TenantRegistration,register a tenant
+service,TenantRegistration,tenant
+service,ServantRegistration,register a servant
+service,ServantRegistration,domestic staff
+service,ServantRegistration,maid
+service,LostReport,lost documents
+service,LostReport,lost item
+document,CNIC,ID card
+document,CNIC,identity card
+document,CNIC,national ID card
+document,CNIC,NIC
+document,CRC,B-Form
+document,CRC,B Form
+document,BirthCertificate,birth certificate
+document,MedicalCertificate,medical certificate
+document,MedicalCertificate,medical form
+document,ElectricityBill,light bill
+document,ElectricityBill,bijli bill
+document,GasBill,gas bill
+document,RentAgreement,lease agreement
+document,RentAgreement,tenancy agreement
+document,NikahNama,marriage contract
+document,ForeignVisa,visa
+document,Passport,passport
+document,PropertyRegistry,fard
+document,PropertyRegistry,property deed
+authority,DGIP,passport office
+authority,DGIP,immigration and passports
+authority,DGIP,DGIP
+authority,ICTDistrictAdministration,DC office
+authority,ICTDistrictAdministration,deputy commissioner
+authority,IslamabadPolice,Islamabad police
+authority,IslamabadPolice,ICT police
+authority,ITP,traffic police
+authority,ICTExcise,excise office
+authority,ICTExcise,excise and taxation
+office,NADRA_NRC,NADRA office
+office,NADRA_NRC,NADRA centre
+office,NADRA_NRC,NADRA center
+office,PakIDApp,Pak ID app
+office,PakIDApp,PakID
+office,ITPPortal,DLIMS
+office,ITPPortal,ITP portal
+office,CityIslamabadApp,City Islamabad app
+service,LearnerPermit,learner permit
+service,VehicleRegistration,vehicle registration
+service,VehicleTransfer,vehicle transfer
+authority,NADRA,NADRA
+service,Passport_Minor10to17,passport for my son
+service,Passport_Minor10to17,passport for my daughter
+service,Passport_Minor10to17,passport for a minor
+service,Passport_MinorUnder10,passport for my son
+service,Passport_MinorUnder10,passport for my daughter
+service,Passport_MinorUnder10,passport for a minor

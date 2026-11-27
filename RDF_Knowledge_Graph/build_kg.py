@@ -2,7 +2,9 @@ import csv
 import sys
 from pathlib import Path
 
-from rdflib import Graph, Literal, Namespace, RDF, RDFS, XSD
+from rdflib import BNode, Graph, Literal, Namespace, OWL, RDF, RDFS, XSD
+from rdflib.compare import isomorphic
+from rdflib.namespace import SKOS
 
 ROOT = Path(__file__).resolve().parent.parent
 CLEAN = ROOT / "Dataset" / "clean"
@@ -19,7 +21,7 @@ AREA = Namespace(BASE + "resource/area/")
 CTZ = Namespace(BASE + "resource/citizen/")
 SRC = Namespace(BASE + "resource/source/")
 
-PREFIXES = {"cp": CP, "svc": SVC, "doc": DOC, "auth": AUTH, "off": OFF, "area": AREA, "ctz": CTZ, "src": SRC}
+PREFIXES = {"cp": CP, "svc": SVC, "doc": DOC, "auth": AUTH, "off": OFF, "area": AREA, "ctz": CTZ, "src": SRC, "skos": SKOS}
 
 errors = []
 
@@ -53,6 +55,15 @@ def add_flag(g, subject, prop, value):
         g.add((subject, prop, Literal(value.strip().lower() == "true")))
 
 
+def save(graph, path, fmt):
+    if path.exists():
+        old = Graph()
+        old.parse(path, format=fmt)
+        if isomorphic(old, graph):
+            return
+    graph.serialize(path, format=fmt)
+
+
 authorities = read("authorities.csv")
 areas = read("areas.csv")
 sources = read("sources.csv")
@@ -62,6 +73,7 @@ requirements = read("requirements.csv")
 offices = read("offices.csv")
 service_offices = read("service_offices.csv")
 citizens = read("citizens.csv")
+aliases = read("aliases.csv")
 
 authority_ids = {r["authority_id"] for r in authorities}
 area_ids = {r["area_id"] for r in areas}
@@ -146,6 +158,13 @@ for r in requirements:
     check("document", r["document_id"], document_ids)
     prop = CP.requiresDocument if r["kind"] == "mandatory" else CP.requiresIfApplicable
     g.add((SVC[r["service_id"]], prop, DOC[r["document_id"]]))
+    if r["note"].strip():
+        axiom = BNode()
+        g.add((axiom, RDF.type, OWL.Axiom))
+        g.add((axiom, OWL.annotatedSource, SVC[r["service_id"]]))
+        g.add((axiom, OWL.annotatedProperty, prop))
+        g.add((axiom, OWL.annotatedTarget, DOC[r["document_id"]]))
+        g.add((axiom, RDFS.comment, Literal(r["note"].strip())))
 
 for r in offices:
     o = OFF[r["office_id"]]
@@ -185,6 +204,13 @@ for r in citizens:
         g.add((c, CP.wantsService, SVC[s]))
     add_text(g, c, RDFS.comment, r["comment"])
 
+alias_targets = {"service": (SVC, service_ids), "document": (DOC, document_ids),
+                 "authority": (AUTH, authority_ids), "office": (OFF, office_ids)}
+for r in aliases:
+    namespace, known = alias_targets[r["kind"]]
+    check(r["kind"], r["entity_id"], known)
+    g.add((namespace[r["entity_id"]], SKOS.altLabel, Literal(r["alias"])))
+
 if errors:
     print("Data errors found:")
     for e in errors:
@@ -202,10 +228,10 @@ for t in ontology:
 for t in g:
     kg.add(t)
 
-g.serialize(OUT / "civicpath_instances.ttl", format="turtle")
-kg.serialize(OUT / "civicpath_kg.ttl", format="turtle")
-ontology.serialize(ROOT / "Ontology" / "civicpath_ontology.owl", format="xml")
-kg.serialize(OUT / "civicpath_kg.owl", format="xml")
+save(g, OUT / "civicpath_instances.ttl", "turtle")
+save(kg, OUT / "civicpath_kg.ttl", "turtle")
+save(ontology, ROOT / "Ontology" / "civicpath_ontology.owl", "xml")
+save(kg, OUT / "civicpath_kg.owl", "xml")
 
 print(f"T-Box (ontology) triples : {len(ontology)}")
 print(f"A-Box (instance) triples : {len(g)}")

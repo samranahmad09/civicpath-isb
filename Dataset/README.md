@@ -25,6 +25,7 @@ All pages were accessed on 13 November 2026. The full list with URLs is in `clea
 | `areas.csv` | 18 | sector or locality of Islamabad |
 | `citizens.csv` | 10 | synthetic citizen profile (clearly labelled synthetic) |
 | `sources.csv` | 26 | official page: title, URL, access date, kind, saved copy |
+| `aliases.csv` | 124 | everyday name people use for a service, document, authority or office (becomes `skos:altLabel`) |
 
 ## Cleaning and transformation (summary)
 
@@ -36,3 +37,4 @@ All pages were accessed on 13 November 2026. The full list with URLs is in `clea
 6. Each document is linked to its main issuing service only; renewals and duplicates use `renews`.
 7. Conflicts and errors on official pages were recorded, not silently fixed (see the report, section 1.3).
 8. `RDF_Knowledge_Graph/build_kg.py` checks every cross-reference and converts the tables to RDF/Turtle.
+9. The wording of each requirement on the official page (`requirements.csv`, column `note`) is kept as an OWL 2 axiom annotation (`owl:Axiom` with `rdfs:comment`) on the `requiresDocument` triple, so the application can quote it.
