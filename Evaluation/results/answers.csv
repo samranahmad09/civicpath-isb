@@ -1,0 +1,244 @@
+id,question,llm_only_answer,grounded_answer,cited
+CQ-01,"What documents must an adult provide for an ordinary e-passport in Islamabad, which authority issues it, and which official page lists the requirements?","The **Directorate General of Immigration & Passports (ICO)**, under the Ministry of Interior, Government of Pakistan, issues e-passports.
+
+### Required Documents for Adults
+*   Original valid Computerized National Identity Card (CNIC) or Smart Card along with two photocopies.
+*   Previous passport (if issued) along with photocopies of the first two pages.
+*   Original Marriage Certificate or Nadra Family Registration Certificate (FRC) (applicable only for married applicants updating their spouse's name).
+*   Bank challan receipt (fee payment proof).
+
+### Official Source
+*   You can verify the complete and updated requirements on the official [Directorate General of Immigration & Passports Website](https://www.dgip.gov.pk/).","The ordinary e-passport (adult) is issued by the Directorate General of Immigration and Passports (DGI&P) [F14]. 
+
+**Documents required:**
+* CNIC (the applicant's own national identity card) [F23]
+* Pakistani passport (if applicable, previous passport if one was issued) [F15, F28]
+* Police lost report (if applicable, if the previous passport was lost) [F16, F24]
+* NOC from the employer (if applicable, for government, semi-government or autonomous body employees) [F17, F27]
+* Foreign passport (if applicable, for dual nationals) [F18, F26]
+
+**Official page listing the requirements:**
+* DGI&P: General Requirements for Passport (URL: https://dgip.gov.pk/passport/ordinary-passport.php) [F22, F42]",F14 F23 F15 F28 F16 F24 F17 F27 F18 F26 F22 F42
+CQ-02,"Which services must be completed, directly or indirectly, before someone can apply for an International Driving Permit in Islamabad, and in what order?","To apply for an International Driving Permit (IDP) in Islamabad, you must complete the following prerequisite steps in order:
+
+1. **Obtain a valid Islamabad Driving License:** You must already hold a valid regular driving license issued by the Islamabad Traffic Police (ITP). If you do not have one, you must first apply for and obtain it.
+2. **Verify/Renew your license (if applicable):** Ensure your Islamabad driving license is up to date and not expired.
+
+**Required Documents:**
+* Valid Islamabad Driving License (original and copy)
+* Valid Pakistani Passport (original and copy with valid visa, if applicable)
+* One passport-sized photograph
+* Medical fitness certificate (if required by the authority)
+
+**Where to apply:**
+* Islamabad Traffic Police Headquarters, F-8, Islamabad
+* National Database and Registration Authority (NADRA) Mega Centers in Islamabad (selected centers offer this service in collaboration with ITP)","Based on the knowledge graph, the services that must be completed directly or indirectly before applying for an International Driving Permit (IDP) are:
+
+1. Birth registration certificate [P1]
+2. New CNIC (first national identity card) [P2]
+3. Learner permit (motorcycle / car) [P3]
+4. Ordinary e-passport (adult) [P4]
+5. Driving licence (motorcycle + car, non-professional) [P5]",P1 P2 P3 P4 P5
+CQ-03,"Which documents are accepted as proof of residence for registering a new vehicle in Islamabad, including those accepted through a broader category?","For registering a new vehicle in Islamabad with the Excise and Taxation Department, the following documents are accepted as proof of residence (including the broader category of address proof):
+
+**Accepted Documents:**
+*   Computerized National Identity Card (CNIC) or Smart Card showing an Islamabad address.
+*   Registered Lease Agreement / Rent Deed (for tenants).
+*   Utility Bill (Electricity, Gas, or Water) issued in the applicant's name at the Islamabad address.
+*   Official allotment letter or ownership registry (Registry/Fard) of property in Islamabad.
+*   Employee ID card or service certificate mentioning the residential address in Islamabad (for government/semi-government employees living in official accommodation).","The documents accepted as proof of residence for registering a new vehicle in Islamabad (including those accepted through the broader category ""Proof of residence accepted for vehicle registration"") are:
+
+* CNIC (the applicant's own national identity card) [F25]
+* Utility bill (electricity / sui-gas / telephone) [F33], which includes:
+  * Electricity bill [F26]
+  * Sui-gas bill [F28]
+  * Telephone bill [F32]
+* Rent / lease agreement [F27]
+* Allotment letter [F29]
+* Office card / appointment letter (government servants) [F30]
+* Fard / registry / registered property deed [F31]",F25 F33 F26 F28 F32 F27 F29 F30 F31
+CQ-04,"Bilal is 24, lives in G-11 and holds a CNIC that shows an Islamabad address, an electricity bill, a rent agreement and a medical certificate. Which Islamabad government services can he apply for right now with these documents?","Based on Bilal’s age (24), residence (G-11, Islamabad), and documents (CNIC with Islamabad address, electricity bill, rent agreement, and medical certificate), he can apply for the following Islamabad government services right now:
+
+1. **Islamabad Driving License (ICT Traffic Police)**
+   * Can apply for a Learner’s Permit, and subsequently a regular driving license, as he holds an Islamabad CNIC and proof of residence.
+2. **Domicile Certificate (ICT Administration)**
+   * Can apply for an Islamabad Capital Territory (ICT) Domicile certificate to prove his residency in Islamabad.
+3. **Islamabad Safe City / Character Certificate**
+   * Can apply for a Police Character Certificate for employment, travel, or other verification purposes.
+
+### Required Documents to Bring:
+* Original CNIC with a copy
+* Recent electricity bill (proof of G-11 address)
+* Rent agreement 
+* Medical certificate (specifically required for the Driving License eye test/fitness)
+* Passport-sized photographs
+
+### Where to Go:
+* **For Driving License & Character Certificate:** ICT Driving License Authority / Police Khidmat Markaz, F-6 or F-8, Islamabad.
+* **For Domicile:** Citizen Facilitation Center (CFC), G-6/4, Islamabad.","Based on the information in the knowledge graph, Bilal can apply for the following Islamabad government services right now:
+
+* CNIC renewal [P1]
+* Family Registration Certificate (FRC) [P1]
+* General police verification [P1]
+* Learner permit (motorcycle / car) [P1]
+* Lost report (lost documents or items) [P1]
+* Ordinary e-passport (adult) [P1]",P1
+CQ-05,"Ayesha is 17 and holds a birth certificate, a B-Form (CRC) and her parent's CNIC. What is she still missing for a learner permit in Islamabad, which service issues each missing document, and is she old enough?","**Age Eligibility:**
+No, Ayesha is not old enough. The minimum age for a learner driving permit in Islamabad is **18 years**. 
+
+**Missing Documents:**
+Since she is underage, she cannot apply yet. Once she turns 18, she will need to add the following to her current documents:
+*   Original CNIC (her B-Form will no longer be valid for this purpose)
+*   Medical fitness certificate (signed by a registered practitioner)
+
+**Issuing Authorities:**
+*   **CNIC:** National Database and Registration Authority (NADRA)
+*   **Medical Certificate:** Any registered clinic, hospital, or authorized doctor","Based on the provided facts, Ayesha is not old enough for a learner permit, as a new CNIC requires a minimum age of 18 [F65], and she is 17. 
+
+Here is what she is still missing for a learner permit and the services that issue each missing item:
+
+**Missing Documents:**
+*   **CNIC (Applicant's own national identity card)**: Issued by the **New CNIC (first national identity card)** service [F18, F58].
+*   **Medical certificate (ITP Medical Form-B)** [F19]. *(Note: The knowledge graph does not contain information about which service or office issues the Medical certificate).*
+
+**Steps to obtain the missing CNIC:**
+1. Reach the minimum age of 18 [F65].
+2. Apply for a new CNIC through the **New CNIC (first national identity card)** service provided by the National Database and Registration Authority (NADRA) [F67].",F65 F18 F58 F19 F67
+CQ-06,"Which Islamabad government services cannot be obtained without first getting a CNIC, either directly or through another service?","Virtually all government services in Islamabad require a valid Computerized National Identity Card (CNIC) from NADRA, either directly or as a prerequisite for dependent documents (like a B-Form for children or an NICOP for overseas Pakistanis). 
+
+Here are key government services that **cannot** be obtained without a CNIC:
+
+1. **Property Registration & Transfer:** Required by the Islamabad Capital Territory (ICT) Administration and Sub-Registrar offices for buying, selling, or transferring land and property.
+2. **Vehicle Registration & Transfer:** Required by the Excise and Taxation Department Islamabad for registering a new vehicle or transferring ownership.
+3. **Domicile and PRC Issuance:** Required by the ICT Administration to issue Islamabad Domicile and Permanent Residence Certificates.
+4. **Utilities Connections:** Required by Islamabad Electric Supply Company (IESCO) and Sui Northern Gas Pipelines (SNGPL) for new electricity or gas meters.
+5. **Business Registration:** Required by the Securities and Exchange Commission of Pakistan (SECP) or the Islamabad Chamber of Commerce and Industry (ICCI) to register a company or business.
+6. **Driving License:** Required by the Islamabad Traffic Police for learner permits, new driving licenses, or renewals.
+7. **Marriage and Birth Registration:** Required by Union Councils in Islamabad to register vital events like births, marriages, and deaths.
+
+**Required Documents (General):**
+*   Original and photocopies of applicant's CNIC
+*   Biometric verification (where applicable)
+
+**Where to go:**
+*   NADRA Registration Centers (NRCs) across Islamabad (mandatory first step)
+*   Relevant departmental offices (ICT, Excise, IESCO, SECP, etc.) only after obtaining a CNIC.","Based on the knowledge graph, the following Islamabad government services cannot be obtained without first getting a CNIC (either directly or through another service) [P2]:
+
+* CNIC renewal [P2]
+* Divorce registration certificate [P2]
+* Domicile certificate (ICT) [P2]
+* Driving licence (motorcycle + car, non-professional) [P2]
+* Driving licence renewal [P2]
+* Duplicate driving licence (lost licence) [P2]
+* International Driving Permit (IDP) [P2]
+* Learner permit (motorcycle / car) [P2]
+* Lost report (lost documents or items) [P2]
+* Marriage registration certificate [P2]
+* New vehicle registration [P2]
+* Ordinary e-passport (adult) [P2]
+* Passport re-issue after loss [P2]
+* Police character certificate [P2]
+* Servant (domestic staff) registration [P2]
+* Tenant registration [P2]
+* Vehicle ownership transfer [P2]",P2
+CQ-07,"What is the total normal-processing fee for a first CNIC, a 36-page 5-year adult e-passport and a learner permit in Islamabad?","The total normal-processing fee for all three services is **PKR 5,100**. 
+
+Here is the cost breakdown per service:
+1. **First CNIC (National Identity Card):** Free (First-time issuance by NADRA is free of cost).
+2. **e-Passport (36-page, 5-year validity):** PKR 4,500.
+3. **Learner Driving Permit:** PKR 600 (Valid for 6 months, issued by Islamabad Traffic Police).","The total normal-processing fee is Rs 10,000, broken down as follows:
+
+* First CNIC (Normal processing): Rs 0 [F8], [F13]
+* 36-page 5-year adult e-passport (Normal processing): Rs 9,000 [F51], [F54]
+* Learner permit (Normal processing): Rs 1,000 [F33], [F35]",F8 F13 F51 F54 F33 F35
+CQ-08,"Which Islamabad government services cost less than Rs 1,000 under normal processing and are processed within 7 days?","I am not certain of the exact, complete, and up-to-date list of all Islamabad government services that cost under Rs. 1,000 and are processed within 7 days, as fee structures and processing times frequently change. 
+
+However, standard services that typically fall under these criteria include:
+
+*   **NADRA National Identity Card (NIC/CNIC) Renewal:** Normal processing usually takes 31 days, but *Urgent* or certain modification categories may vary. (Please check current NADRA fee schedules as some standard renewals are free, while others are under Rs. 1,000).
+*   **Domicile Certificate (ICT Administration):** Usually costs well under Rs. 1,000 and is processed within 3 to 7 working days.
+*   **Learner Driving License (Islamabad Traffic Police):** The fee is typically under Rs. 1,000, and it is issued on the same day or within a couple of days.
+
+**General Steps to Apply for a Domicile or Driving License:**
+1. Visit the relevant office (e.g., ICT Citizen Facilitation Centre, G-11/4, or Islamabad Traffic Police Headquarters, F-8).
+2. Submit the required documents along with the application form.
+3. Pay the prescribed fee at the designated counter.
+4. Collect your receipt and return for collection within the stipulated timeframe.
+
+**Common Documents Required:**
+*   Copy of applicant's CNIC
+*   Copies of father's/guardian's CNIC
+*   Passport-sized photographs with a white background
+*   Proof of residence in Islamabad (e.g., utility bill or rent agreement)
+
+*Note: Please verify the latest fee structures directly through the official portals of the Islamabad Capital Territory (ICT) Administration or Islamabad Traffic Police before visiting.*","Based on the provided information, the Islamabad government services that cost less than Rs 1,000 under normal processing and are processed within 7 days are:
+
+* Birth registration certificate [F1, F2]
+* Child Registration Certificate (CRC / B-Form) [F7, F8]
+* Death registration certificate [F11, F12]
+* Domicile certificate (ICT) [F14, F15]
+* Lost report (lost documents or items) [F22, F23]
+* Marriage registration certificate [F24, F25]
+* Servant (domestic staff) registration [F33, F34]
+* Tenant registration [F35, F36]
+
+The knowledge graph has no information about processing days for the Divorce registration certificate [F13], and New CNIC, CNIC renewal, Police character certificate, General police verification, Learner permit, and Vehicle ownership transfer either exceed the fee limit or processing day limit.",F1 F2 F7 F8 F11 F12 F14 F15 F22 F23 F24 F25 F33 F34 F35 F36 F13
+CQ-09,"Which Islamabad government services involve NADRA, either because NADRA provides them or because they require a document that a NADRA service issues?","NADRA (National Database and Registration Authority) is central to many government services in Islamabad, either directly issued by them or required as a prerequisite. 
+
+Here are the key Islamabad government services involving NADRA:
+
+### Services Provided Directly by NADRA
+1. **National Identity Card (NIC/CNIC/SNIC)** processing and renewal.
+2. **Pakistan Origin Card (POC)** issuance for eligible foreigners of Pakistani origin.
+3. **Child Registration Certificate (CRC/B-Form)** issuance.
+4. **Family Registration Certificate (FRC)**.
+5. **Cancellation Certificate** (in case of death or surrender of nationality).
+
+### Islamabad Services Requiring NADRA Documents
+1. **Islamabad Capital Territory (ICT) Domicile Certificate:** Requires a valid Islamabad-address CNIC or CRC.
+2. **Islamabad Driving License:** Requires a valid CNIC issued by NADRA.
+3. **Vehicle Registration and Transfer (ICT Excise & Taxation):** Requires a verified CNIC.
+4. **Property Transfer and Registry (Islamabad Land Revenue / Sub-Registrar Office):** Requires verified CNICs of both buyer and seller, and often an FRC to verify legal heirs.
+5. **Capital Development Authority (CDA) Allotment/Transfer of Plots:** Requires a valid CNIC and biometric verification.
+6. **Marriage and Divorce Registration (Union Council):** Requires the CNICs of the bride, groom, and witnesses.
+
+### Required Documents (General for NADRA-related services)
+* Original CNIC / B-Form
+* Proof of residence in Islamabad (e.g., utility bill, rental agreement) if updating address
+
+### Where to Go (Key Locations in Islamabad)
+* **NADRA Mega Centers:** Blue Area and Executive NADRA Center (G-9/4)
+* **ICT Services:** Citizen Facilitation Center (G-6/4, Melody)
+* **Excise & Taxation Office:** Sector H-8/4
+* **CDA Headquarters:** Sector G-7/4","The Islamabad government services that involve NADRA, either because NADRA provides them or because they require a NADRA-issued document, are:
+
+* CNIC renewal [P1]
+* Child Registration Certificate (CRC / B-Form) [P1]
+* Family Registration Certificate (FRC) [P1]
+* Juvenile Card [P1]
+* New CNIC (first national identity card) [P1]
+* Divorce registration certificate [P1]
+* Domicile certificate (ICT) [P1]
+* Driving licence (motorcycle + car, non-professional) [P1]
+* Driving licence renewal [P1]
+* Duplicate driving licence (lost licence) [P1]
+* International Driving Permit (IDP) [P1]
+* Learner permit (motorcycle / car) [P1]
+* Lost report (lost documents or items) [P1]
+* Marriage registration certificate [P1]
+* New vehicle registration [P1]
+* Ordinary e-passport (adult) [P1]
+* Passport re-issue after loss [P1]
+* Servant (domestic staff) registration [P1]
+* Tenant registration [P1]
+* Vehicle ownership transfer [P1]
+* General police verification [P1]
+* Ordinary e-passport (minor aged 10 to 17) [P1]
+* Ordinary e-passport (minor under 10) [P1]
+* Police character certificate [P1]",P1
+CQ-10,"Which round-the-clock (24/7) service points in Islamabad offer the driving test, and in which area is each one?","I am not sure which specific driving test service points in Islamabad operate 24/7, as standard driving test and licensing centers typically operate during specific daytime hours (usually managed by the Islamabad Traffic Police at the One Window Operations / Driving License Authority in F-8 or Shakarparian). 
+
+For accurate and up-to-date information regarding extended hours or any special 24/7 testing facilities, please contact the Islamabad Traffic Police helpline or visit their main headquarters.","The round-the-clock (24/7) service points in Islamabad that offer the driving test (non-professional motorcycle and car driving licence) and their areas are:
+
+* **Police Khidmat Markaz Cascade** – located in the Diplomatic Enclave (Isfahani Road) [F10, F26, F27, F28]
+* **Police Khidmat Markaz F-6** – located in Sector F-6 (Near Super Market) [F11, F31, F32, F33]",F10 F26 F27 F28 F11 F31 F32 F33

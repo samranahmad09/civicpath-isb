@@ -1,0 +1,11 @@
+measure,value
+questions,10
+correct_llm_only,0
+correct_grounded,10
+key_facts_total,70
+key_facts_llm_only,29
+key_facts_grounded,70
+unsupported_claims_llm_only,29
+unsupported_claims_grounded,0
+evidence_llm_only,0
+evidence_grounded,10
