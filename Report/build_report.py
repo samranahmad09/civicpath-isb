@@ -24,9 +24,9 @@ OUT = ROOT / "Report" / "AI3001_Final_CivicPath-ISB_Report.docx"
 REPO_URL = "https://github.com/samranahmad09/civicpath-isb"
 VIDEO_URL = "TO FILL: link to the 3-5 minute demonstration video"
 MEMBERS = [
-    ("Samran Ahmad", "24I-3013", "samranahmad09", "samran"),
-    ("Syed Saram Mustafa", "24I-0001", "SyedSaramMustafa", "saram"),
-    ("Abdul Ghafoor", "24I-0118", "Ags-Ghafoor601", "ghafoor"),
+    ("Samran Ahmad", "24I-3013", "samranahmad09", "samran", ["Ontology", "Multi_Hop_Reasoning"]),
+    ("Syed Saram Mustafa", "24I-0001", "SyedSaramMustafa", "saram", ["Dataset", "RDF_Knowledge_Graph", "Evaluation"]),
+    ("Abdul Ghafoor", "24I-0118", "Ags-Ghafoor601", "ghafoor", ["SPARQL_Queries", "Results", "Visualization", "LLM_Application"]),
 ]
 
 CP = Namespace("http://example.org/civicpath/ontology#")
@@ -275,7 +275,7 @@ para("Building a Knowledge-Grounded Intelligent System", size=11, color=GREY, al
 para("CivicPath-ISB", bold=True, size=26, color=DARK, align=WD_ALIGN_PARAGRAPH.CENTER, after=2)
 para("A Knowledge-Grounded Navigator for Government Services in Islamabad", size=14, color=DARK, align=WD_ALIGN_PARAGRAPH.CENTER, after=16)
 table(["Team ID", "Member", "Roll no.", "GitHub username"],
-      [["krr-41-civicpath_isb" if i == 0 else "", name, roll, user] for i, (name, roll, user, _) in enumerate(MEMBERS)],
+      [["krr-41-civicpath_isb" if i == 0 else "", name, roll, user] for i, (name, roll, user, _, _) in enumerate(MEMBERS)],
       [3.4, 5.4, 2.4, 5.8], size=9.5)
 table(["Item", "Value"], [
     ["Section / instructor", "AI-B / Ms. Mehreen Javaid"],
@@ -341,10 +341,12 @@ roles = {
     "Abdul Ghafoor": "GraphDB repository with OWL2-RL, import checks, SPARQL queries Q01 to Q15 and rule R1, inference examples, figures; Iteration 2: the CQ13 fix and re-run, entity linking, SPARQL retrieval, prompts, the Gemini pipeline and the Streamlit application",
 }
 contribution_rows = []
-for name, roll, user, word in MEMBERS:
+for name, roll, user, word, paths in MEMBERS:
     own = [entry for entry in log if word in f"{entry[1]} {entry[2]}".lower()]
+    touching = set(git("log", "--no-merges", "--format=%H", "--", *paths).split())
+    shown = [entry for entry in reversed(own) if entry[0] in touching][:6]
     links = "\n".join(f"{REPO_URL}/commit/{h[:10]} ({subject if len(subject) <= 55 else subject[:52].rsplit(' ', 1)[0] + '...'})"
-                      for h, _, _, _, subject in own[:6]) or "no commits yet"
+                      for h, _, _, _, subject in shown) or "no commits yet"
     contribution_rows.append([f"{name} ({roll})\nGitHub: {user}\n{len(own)} commits", roles[name], links])
 contribution_rows.append(["All three", "Competency questions, CQ-to-KG mapping, demonstration and this report; each member can explain the whole pipeline", ""])
 table(["Member", "Tasks", "Representative commits"], contribution_rows, [3.6, 7.4, 6.0], size=7.5)
