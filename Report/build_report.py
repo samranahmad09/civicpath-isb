@@ -22,7 +22,6 @@ EVALUATION = ROOT / "Evaluation"
 OUT = ROOT / "Report" / "AI3001_Final_CivicPath-ISB_Report.docx"
 
 REPO_URL = "https://github.com/samranahmad09/civicpath-isb"
-VIDEO_URL = "TO FILL: link to the 3-5 minute demonstration video"
 MEMBERS = [
     ("Samran Ahmad", "24I-3013", "samranahmad09", "samran", ["Ontology", "Multi_Hop_Reasoning"]),
     ("Syed Saram Mustafa", "24I-0001", "SyedSaramMustafa", "saram", ["Dataset", "RDF_Knowledge_Graph", "Evaluation"]),
@@ -280,9 +279,8 @@ table(["Team ID", "Member", "Roll no.", "GitHub username"],
 table(["Item", "Value"], [
     ["Section / instructor", "AI-B / Ms. Mehreen Javaid"],
     ["Domain", "Smart City: Islamabad government services"],
-    ["GitHub repository (private; instructor added as collaborator)", REPO_URL],
+    ["GitHub repository (private; instructor invited as collaborator)", REPO_URL],
     ["Submitted version (commit hash)", head],
-    ["Demonstration video", VIDEO_URL],
     ["Submission", "29 November 2026"],
 ], [7.0, 10.0], size=9)
 
@@ -833,11 +831,10 @@ bullets([
     "The reasoner follows stored edges only; it does not predict missing links, so a gap in the data stays a gap.",
 ], size=9.5)
 
-doc.add_heading("17. Repository, demonstration and reproduction", 1)
+doc.add_heading("17. Repository and reproduction", 1)
 bullets([
-    ("Repository: ", f"{REPO_URL} (private; the instructor has been added as a collaborator)."),
+    ("Repository: ", f"{REPO_URL} (private; the instructor has been invited as a collaborator)."),
     ("Submitted version: ", f"commit {head}."),
-    ("Demonstration video: ", VIDEO_URL),
     ("How to run: ", "the README gives the prerequisites, the dependencies (requirements.txt), the setup with a .env file (a sample without keys is in .env.example), the data preparation and every command. Appendix A lists the commands."),
 ], size=10)
 
